@@ -1,0 +1,38 @@
+{
+  "id": "F04",
+  "started_at": "2026-12-04T23:26:37.288323+08:00",
+  "question": "根据迪瑞医疗2025年年报，发出存货采用什么计价方法？采用什么盘存制度？低值易耗品和包装物如何摊销？请分别给出原文依据。",
+  "status": "response_saved",
+  "automatic_retries": 0,
+  "run_id": "20261204T152645Z-bb5e67c2",
+  "answer_status": "answered",
+  "api_called": true,
+  "usage": {
+    "input_tokens": 3865,
+    "input_tokens_details": {
+      "cache_write_tokens": 3862,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 3862
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 242,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 4107
+  },
+  "coverage": {
+    "requested": [
+      "迪瑞医疗"
+    ],
+    "included": [
+      "迪瑞医疗"
+    ],
+    "missing": []
+  },
+  "claim_count": 3,
+  "finished_at": "2026-12-04T23:26:45.046520+08:00",
+  "seconds": 7.76
+}

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "cases": 10,
+  "filter_counts": {
+    "pass": 4,
+    "partial": 5,
+    "fail": 1
+  },
+  "local_links_checked": true,
+  "saved_answer_expand": true,
+  "mobile_no_page_overflow": true,
+  "extra_api_calls": 0
+}

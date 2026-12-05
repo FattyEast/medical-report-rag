@@ -1,0 +1,1138 @@
+{
+  "query": "仅比较已入库的这10家公司：联影医疗、迈瑞医疗、万东医疗、开立医疗、祥生医疗、奕瑞科技、安图生物、新产业、迈克生物、迪瑞医疗。请逐家列出2025年合并口径的经营活动产生的现金流量净额（亿元，保留两位小数）及出处，指出哪些公司为负，并统计正、负各几家。必须覆盖全部10家；若资料不全，明确缺失公司，不得把未找到当作0或把部分统计当作全体统计。",
+  "mode": "hybrid",
+  "company_filter": "联影医疗、迈瑞医疗、万东医疗、开立医疗、祥生医疗、奕瑞科技、安图生物、新产业、迈克生物、迪瑞医疗",
+  "company_coverage": {
+    "requested": [
+      "联影医疗",
+      "迈瑞医疗",
+      "万东医疗",
+      "开立医疗",
+      "祥生医疗",
+      "奕瑞科技",
+      "安图生物",
+      "新产业",
+      "迈克生物",
+      "迪瑞医疗"
+    ],
+    "returned": [
+      "联影医疗",
+      "迈瑞医疗",
+      "万东医疗",
+      "开立医疗",
+      "祥生医疗",
+      "奕瑞科技"
+    ],
+    "balanced": true
+  },
+  "query_plan": {
+    "keywords": [
+      "仅",
+      "比较",
+      "已",
+      "入库",
+      "这",
+      "10",
+      "家",
+      "逐家",
+      "列出",
+      "合并",
+      "口径",
+      "经营活动产生的现金流量净额",
+      "亿元",
+      "保留",
+      "两位",
+      "小数",
+      "出处",
+      "指出",
+      "哪些",
+      "负",
+      "并",
+      "统计",
+      "正",
+      "各",
+      "几家",
+      "必须",
+      "覆盖",
+      "全部",
+      "若",
+      "资料",
+      "不全",
+      "明确",
+      "缺失",
+      "不得",
+      "把",
+      "未找到",
+      "当作",
+      "0",
+      "或",
+      "部分",
+      "全体"
+    ],
+    "financial_terms": [
+      "经营活动产生的现金流量净额"
+    ],
+    "explanations": [],
+    "intent": "amount",
+    "requested_scope": "consolidated",
+    "unknown_scope_retained": true
+  },
+  "notice": "这是相关原文，不是生成答案。分数不是正确概率；资料不相关时请勿据此作答。",
+  "results": [
+    {
+      "id": "united-imaging-2025-p14-01353",
+      "report_id": "united-imaging-2025",
+      "company": "联影医疗",
+      "report_period": "2025",
+      "pdf_page": 14,
+      "section": "第二节 公司简介和主要财务指标 / 主要会计数据",
+      "kind": "verified_table_row",
+      "text": "经营活动产生的现金流量净额；金额单位：人民币元；2025年：2,679,018,849.49；2024年：-619,024,253.25；本期比上年同期增减(%)：不适用；2023年：132,511,079.76",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233728.PDF#page=14",
+      "verification": "该表格行、年份、单位已对照原PDF核验",
+      "table_id": 1,
+      "row_index": 5,
+      "row_indices": [
+        5
+      ],
+      "row_label": "经营活动产生的现金流量净额",
+      "header_present": true,
+      "unit": "人民币元",
+      "scope": "主要财务指标",
+      "score": 0.016129032258064516,
+      "bm25_rank": 2,
+      "vector_rank": 67,
+      "local_pdf": "/pdf/united-imaging-2025#page=14",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [],
+      "preview": "/preview/united-imaging-2025/14.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "主要会计数据",
+                "2025年",
+                "2024年",
+                "本期比上年同期增减(%)",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "经营活动产生的现金流量净额",
+                "2,679,018,849.49",
+                "-619,024,253.25",
+                "不适用",
+                "132,511,079.76"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "单位：元 币种：人民币",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 14,
+              "local_pdf": "/pdf/united-imaging-2025#page=14"
+            }
+          ]
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "主要会计数据",
+              "2025年",
+              "2024年",
+              "本期比上年同期增减(%)",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "经营活动产生的现金流量净额",
+              "2,679,018,849.49",
+              "-619,024,253.25",
+              "不适用",
+              "132,511,079.76"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "单位：元 币种：人民币",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 14,
+            "local_pdf": "/pdf/united-imaging-2025#page=14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mindray-2025-p20-v2-01853",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 20,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": " | 2025年 | 2024年 | 本年比上年增减 | 2023年；本页表格上方未识别到单位，请核对原页\n经营活动产生的现金流量净额（元） | 10,144,968,535.00 | 12,432,041,281.00 | -18.40% | 11,062,025,295.00\n基本每股收益（元/ | 6.7147 | 9.6356 | -30.31% | 9.5586",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 2,
+      "row_index": 4,
+      "row_indices": [
+        4,
+        5
+      ],
+      "row_label": "经营活动产生的现金流量净额（元） | 基本每股收益（元/",
+      "table_header": " | 2025年 | 2024年 | 本年比上年增减 | 2023年",
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "header_present": true,
+      "score": 0.025219941348973606,
+      "bm25_rank": 2,
+      "vector_rank": 50,
+      "local_pdf": "/pdf/mindray-2025#page=20",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [],
+      "preview": "/preview/mindray-2025/20.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "2025年",
+                "2024年",
+                "本年比上年增减",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "经营活动产生的现金流量净额（元）",
+                "10,144,968,535.00",
+                "12,432,041,281.00",
+                "-18.40%",
+                "11,062,025,295.00"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 20,
+              "local_pdf": "/pdf/mindray-2025#page=20"
+            }
+          ]
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "2025年",
+              "2024年",
+              "本年比上年增减",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "经营活动产生的现金流量净额（元）",
+              "10,144,968,535.00",
+              "12,432,041,281.00",
+              "-18.40%",
+              "11,062,025,295.00"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 20,
+            "local_pdf": "/pdf/mindray-2025#page=20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wandong-2025-p7-table0-row0-v3",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 7,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "续表表头未确认\n本页表格上方未识别到单位，请核对原页\n经营活动产生的现金流量净额 | -251,953,240.28 | 218,253,215.55 | -215.44 | 208,218,005.65",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=7",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "table_id": 0,
+      "row_index": 0,
+      "row_indices": [
+        0
+      ],
+      "row_label": "经营活动产生的现金流量净额",
+      "table_header": "续表表头未确认",
+      "header_present": false,
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "context_pages": [
+        7
+      ],
+      "score": 0.032266458495966696,
+      "bm25_rank": 1,
+      "vector_rank": 3,
+      "local_pdf": "/pdf/wandong-2025#page=7",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [
+        {
+          "id": "wandong-2025-p7-v2-03353",
+          "report_id": "wandong-2025",
+          "company": "万东医疗",
+          "report_period": "2025",
+          "pdf_page": 7,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "续表或无明确表头（列含义需查看原页）；单位：元 币种：人民币\n| 第一季度（1-3月份） | 第二季度（4-6月份） | 第三季度（7-9月份） | 第四季度（10-12月份）\n营业收入 | 373,277,998.39 | 470,051,491.66 | 345,179,582.58 | 158,483,998.56\n归属于上市公司股 | 35,052,178.64 | 16,246,466.04 | -78,508,463.45 | -200,650,286.38",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=7",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 2,
+          "row_index": 0,
+          "row_indices": [
+            0,
+            1,
+            2
+          ],
+          "row_label": " | 营业收入 | 归属于上市公司股",
+          "table_header": "续表或无明确表头（列含义需查看原页）",
+          "unit": "单位：元 币种：人民币",
+          "header_present": false,
+          "local_pdf": "/pdf/wandong-2025#page=7",
+          "bm25_rank": 57,
+          "vector_rank": 238,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/wandong-2025/7.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "第一季度（1-3月份）",
+                    "第二季度（4-6月份）",
+                    "第三季度（7-9月份）",
+                    "第四季度（10-12月份）"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "营业收入",
+                    "373,277,998.39",
+                    "470,051,491.66",
+                    "345,179,582.58",
+                    "158,483,998.56"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "归属于上市公司股",
+                    "35,052,178.64",
+                    "16,246,466.04",
+                    "-78,508,463.45",
+                    "-200,650,286.38"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "单位：元 币种：人民币",
+              "title": "",
+              "context_sources": [
+                {
+                  "pdf_page": 7,
+                  "local_pdf": "/pdf/wandong-2025#page=7"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "第一季度（1-3月份）",
+                  "第二季度（4-6月份）",
+                  "第三季度（7-9月份）",
+                  "第四季度（10-12月份）"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "营业收入",
+                  "373,277,998.39",
+                  "470,051,491.66",
+                  "345,179,582.58",
+                  "158,483,998.56"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "归属于上市公司股",
+                  "35,052,178.64",
+                  "16,246,466.04",
+                  "-78,508,463.45",
+                  "-200,650,286.38"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "单位：元 币种：人民币",
+            "title": "",
+            "context_sources": [
+              {
+                "pdf_page": 7,
+                "local_pdf": "/pdf/wandong-2025#page=7"
+              }
+            ]
+          }
+        }
+      ],
+      "preview": "/preview/wandong-2025/7.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "经营活动产生的现金流量净额",
+                "-251,953,240.28",
+                "218,253,215.55",
+                "-215.44",
+                "208,218,005.65"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "经营活动产生的现金流量净额",
+              "-251,953,240.28",
+              "218,253,215.55",
+              "-215.44",
+              "208,218,005.65"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "",
+        "context_sources": []
+      }
+    },
+    {
+      "id": "sonoscape-2025-p108-v2-05068",
+      "report_id": "sonoscape-2025",
+      "company": "开立医疗",
+      "report_period": "2025",
+      "pdf_page": 108,
+      "section": "第八节 财务报告",
+      "scope": "合并报表／附注",
+      "kind": "table_row",
+      "text": " | 项目 |  |  | 2025年度 |  |  | 2024年度 | ；单位：元\n| 支付其他与经营活动有关的现金 |  | 364,507,015.26 |  |  | 335,858,416.47 |  |\n| 经营活动现金流出小计 |  | 2,715,394,038.33 |  |  | 2,239,354,350.37 |  |\n经营活动产生的现金流量净额 |  |  | -48,159,565.65 |  |  | 306,658,255.38 |  |\n| 二、投资活动产生的现金流量： |  |  |  |  |  |  |\n收回投资收到的现金 |  |  |  |  |  |  |  |",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=108",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 1,
+      "row_index": 25,
+      "row_indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "row_label": " |  | 经营活动产生的现金流量净额 |  | 收回投资收到的现金",
+      "table_header": " | 项目 |  |  | 2025年度 |  |  | 2024年度 | ",
+      "unit": "单位：元",
+      "header_present": true,
+      "score": 0.029083245521601686,
+      "bm25_rank": 5,
+      "vector_rank": 13,
+      "local_pdf": "/pdf/sonoscape-2025#page=108",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [
+        {
+          "id": "sonoscape-2025-p108-v2-05064",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 108,
+          "section": "第八节 财务报告",
+          "scope": "合并报表／附注",
+          "kind": "table_row",
+          "text": " | 项目 |  |  | 2025年度 |  |  | 2024年度 | ；单位：元\n| 一、经营活动产生的现金流量： |  |  |  |  |  |  |\n销售商品、提供劳务收到的现金 |  |  | 2,378,247,813.00 |  |  | 2,251,377,185.62 |  |\n| 客户存款和同业存放款项净增加额 |  |  |  |  |  |  |\n| 向中央银行借款净增加额 |  |  |  |  |  |  |\n| 向其他金融机构拆入资金净增加额 |  |  |  |  |  |  |\n| 收到原保险合同保费取得的现金 |  |  |  |  |  |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=108",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 1,
+          "row_index": 1,
+          "row_indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "row_label": " | 销售商品、提供劳务收到的现金 |  |  |  | ",
+          "table_header": " | 项目 |  |  | 2025年度 |  |  | 2024年度 | ",
+          "unit": "单位：元",
+          "header_present": true,
+          "local_pdf": "/pdf/sonoscape-2025#page=108",
+          "bm25_rank": 1028,
+          "vector_rank": 12,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/108.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "销售商品、提供劳务收到的现金",
+                    "",
+                    "",
+                    "2,378,247,813.00",
+                    "",
+                    "",
+                    "2,251,377,185.62",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "单位：元",
+              "title": "一、经营活动产生的现金流量：",
+              "context_sources": [
+                {
+                  "pdf_page": 108,
+                  "local_pdf": "/pdf/sonoscape-2025#page=108"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "销售商品、提供劳务收到的现金",
+                  "",
+                  "",
+                  "2,378,247,813.00",
+                  "",
+                  "",
+                  "2,251,377,185.62",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "单位：元",
+            "title": "一、经营活动产生的现金流量：",
+            "context_sources": [
+              {
+                "pdf_page": 108,
+                "local_pdf": "/pdf/sonoscape-2025#page=108"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sonoscape-2025-p108-v2-05062",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 108,
+          "section": "第八节 财务报告",
+          "scope": "合并报表／附注",
+          "kind": "paragraph",
+          "text": "5、合并现金流量表\n单位：元",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=108",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/sonoscape-2025#page=108",
+          "bm25_rank": 180,
+          "vector_rank": 48,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/108.png"
+        }
+      ],
+      "preview": "/preview/sonoscape-2025/108.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "经营活动产生的现金流量净额",
+                "",
+                "",
+                "-48,159,565.65",
+                "",
+                "",
+                "306,658,255.38",
+                "",
+                ""
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "单位：元",
+          "title": "支付保单红利的现金",
+          "context_sources": [
+            {
+              "pdf_page": 108,
+              "local_pdf": "/pdf/sonoscape-2025#page=108"
+            }
+          ]
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "经营活动产生的现金流量净额",
+              "",
+              "",
+              "-48,159,565.65",
+              "",
+              "",
+              "306,658,255.38",
+              "",
+              ""
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "单位：元",
+        "title": "支付保单红利的现金",
+        "context_sources": [
+          {
+            "pdf_page": 108,
+            "local_pdf": "/pdf/sonoscape-2025#page=108"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chison-2025-p221-v2-06962",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 221,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n经营性应付项目的增加（减少以“－”号填列） | 12,051,360.47 | 7,833,923.56\n其他 | -56,186.20 | -2,028,192.09\n经营活动产生的现金流量净额 | 107,168,202.86 | 140,683,321.85\n2．不涉及现金收支的重大投资和筹资活动： |  |\n债务转为资本 |  |\n一年内到期的可转换公司债券 |  |\n融资租入固定资产 |  |\n3．现金及现金等价物净变动情况： |  |\n现金的期末余额 | 840,572,827.86 | 818,663,322.05",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=221",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 0,
+      "row_index": 5,
+      "row_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "row_label": "经营性应付项目的增加（减少以“－”号填列） | 其他 | 经营活动产生的现金流量净额 | 2．不涉及现金收支的重大投资和筹资活动： | 债务转为资本 | 一年内到期的可转换公司债券 | 融资租入固定资产 | 3．现金及现金等价物净变动情况： | 现金的期末余额",
+      "table_header": "续表或无明确表头（列含义需查看原页）",
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "header_present": false,
+      "score": 0.024449182658137884,
+      "bm25_rank": 7,
+      "vector_rank": 45,
+      "local_pdf": "/pdf/chison-2025#page=221",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [],
+      "preview": "/preview/chison-2025/221.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "经营活动产生的现金流量净额",
+                "107,168,202.86",
+                "140,683,321.85"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "递延所得税负债增加（减少以“－”号填列）",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "经营活动产生的现金流量净额",
+              "107,168,202.86",
+              "140,683,321.85"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "递延所得税负债增加（减少以“－”号填列）",
+        "context_sources": []
+      }
+    },
+    {
+      "id": "iray-2025-p153-v2-07974",
+      "report_id": "iray-2025",
+      "company": "奕瑞科技",
+      "report_period": "2025",
+      "pdf_page": 153,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n支付其他与经营活动有关的现金 |  | 203,058,834.72 | 153,998,059.27\n经营活动现金流出小计 |  | 1,881,095,215.64 | 1,762,647,029.06\n经营活动产生的现金流量净额 |  | 1,301,798,050.33 | 360,422,193.27\n二、投资活动产生的现金流量： |  |  |\n收回投资收到的现金 |  | 80,816,575.39 | 121,595,719.12\n取得投资收益收到的现金 |  | 742,379.82 | 966,396.22",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063674.PDF#page=153",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 0,
+      "row_index": 0,
+      "row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_label": "支付其他与经营活动有关的现金 | 经营活动现金流出小计 | 经营活动产生的现金流量净额 | 二、投资活动产生的现金流量： | 收回投资收到的现金 | 取得投资收益收到的现金",
+      "table_header": "续表或无明确表头（列含义需查看原页）",
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "header_present": false,
+      "score": 0.02528560548362529,
+      "bm25_rank": 5,
+      "vector_rank": 41,
+      "local_pdf": "/pdf/iray-2025#page=153",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [
+        {
+          "id": "iray-2025-p153-v2-07977",
+          "report_id": "iray-2025",
+          "company": "奕瑞科技",
+          "report_period": "2025",
+          "pdf_page": 153,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n三、筹资活动产生的现金流量： |  |  |\n吸收投资收到的现金 |  | 1,678,884,384.42 | 30,050,695.22\n其中：子公司吸收少数股东投资收到的现金 |  | 500,430,000.00 | 578,578.00\n取得借款收到的现金 |  | 953,401,674.90 | 2,236,576,546.11\n收到其他与筹资活动有关的现金 |  | - | -\n筹资活动现金流入小计 |  | 2,632,286,059.32 | 2,266,627,241.33",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063674.PDF#page=153",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 17,
+          "row_indices": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "row_label": "三、筹资活动产生的现金流量： | 吸收投资收到的现金 | 其中：子公司吸收少数股东投资收到的现金 | 取得借款收到的现金 | 收到其他与筹资活动有关的现金 | 筹资活动现金流入小计",
+          "table_header": "续表或无明确表头（列含义需查看原页）",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": false,
+          "local_pdf": "/pdf/iray-2025#page=153",
+          "bm25_rank": 710,
+          "vector_rank": 25,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/iray-2025/153.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "吸收投资收到的现金",
+                    "",
+                    "1,678,884,384.42",
+                    "30,050,695.22"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "其中：子公司吸收少数股东投资收到的现金",
+                    "",
+                    "500,430,000.00",
+                    "578,578.00"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "取得借款收到的现金",
+                    "",
+                    "953,401,674.90",
+                    "2,236,576,546.11"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "收到其他与筹资活动有关的现金",
+                    "",
+                    "-",
+                    "-"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "筹资活动现金流入小计",
+                    "",
+                    "2,632,286,059.32",
+                    "2,266,627,241.33"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "三、筹资活动产生的现金流量：",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "吸收投资收到的现金",
+                  "",
+                  "1,678,884,384.42",
+                  "30,050,695.22"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "其中：子公司吸收少数股东投资收到的现金",
+                  "",
+                  "500,430,000.00",
+                  "578,578.00"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "取得借款收到的现金",
+                  "",
+                  "953,401,674.90",
+                  "2,236,576,546.11"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "收到其他与筹资活动有关的现金",
+                  "",
+                  "-",
+                  "-"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "筹资活动现金流入小计",
+                  "",
+                  "2,632,286,059.32",
+                  "2,266,627,241.33"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "三、筹资活动产生的现金流量：",
+            "context_sources": []
+          }
+        }
+      ],
+      "preview": "/preview/iray-2025/153.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "经营活动产生的现金流量净额",
+                "",
+                "1,301,798,050.33",
+                "360,422,193.27"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "经营活动产生的现金流量净额",
+              "",
+              "1,301,798,050.33",
+              "360,422,193.27"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "",
+        "context_sources": []
+      }
+    }
+  ],
+  "answer": {
+    "status": "partial",
+    "claims": [
+      {
+        "text": "联影医疗：2025年主要会计数据列示的经营活动产生的现金流量净额为正，2,679,018,849.49元 ÷ 100,000,000元/亿元 ≈ 26.79亿元。出处：2025年报告第14页「主要会计数据」。该片段未明确合并口径。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S1",
+            "quote": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n经营活动产生的现金流量净额 | 2,679,018,849.49 | -619,024,253.25 | 不适用 | 132,511,079.76"
+          }
+        ]
+      },
+      {
+        "text": "迈瑞医疗：2025年主要财务指标列示的经营活动产生的现金流量净额为正，10,144,968,535.00元 ÷ 100,000,000元/亿元 ≈ 101.45亿元。出处：2025年报告第20页「公司简介和主要财务指标」。该片段未明确合并口径。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S2",
+            "quote": " | 2025年 | 2024年 | 本年比上年增减 | 2023年\n经营活动产生的现金流量净额（元） | 10,144,968,535.00 | 12,432,041,281.00 | -18.40% | 11,062,025,295.00"
+          }
+        ]
+      }
+    ],
+    "gaps": [
+      "联影医疗、迈瑞医疗：有2025年金额，但缺少明确为合并口径的依据。",
+      "开立医疗：2025年报告第108页的片段仅有合并现金流量表标题和单位，未提供所求项目的金额。",
+      "万东医疗、祥生医疗、奕瑞科技、安图生物、新产业、迈克生物、迪瑞医疗：所给 sources 未提供可用于确认2025年合并口径金额的片段。",
+      "现有资料无法确认这10家公司中哪些公司的2025年合并口径净额为负，也无法统计全体正、负各几家。未确认的金额不按零处理，上述两笔正值不计入全体合并口径统计。"
+    ],
+    "sources": [
+      {
+        "id": "united-imaging-2025-p14-01353",
+        "report_id": "united-imaging-2025",
+        "company": "联影医疗",
+        "report_period": "2025",
+        "pdf_page": 14,
+        "section": "第二节 公司简介和主要财务指标 / 主要会计数据",
+        "scope": "主要财务指标",
+        "local_pdf": "/pdf/united-imaging-2025#page=14",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233728.PDF#page=14",
+        "verification": "该表格行、年份、单位已对照原PDF核验",
+        "source_id": "S1",
+        "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n经营活动产生的现金流量净额 | 2,679,018,849.49 | -619,024,253.25 | 不适用 | 132,511,079.76",
+        "context_pages": [
+          14
+        ]
+      },
+      {
+        "id": "mindray-2025-p20-v2-01853",
+        "report_id": "mindray-2025",
+        "company": "迈瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 20,
+        "section": "第二节 公司简介和主要财务指标",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/mindray-2025#page=20",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S2",
+        "content": "本页表格上方未识别到单位，请核对原页\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n经营活动产生的现金流量净额（元） | 10,144,968,535.00 | 12,432,041,281.00 | -18.40% | 11,062,025,295.00",
+        "context_pages": [
+          20
+        ]
+      },
+      {
+        "id": "sonoscape-2025-p108-v2-05062",
+        "report_id": "sonoscape-2025",
+        "company": "开立医疗",
+        "report_period": "2025",
+        "pdf_page": 108,
+        "section": "第八节 财务报告",
+        "scope": "合并报表／附注",
+        "local_pdf": "/pdf/sonoscape-2025#page=108",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=108",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S3",
+        "content": "5、合并现金流量表\n单位：元",
+        "context_pages": []
+      }
+    ],
+    "coverage": {
+      "requested": [
+        "联影医疗",
+        "迈瑞医疗",
+        "万东医疗",
+        "开立医疗",
+        "祥生医疗",
+        "奕瑞科技",
+        "安图生物",
+        "新产业",
+        "迈克生物",
+        "迪瑞医疗"
+      ],
+      "included": [
+        "联影医疗",
+        "迈瑞医疗",
+        "开立医疗"
+      ],
+      "missing": [
+        "万东医疗",
+        "祥生医疗",
+        "奕瑞科技",
+        "安图生物",
+        "新产业",
+        "迈克生物",
+        "迪瑞医疗"
+      ]
+    },
+    "excluded_count": 7,
+    "run_id": "20261204T145148Z-3f58227a",
+    "model": "gpt-6.2-sol",
+    "usage": {
+      "input_tokens": 1777,
+      "input_tokens_details": {
+        "cache_write_tokens": 1774,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1774
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 614,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2391
+    },
+    "api_called": true,
+    "notice": "已检查引用编号和引文能否回到原文；尚未人工核验答案的含义、数字及计算。"
+  }
+}

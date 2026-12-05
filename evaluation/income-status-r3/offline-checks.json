@@ -1,0 +1,9 @@
+{
+  "tests_passed": 29,
+  "model_calls": 0,
+  "new_checks": [
+    "answered/partial/insufficient derived consistently",
+    "missing company cannot become answered",
+    "rejected raw model text saved without request credentials"
+  ]
+}

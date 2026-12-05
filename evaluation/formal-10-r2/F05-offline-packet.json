@@ -1,0 +1,192 @@
+{
+  "question": "迈瑞医疗2025年合并口径和母公司口径的经营活动产生的现金流量净额分别是多少元？合并口径比母公司口径高多少亿元（保留两位小数）？请注明各自出处，不要混用报表口径。",
+  "sources": [
+    {
+      "id": "mindray-2025-p215-recovered-t0-r10",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 215,
+      "section": "原PDF页面复查",
+      "scope": "合并报表",
+      "local_pdf": "/pdf/mindray-2025#page=215",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=215",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "source_id": "S1",
+      "content": "合并现金流量表\n人民币元\n项目 | 附注 | 2025年 | 2024年\n经营活动产生的现金流量净额 | 62 | 10,144,968,535 | 12,432,041,281",
+      "context_pages": [
+        215
+      ]
+    },
+    {
+      "id": "mindray-2025-p222-recovered-t0-r10",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 222,
+      "section": "原PDF页面复查",
+      "scope": "母公司报表（单体）",
+      "local_pdf": "/pdf/mindray-2025#page=222",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=222",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "source_id": "S2",
+      "content": "现金流量表\n人民币元\n项目 | 附注 | 2025年 | 2024年\n经营活动产生的现金流量净额 |  | 7,088,746,491 | 6,480,540,231",
+      "context_pages": [
+        222
+      ]
+    },
+    {
+      "id": "mindray-2025-p20-02664",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 20,
+      "section": "第二节 公司简介和主要财务指标 / 主要会计数据",
+      "scope": "主要财务指标",
+      "local_pdf": "/pdf/mindray-2025#page=20",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+      "verification": "该表格行、年份、单位已对照原PDF核验",
+      "source_id": "S3",
+      "content": "本页表格上方未识别到单位，请核对原页\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n经营活动产生的现金流量净额（元） | 10,144,968,535.00 | 12,432,041,281.00 | -18.40% | 11,062,025,295.00",
+      "context_pages": [
+        20
+      ]
+    },
+    {
+      "id": "mindray-2025-p215-v2-02732",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 215,
+      "section": "第八节 财务报告",
+      "scope": "合并报表／附注",
+      "local_pdf": "/pdf/mindray-2025#page=215",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=215",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S4",
+      "content": "投资活动现金流出小计 4,794,531,618 8,884,754,087\n投资活动产生的现金流量净额 (509,395,375) (7,383,210,799)\n后附财务报表附注为本财务报表的组成部分",
+      "context_pages": []
+    },
+    {
+      "id": "mindray-2025-p222-v2-02752",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 222,
+      "section": "第八节 财务报告",
+      "scope": "单体报表（标题未含合并）",
+      "local_pdf": "/pdf/mindray-2025#page=222",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=222",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S5",
+      "content": "投资活动产生的现金流量净额 2,887,351,667 (3,119,223,743)\n后附财务报表附注为本财务报表的组成部分",
+      "context_pages": []
+    },
+    {
+      "id": "mindray-2025-p20-v2-01853",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 20,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/mindray-2025#page=20",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S6",
+      "content": "本页表格上方未识别到单位，请核对原页\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n经营活动产生的现金流量净额（元） | 10,144,968,535.00 | 12,432,041,281.00 | -18.40% | 11,062,025,295.00",
+      "context_pages": [
+        20
+      ]
+    },
+    {
+      "id": "mindray-2025-p20-02662",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 20,
+      "section": "第二节 公司简介和主要财务指标 / 主要会计数据",
+      "scope": "主要财务指标",
+      "local_pdf": "/pdf/mindray-2025#page=20",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+      "verification": "该表格行、年份、单位已对照原PDF核验",
+      "source_id": "S7",
+      "content": "本页表格上方未识别到单位，请核对原页\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n归属于上市公司股东的净利润（元） | 8,135,775,409.00 | 11,668,487,164.00 | -30.28% | 11,582,226,085.00",
+      "context_pages": [
+        20
+      ]
+    },
+    {
+      "id": "mindray-2025-p21-table0-row5-v3",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 21,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/mindray-2025#page=21",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=21",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S8",
+      "content": "股）\n本页表格上方未识别到单位，请核对原页\n | 2025年末 | 2024年末 | 本年末比上年末增减 | 2023年末\n归属于上市公司股东的净资产（元） | 38,093,330,471.00 | 35,856,358,850.00 | 6.24% | 33,085,389,686.00",
+      "context_pages": [
+        21
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "chunk_id": "mindray-2025-p113-v2-02307",
+      "company": "迈瑞医疗",
+      "pdf_page": 113,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "mindray-2025-p21-v2-01858",
+      "company": "迈瑞医疗",
+      "pdf_page": 21,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "mindray-2025-p302-v2-03013",
+      "company": "迈瑞医疗",
+      "pdf_page": 302,
+      "reason": "表格结构尚未可靠还原，未交给模型作为数字依据"
+    },
+    {
+      "chunk_id": "mindray-2025-p113-v2-02309",
+      "company": "迈瑞医疗",
+      "pdf_page": 113,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "mindray-2025-p113-v2-02308",
+      "company": "迈瑞医疗",
+      "pdf_page": 113,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "mindray-2025-p21-table0-row2-v3",
+      "company": "迈瑞医疗",
+      "pdf_page": 21,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "mindray-2025-p302-v2-03011",
+      "company": "迈瑞医疗",
+      "pdf_page": 302,
+      "reason": "表格结构尚未可靠还原，未交给模型作为数字依据"
+    }
+  ],
+  "coverage": {
+    "requested": [
+      "迈瑞医疗"
+    ],
+    "included": [
+      "迈瑞医疗"
+    ],
+    "missing": []
+  },
+  "context_characters": 4132,
+  "notice": "这些是候选依据，未证明能回答问题；有引用也不代表事实判断正确。"
+}

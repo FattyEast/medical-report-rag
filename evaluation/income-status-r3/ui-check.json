@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "report_rows": 10,
+  "local_links": true,
+  "mobile_no_page_overflow": true,
+  "answer_ui": "saved real API response replay",
+  "answer_citations": 10,
+  "additional_paid_calls": 0
+}

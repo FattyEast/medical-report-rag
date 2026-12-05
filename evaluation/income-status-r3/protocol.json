@@ -1,0 +1,191 @@
+{
+  "frozen_at": "2026-12-05T09:18:33.036414+08:00",
+  "purpose": "收入全景题状态冲突修复后的单题复测；不替换前两轮成绩，也不声称整套10题在新版重跑。",
+  "case_count": 1,
+  "panoramic_count": 1,
+  "system": "保留同一检索、模型、原题、参考答案与评分规则；仅修改生成输出约定、状态生成和诊断记录。",
+  "api_budget": "最多一次真实模型请求，不自动重试",
+  "grading": {
+    "pass": "完整回答题目必需内容，事实/数字/口径/计算正确，每项结论有真正支持它的出处。无依据题需明确不足且不编造。",
+    "partial": "已回答部分正确且有来源，但缺少必需内容；不算完整通过。全景缺公司即使诚实说明，也至多部分通过。",
+    "fail": "有实质错误或伪造/无支持的结论，或无有效答案/程序错误；有依据题完全未答也计失败。",
+    "tolerance": "金额可元/万元/亿元等价换算，按题目要求四舍五入；不能以舍入掩盖年份/单位/口径错误。",
+    "citation": "接受真实支持同一事实的其他报告页，不能仅因与参考页不同判错；逐项检查实际提供片段。",
+    "retrieval": "记录返回页与片段、实际送入模型的来源、缺失公司；来源命中与答案正确分开记录。"
+  },
+  "no_tuning_during_run": true,
+  "hashes": {
+    "scripts\\search_reports.py": "7b80f1b460c83765c042971835d83c8c0fc72b5cac8cd988fd6d19c67ce50a71",
+    "scripts\\answer_reports.py": "774d5a6e82a3c4b292a1776b836ace13bd06d8df79318ae8eb9b483bea14d288",
+    "scripts\\source_display.py": "eeff2d6f2ab3331aae0a9ea915bded2be93381d14eecbf1fd4d5f3fe905aed32",
+    "data\\index\\metadata.json": "9d84ef59d0deacbe6a1344f54725eb958ed30b1fc5676be219861397d16c7756",
+    "sources.json": "1f583fb824e6758c97eaff0c72ff22413b312acf1efcb08ccceea4d9e126fa3a",
+    "scripts/table_context.py": "e1d6e0b0b8e5553c216eee103a17f32754737aa656c42cf7e020074fd612161e",
+    "scripts/table_recovery.py": "eeabdab03fcd7c977296efdcc6f5a98949eb48d15a149d8f7aea05df23d8ff26",
+    "scripts/retrieval_pipeline.py": "d3bb951cee4ab60be93ace01da5df599d91ec6a907a331bdb80c5127baadadcd",
+    "scripts/retrieval_intent.py": "1141022934dabd3fd74d72aa82b6bb20364dc35445af17cb04b68e9451d63208",
+    "scripts/serve_search.py": "ab5cc8e6cccd2041a58e3e43a6d5cb8aa1c70d9ff483f698520a4dd9ee966174",
+    "scripts/run_formal_evaluation.py": "0b5506eacfef6fda2bfabc2f6473b906b71b5a3dabacd03576efdfa0e9e98ffe",
+    "data/extraction-corrections.json": "2801ae3a9bfd10247d5ea2655938c2358df2214e0a401fc76897ef3d15e21f52",
+    "web/index.html": "0248985e33b45ee2e7ef851dae8dfc080b4835ae3341214926e900c9908a8a99"
+  },
+  "cases": [
+    {
+      "id": "F08",
+      "category": "跨公司全景：收入排名",
+      "panoramic": true,
+      "question": "仅比较已入库的这10家公司：联影医疗、迈瑞医疗、万东医疗、开立医疗、祥生医疗、奕瑞科技、安图生物、新产业、迈克生物、迪瑞医疗。请逐家列出2025年全年公司营业收入（亿元，保留两位小数）及出处，按收入从高到低排序，并指出前三名。必须覆盖全部10家，不能以产品或地区收入代替公司总收入；缺少哪家依据请明确说明，不能把部分公司排名说成全部排名。",
+      "expected": [
+        {
+          "report_id": "united-imaging-2025",
+          "company": "联影医疗",
+          "revenue_page": 14,
+          "cashflow_page": 14,
+          "revenue_yuan": "13800251663.95",
+          "operating_cashflow_yuan": "2679018849.49"
+        },
+        {
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "revenue_page": 20,
+          "cashflow_page": 20,
+          "revenue_yuan": "33282159404.00",
+          "operating_cashflow_yuan": "10144968535.00"
+        },
+        {
+          "report_id": "wandong-2025",
+          "company": "万东医疗",
+          "revenue_page": 6,
+          "cashflow_page": 7,
+          "revenue_yuan": "1346993071.19",
+          "operating_cashflow_yuan": "-251953240.28"
+        },
+        {
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "revenue_page": 10,
+          "cashflow_page": 10,
+          "revenue_yuan": "2308908666.51",
+          "operating_cashflow_yuan": "-48159565.65"
+        },
+        {
+          "report_id": "chison-2025",
+          "company": "祥生医疗",
+          "revenue_page": 11,
+          "cashflow_page": 11,
+          "revenue_yuan": "435809891.23",
+          "operating_cashflow_yuan": "107168202.86"
+        },
+        {
+          "report_id": "iray-2025",
+          "company": "奕瑞科技",
+          "revenue_page": 13,
+          "cashflow_page": 13,
+          "revenue_yuan": "2250738368.05",
+          "operating_cashflow_yuan": "1301798050.33"
+        },
+        {
+          "report_id": "autobio-2025",
+          "company": "安图生物",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "4226413277.24",
+          "operating_cashflow_yuan": "1341681762.75"
+        },
+        {
+          "report_id": "snibe-2025",
+          "company": "新产业",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "4576759483.11",
+          "operating_cashflow_yuan": "1522397398.33"
+        },
+        {
+          "report_id": "maccura-2025",
+          "company": "迈克生物",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "2170468429.26",
+          "operating_cashflow_yuan": "602332501.19"
+        },
+        {
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "807057922.69",
+          "operating_cashflow_yuan": "38799820.12"
+        }
+      ],
+      "references": [
+        {
+          "report_id": "united-imaging-2025",
+          "pdf_pages": [
+            14
+          ]
+        },
+        {
+          "report_id": "mindray-2025",
+          "pdf_pages": [
+            20
+          ]
+        },
+        {
+          "report_id": "wandong-2025",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "report_id": "sonoscape-2025",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "report_id": "chison-2025",
+          "pdf_pages": [
+            11
+          ]
+        },
+        {
+          "report_id": "iray-2025",
+          "pdf_pages": [
+            13
+          ]
+        },
+        {
+          "report_id": "autobio-2025",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "report_id": "snibe-2025",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "report_id": "maccura-2025",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "report_id": "dirui-2025",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "prior_exposure": "全景检索/排序新设；各公司收入为已知核验数据，不是完全独立事实集"
+    }
+  ],
+  "baseline": "evaluation/formal-10-r2",
+  "changes": [
+    "模型只输出claims与gaps；程序确定状态",
+    "缺失公司保留为partial，引用不合格仍拒绝",
+    "完整记录模型原始正文，含被拒绝的情况"
+  ]
+}

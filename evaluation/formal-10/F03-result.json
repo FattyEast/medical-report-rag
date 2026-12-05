@@ -1,0 +1,1473 @@
+{
+  "query": "迪瑞医疗2025年营业收入是多少？2024年调整前和调整后的营业收入各是多少？以调整后2024年数据为基数，2025年同比变动多少？请区分调整前后并附出处。",
+  "mode": "hybrid",
+  "company_filter": "迪瑞医疗",
+  "company_coverage": {
+    "requested": [
+      "迪瑞医疗"
+    ],
+    "returned": [
+      "迪瑞医疗"
+    ],
+    "balanced": false
+  },
+  "query_plan": {
+    "keywords": [
+      "营业收入",
+      "调整",
+      "前",
+      "后",
+      "各是",
+      "以",
+      "数据",
+      "基数",
+      "同比",
+      "变动",
+      "区分",
+      "前后",
+      "并",
+      "附",
+      "出处"
+    ],
+    "financial_terms": [
+      "营业收入"
+    ],
+    "explanations": [],
+    "intent": "amount",
+    "requested_scope": "unspecified",
+    "unknown_scope_retained": false
+  },
+  "notice": "这是相关原文，不是生成答案。分数不是正确概率；资料不相关时请勿据此作答。",
+  "results": [
+    {
+      "id": "dirui-2025-p8-table0-row2-v3",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": " | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 |  /  |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n本页表格上方未识别到单位，请核对原页\n营业收入（元） | 807,057,922.69 | 1,217,807,735.16 | 977,237,480.26 | -17.41% | 1,378,059,471.02 | 1,112,115,355.95",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=8",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "table_id": 0,
+      "row_index": 2,
+      "row_indices": [
+        2
+      ],
+      "row_label": "营业收入（元）",
+      "table_header": " | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 |  /  |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后",
+      "header_present": true,
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "context_pages": [
+        8
+      ],
+      "score": 0.03278688524590164,
+      "bm25_rank": 1,
+      "vector_rank": 1,
+      "local_pdf": "/pdf/dirui-2025#page=8",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "营业收入"
+      ],
+      "related_fragments": [
+        {
+          "id": "dirui-2025-p8-table0-row6-v3",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 8,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": " | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 |  /  |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n本页表格上方未识别到单位，请核对原页\n基本每股收益（元/股） | -0.90 | 0.52 | 0.24 | -475.00% | 1.01 | 0.59",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=8",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 0,
+          "row_index": 6,
+          "row_indices": [
+            6
+          ],
+          "row_label": "基本每股收益（元/股）",
+          "table_header": " | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 |  /  |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后",
+          "header_present": true,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "context_pages": [
+            8
+          ],
+          "local_pdf": "/pdf/dirui-2025#page=8",
+          "bm25_rank": 3,
+          "vector_rank": 2,
+          "focus_terms": [
+            "营业收入"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/8.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "2025年",
+                    "2024年",
+                    "",
+                    "本年比上年增减",
+                    "2023年",
+                    ""
+                  ],
+                  "matched": false,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "调整前",
+                    "调整后",
+                    "调整后",
+                    "调整前",
+                    "调整后"
+                  ],
+                  "matched": false,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "基本每股收益（元/股）",
+                    "-0.90",
+                    "0.52",
+                    "0.24",
+                    "-475.00%",
+                    "1.01",
+                    "0.59"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": true,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "",
+              "context_sources": [
+                {
+                  "pdf_page": 8,
+                  "local_pdf": "/pdf/dirui-2025#page=8"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "2025年",
+                  "2024年",
+                  "",
+                  "本年比上年增减",
+                  "2023年",
+                  ""
+                ],
+                "matched": false,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "",
+                  "调整前",
+                  "调整后",
+                  "调整后",
+                  "调整前",
+                  "调整后"
+                ],
+                "matched": false,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "基本每股收益（元/股）",
+                  "-0.90",
+                  "0.52",
+                  "0.24",
+                  "-475.00%",
+                  "1.01",
+                  "0.59"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": true,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "",
+            "context_sources": [
+              {
+                "pdf_page": 8,
+                "local_pdf": "/pdf/dirui-2025#page=8"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dirui-2025-p8-table0-row8-v3",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 8,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": " | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 |  /  |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n本页表格上方未识别到单位，请核对原页\n加权平均净资产收益率 | -14.51% | 6.99% 3.47%2024年末 |  | -17.98%本年末比上年 | 13.84% 8.24%2023年末 | ",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=8",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 0,
+          "row_index": 8,
+          "row_indices": [
+            8
+          ],
+          "row_label": "加权平均净资产收益率",
+          "table_header": " | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 |  /  |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后",
+          "header_present": true,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "context_pages": [
+            8
+          ],
+          "local_pdf": "/pdf/dirui-2025#page=8",
+          "bm25_rank": 5,
+          "vector_rank": 3,
+          "focus_terms": [
+            "营业收入"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/8.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "2025年",
+                    "2024年",
+                    "",
+                    "本年比上年增减",
+                    "2023年",
+                    ""
+                  ],
+                  "matched": false,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "调整前",
+                    "调整后",
+                    "调整后",
+                    "调整前",
+                    "调整后"
+                  ],
+                  "matched": false,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "加权平均净资产收益率",
+                    "-14.51%",
+                    "6.99% 3.47%2024年末",
+                    "",
+                    "-17.98%本年末比上年",
+                    "13.84% 8.24%2023年末",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": true,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "",
+              "context_sources": [
+                {
+                  "pdf_page": 8,
+                  "local_pdf": "/pdf/dirui-2025#page=8"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "2025年",
+                  "2024年",
+                  "",
+                  "本年比上年增减",
+                  "2023年",
+                  ""
+                ],
+                "matched": false,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "",
+                  "调整前",
+                  "调整后",
+                  "调整后",
+                  "调整前",
+                  "调整后"
+                ],
+                "matched": false,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "加权平均净资产收益率",
+                  "-14.51%",
+                  "6.99% 3.47%2024年末",
+                  "",
+                  "-17.98%本年末比上年",
+                  "13.84% 8.24%2023年末",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": true,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "",
+            "context_sources": [
+              {
+                "pdf_page": 8,
+                "local_pdf": "/pdf/dirui-2025#page=8"
+              }
+            ]
+          }
+        }
+      ],
+      "preview": "/preview/dirui-2025/8.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "2025年",
+                "2024年",
+                "",
+                "本年比上年增减",
+                "2023年",
+                ""
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "",
+                "",
+                "调整前",
+                "调整后",
+                "调整后",
+                "调整前",
+                "调整后"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "营业收入（元）",
+                "807,057,922.69",
+                "1,217,807,735.16",
+                "977,237,480.26",
+                "-17.41%",
+                "1,378,059,471.02",
+                "1,112,115,355.95"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 8,
+              "local_pdf": "/pdf/dirui-2025#page=8"
+            }
+          ]
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "2025年",
+              "2024年",
+              "",
+              "本年比上年增减",
+              "2023年",
+              ""
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "",
+              "",
+              "调整前",
+              "调整后",
+              "调整后",
+              "调整前",
+              "调整后"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "营业收入（元）",
+              "807,057,922.69",
+              "1,217,807,735.16",
+              "977,237,480.26",
+              "-17.41%",
+              "1,378,059,471.02",
+              "1,112,115,355.95"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 8,
+            "local_pdf": "/pdf/dirui-2025#page=8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dirui-2025-p218-table2-row2-v3",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 218,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "source_table_image",
+      "text": " |  |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 | \n单位：元\n业务类型 |  |  | 764,347,137.04 |  |  | 471,274,058.46 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 764,347,137.04 |  |  | 471,274,058.46 |  | ",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=218",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "table_id": 2,
+      "row_index": 2,
+      "row_indices": [
+        2
+      ],
+      "row_label": "业务类型",
+      "table_header": " |  |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 | ",
+      "header_present": true,
+      "unit": "单位：元",
+      "context_pages": [
+        218
+      ],
+      "score": 0.02658450704225352,
+      "bm25_rank": 20,
+      "vector_rank": 11,
+      "local_pdf": "/pdf/dirui-2025#page=218",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "营业收入"
+      ],
+      "related_fragments": [
+        {
+          "id": "dirui-2025-p218-v2-14103",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 218,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "paragraph",
+          "text": "可收回金额按公允价值减去处置费用后的净额确定□适用 不适用可收回金额按预计未来现金流量的现值确定□适用 不适用前述信息与以前年度减值测试采用的信息或外部信息明显不一致的差异原因无公司以前年度减值测试采用信息与当年实际情况明显不一致的差异原因无\n（3） 其他说明\n无\n4、营业收入和营业成本\n单位：元营业收入、营业成本的分解信息：\n单位：元",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=218",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/dirui-2025#page=218",
+          "bm25_rank": 33,
+          "vector_rank": 710,
+          "focus_terms": [
+            "营业收入"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/218.png"
+        }
+      ],
+      "preview": "/preview/dirui-2025/218.png",
+      "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+      "display_tables": [],
+      "display_table": null
+    },
+    {
+      "id": "dirui-2025-p186-table1-row2-v3",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 186,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "source_table_image",
+      "text": " |  |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 | \n单位：元\n业务类型 |  |  | 807,057,922.69 |  |  | 479,608,236.48 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 807,057,922.69 |  |  | 479,608,236.48 |  | ",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=186",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "table_id": 1,
+      "row_index": 2,
+      "row_indices": [
+        2
+      ],
+      "row_label": "业务类型",
+      "table_header": " |  |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 |  |  | 营业收入 |  |  | 营业成本 | ",
+      "header_present": true,
+      "unit": "单位：元",
+      "context_pages": [
+        186
+      ],
+      "score": 0.026547116736990152,
+      "bm25_rank": 19,
+      "vector_rank": 12,
+      "local_pdf": "/pdf/dirui-2025#page=186",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "营业收入"
+      ],
+      "related_fragments": [
+        {
+          "id": "dirui-2025-p186-v2-13850",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 186,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": " | 与主营业务无关的业 |  | 4,150,972.09 | 主要是出租固定资产 | 5,897,648.77 | 主要是出租固定资产；本页表格上方未识别到单位，请核对原页\n| 务收入小计 |  |  |  |  |\n| 二、不具备商业实质 |  |  |  |  |\n| 的收入 |  |  |  |  |\n| 不具备商业实质的收 |  | 0.00 | - | 0.00 | -\n| 入小计 |  |  |  |  |\n| 营业收入扣除后金额 |  | 802,906,950.60 | - | 971,339,831.49 | -",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=186",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 1,
+          "row_indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "row_label": " |  |  |  |  | ",
+          "table_header": " | 与主营业务无关的业 |  | 4,150,972.09 | 主要是出租固定资产 | 5,897,648.77 | 主要是出租固定资产",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": true,
+          "local_pdf": "/pdf/dirui-2025#page=186",
+          "bm25_rank": 34,
+          "vector_rank": 213,
+          "focus_terms": [
+            "营业收入"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/186.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "不具备商业实质的收",
+                    "",
+                    "0.00",
+                    "-",
+                    "0.00",
+                    "-"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "的收入",
+              "context_sources": []
+            },
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "营业收入扣除后金额",
+                    "",
+                    "802,906,950.60",
+                    "-",
+                    "971,339,831.49",
+                    "-"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "入小计",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "不具备商业实质的收",
+                  "",
+                  "0.00",
+                  "-",
+                  "0.00",
+                  "-"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "的收入",
+            "context_sources": []
+          }
+        },
+        {
+          "id": "dirui-2025-p186-v2-13849",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 186,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "paragraph",
+          "text": "营业收入、营业成本的分解信息：\n单位：元",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=186",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/dirui-2025#page=186",
+          "bm25_rank": 30,
+          "vector_rank": 74,
+          "focus_terms": [
+            "营业收入"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/186.png"
+        }
+      ],
+      "preview": "/preview/dirui-2025/186.png",
+      "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+      "display_tables": [],
+      "display_table": null
+    },
+    {
+      "id": "dirui-2025-p210-v2-14026",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 210,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "会计政策的规定，公司前期差错采用追溯重述法，本次更正涉及调整的年限为2023、2024年。涉及科目为应收账款、存货、合同负债、营业收入、营业成本、销售费用、财务费用等项目。前期会计差错更正对合并财务报表以及母公司财务报表均有影响。 |  | 其他流动资产 | 57,807,277.51；本页表格上方\n|  | 营业收入 | -265,944,115.07\n|  | 营业成本 | -136,719,164.56\n|  | 销售费用 | 10,833,545.92\n|  | 财务费用 | 2,919,311.19\n|  | 信用减值损失 | 6,200,697.63\n|  | 资产减值损失 | -106,078.53",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=210",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 0,
+      "row_index": 6,
+      "row_indices": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "row_label": " |  |  |  |  | ",
+      "table_header": "会计政策的规定，公司前期差错采用追溯重述法，本次更正涉及调整的年限为2023、2024年。涉及科目为应收账款、存货、合同负债、营业收入、营业成本、销售费用、财务费用等项目。前期会计差错更正对合并财务报表以及母公司财务报表均有影响。 |  | 其他流动资产 | 57,807,277.51",
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "header_present": true,
+      "score": 0.013157894736842105,
+      "bm25_rank": 16,
+      "vector_rank": 690,
+      "local_pdf": "/pdf/dirui-2025#page=210",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "营业收入"
+      ],
+      "related_fragments": [
+        {
+          "id": "dirui-2025-p210-v2-14032",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 210,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "会计政策的规定，公司前期差错采用追溯重述法，本次更正涉及调整的年限为2023、2024年。涉及科目为应收账款、存货、合同负债、营业收入、营业成本、销售费用、财务费用等项目。前期会计差错更正对合并财务报表以及母公司财务报表均有影响。 |  | 其他流动资产 | 57,807,277.51；本页表格上方\n|  | 营业收入 | -240,570,254.90\n|  | 营业成本 | -211,605,263.52\n|  | 销售费用 | 27,162,227.13\n|  | 财务费用 | 26,742,586.52\n|  | 信用减值损失 | 6,616,409.19\n|  | 资产减值损失 | -535,082.34",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=210",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 38,
+          "row_indices": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "row_label": " |  |  |  |  | ",
+          "table_header": "会计政策的规定，公司前期差错采用追溯重述法，本次更正涉及调整的年限为2023、2024年。涉及科目为应收账款、存货、合同负债、营业收入、营业成本、销售费用、财务费用等项目。前期会计差错更正对合并财务报表以及母公司财务报表均有影响。 |  | 其他流动资产 | 57,807,277.51",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": true,
+          "local_pdf": "/pdf/dirui-2025#page=210",
+          "bm25_rank": 18,
+          "vector_rank": 715,
+          "focus_terms": [
+            "营业收入"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/210.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "营业收入",
+                    "-240,570,254.90"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "营业成本",
+                    "-211,605,263.52"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "销售费用",
+                    "27,162,227.13"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "财务费用",
+                    "26,742,586.52"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "信用减值损失",
+                    "6,616,409.19"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "资产减值损失",
+                    "-535,082.34"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "对2024年12月31日/2024年度合并财务报表的影响：",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "",
+                  "营业收入",
+                  "-240,570,254.90"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "",
+                  "营业成本",
+                  "-211,605,263.52"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "",
+                  "销售费用",
+                  "27,162,227.13"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "",
+                  "财务费用",
+                  "26,742,586.52"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "",
+                  "信用减值损失",
+                  "6,616,409.19"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "",
+                  "资产减值损失",
+                  "-535,082.34"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "对2024年12月31日/2024年度合并财务报表的影响：",
+            "context_sources": []
+          }
+        },
+        {
+          "id": "dirui-2025-p210-v2-14034",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 210,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "会计政策的规定，公司前期差错采用追溯重述法，本次更正涉及调整的年限为2023、2024年。涉及科目为应收账款、存货、合同负债、营业收入、营业成本、销售费用、财务费用等项目。前期会计差错更正对合并财务报表以及母公司财务报表均有影响。 |  | 其他流动资产 | 57,807,277.51；本页表格上方\n|  | 递延所得税资产 | -912,199.03\n|  | 合同负债 | 204,878,063.06\n|  | 其他应付款 | 31,968,739.04\n|  | 其他流动负债 | 26,634,148.20",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=210",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 49,
+          "row_indices": [
+            49,
+            50,
+            51,
+            52
+          ],
+          "row_label": " |  |  | ",
+          "table_header": "会计政策的规定，公司前期差错采用追溯重述法，本次更正涉及调整的年限为2023、2024年。涉及科目为应收账款、存货、合同负债、营业收入、营业成本、销售费用、财务费用等项目。前期会计差错更正对合并财务报表以及母公司财务报表均有影响。 |  | 其他流动资产 | 57,807,277.51",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": true,
+          "local_pdf": "/pdf/dirui-2025#page=210",
+          "bm25_rank": 22,
+          "vector_rank": 791,
+          "focus_terms": [
+            "营业收入"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/210.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "递延所得税资产",
+                    "-912,199.03"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "合同负债",
+                    "204,878,063.06"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "其他应付款",
+                    "31,968,739.04"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "其他流动负债",
+                    "26,634,148.20"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "对2024年12月31日/年度母公司财务报表的影响：",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "",
+                  "递延所得税资产",
+                  "-912,199.03"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "",
+                  "合同负债",
+                  "204,878,063.06"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "",
+                  "其他应付款",
+                  "31,968,739.04"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "",
+                  "其他流动负债",
+                  "26,634,148.20"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "对2024年12月31日/年度母公司财务报表的影响：",
+            "context_sources": []
+          }
+        }
+      ],
+      "preview": "/preview/dirui-2025/210.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "",
+                "营业收入",
+                "-265,944,115.07"
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "",
+                "",
+                "营业成本",
+                "-136,719,164.56"
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "",
+                "",
+                "销售费用",
+                "10,833,545.92"
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "",
+                "",
+                "财务费用",
+                "2,919,311.19"
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "",
+                "",
+                "信用减值损失",
+                "6,200,697.63"
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "",
+                "",
+                "资产减值损失",
+                "-106,078.53"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "",
+              "营业收入",
+              "-265,944,115.07"
+            ],
+            "matched": true,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "",
+              "",
+              "营业成本",
+              "-136,719,164.56"
+            ],
+            "matched": true,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "",
+              "",
+              "销售费用",
+              "10,833,545.92"
+            ],
+            "matched": true,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "",
+              "",
+              "财务费用",
+              "2,919,311.19"
+            ],
+            "matched": true,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "",
+              "",
+              "信用减值损失",
+              "6,200,697.63"
+            ],
+            "matched": true,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "",
+              "",
+              "资产减值损失",
+              "-106,078.53"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "",
+        "context_sources": []
+      }
+    },
+    {
+      "id": "dirui-2025-p57-table0-row1-v3",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 57,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "kind": "source_table_image",
+      "text": " | 公司名称 |  |  | 公司类型 |  |  | 主要业务 |  |  | 注册资本 |  |  | 总资产 |  |  | 净资产 |  |  | 营业收入 |  |  | 营业利润 |  |  | 净利润 | \n单位：元\n宁波瑞源生物科技有限公司 |  |  | 参股公司 |  |  | 体外诊断试剂 |  |  | 12543491 |  |  | 488,068,546.56 |  |  | 442,711,556.28 |  |  | 176,573,158.08 |  |  | 54,620,273.37 |  |  | 48,577,306.86 |  | ",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=57",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "table_id": 0,
+      "row_index": 1,
+      "row_indices": [
+        1
+      ],
+      "row_label": "宁波瑞源生物科技有限公司",
+      "table_header": " | 公司名称 |  |  | 公司类型 |  |  | 主要业务 |  |  | 注册资本 |  |  | 总资产 |  |  | 净资产 |  |  | 营业收入 |  |  | 营业利润 |  |  | 净利润 | ",
+      "header_present": true,
+      "unit": "单位：元",
+      "context_pages": [
+        57
+      ],
+      "score": 0.009345794392523364,
+      "bm25_rank": 47,
+      "vector_rank": 594,
+      "local_pdf": "/pdf/dirui-2025#page=57",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "营业收入"
+      ],
+      "related_fragments": [],
+      "preview": "/preview/dirui-2025/57.png",
+      "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+      "display_tables": [],
+      "display_table": null
+    },
+    {
+      "id": "dirui-2025-p100-v2-13159",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 100,
+      "section": "第五节 重要事项",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n其他流动负债 | 25,083,433.22 | 51,717,581.42 | 49,737,783.24 | 49,737,783.24 | 同上\n未分配利润 | 1,238,553,186.14 | 1,161,787,611.33 | 844,897,594.77 | 844,897,594.77 | 同上\n营业收入 | 1,217,807,735.16 | 977,237,480.26 | 807,057,922.69 | 807,057,922.69 | 同上",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=100",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 0,
+      "row_index": 0,
+      "row_indices": [
+        0,
+        1,
+        2
+      ],
+      "row_label": "其他流动负债 | 未分配利润 | 营业收入",
+      "table_header": "续表或无明确表头（列含义需查看原页）",
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "header_present": false,
+      "score": 0.008849557522123894,
+      "bm25_rank": 53,
+      "vector_rank": 558,
+      "local_pdf": "/pdf/dirui-2025#page=100",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "营业收入"
+      ],
+      "related_fragments": [
+        {
+          "id": "dirui-2025-p100-v2-13157",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 100,
+          "section": "第五节 重要事项",
+          "scope": "未指定口径",
+          "kind": "paragraph",
+          "text": "注：2024 年末资产负债表项目调整前金额为 2023 年追溯调整后顺延至 2024 年末的调整前金额。\n七、与上年度财务报告相比，合并报表范围发生变化的情况说明\n适用 □不适用\n香港迪瑞有限公司已于 2025 年 12 月 19 日依据香港特别行政区相关法律法规完成注销程序，并取得注销证明文件。截至\n2025 年 12 月 31 日，该公司的法律主体资格已依法终止，不再存续。\n八、聘任、解聘会计师事务所情况",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=100",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/dirui-2025#page=100",
+          "bm25_rank": 26,
+          "vector_rank": 589,
+          "focus_terms": [
+            "营业收入"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/100.png"
+        }
+      ],
+      "preview": "/preview/dirui-2025/100.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "营业收入",
+                "1,217,807,735.16",
+                "977,237,480.26",
+                "807,057,922.69",
+                "807,057,922.69",
+                "同上"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "营业收入",
+              "1,217,807,735.16",
+              "977,237,480.26",
+              "807,057,922.69",
+              "807,057,922.69",
+              "同上"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "",
+        "context_sources": []
+      }
+    }
+  ],
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "迪瑞医疗2025年营业收入为807,057,922.69元。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S1",
+            "quote": " | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 | \n |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n营业收入（元） | 807,057,922.69 | 1,217,807,735.16 | 977,237,480.26 | -17.41%"
+          }
+        ]
+      },
+      {
+        "text": "迪瑞医疗2024年调整前营业收入为1,217,807,735.16元。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S1",
+            "quote": " | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 | \n |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n营业收入（元） | 807,057,922.69 | 1,217,807,735.16 | 977,237,480.26 | -17.41%"
+          }
+        ]
+      },
+      {
+        "text": "迪瑞医疗2024年调整后营业收入为977,237,480.26元。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S1",
+            "quote": " | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 | \n |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n营业收入（元） | 807,057,922.69 | 1,217,807,735.16 | 977,237,480.26 | -17.41%"
+          }
+        ]
+      },
+      {
+        "text": "以2024年调整后营业收入为基数，2025年营业收入同比下降17.41%。计算：（807,057,922.69元－977,237,480.26元）÷977,237,480.26元×100%≈－17.41%。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S1",
+            "quote": " | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 | \n |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n营业收入（元） | 807,057,922.69 | 1,217,807,735.16 | 977,237,480.26 | -17.41%"
+          }
+        ]
+      }
+    ],
+    "gaps": [],
+    "sources": [
+      {
+        "id": "dirui-2025-p8-table0-row2-v3",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 8,
+        "section": "第二节 公司简介和主要财务指标",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=8",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=8",
+        "verification": "自动关联原文表头，待核对原PDF",
+        "source_id": "S1",
+        "content": "本页表格上方未识别到单位，请核对原页\n | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 | \n |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n营业收入（元） | 807,057,922.69 | 1,217,807,735.16 | 977,237,480.26 | -17.41% | 1,378,059,471.02 | 1,112,115,355.95",
+        "context_pages": [
+          8
+        ]
+      },
+      {
+        "id": "dirui-2025-p8-table0-row6-v3",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 8,
+        "section": "第二节 公司简介和主要财务指标",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=8",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=8",
+        "verification": "自动关联原文表头，待核对原PDF",
+        "source_id": "S2",
+        "content": "本页表格上方未识别到单位，请核对原页\n | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 | \n |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n基本每股收益（元/股） | -0.90 | 0.52 | 0.24 | -475.00% | 1.01 | 0.59",
+        "context_pages": [
+          8
+        ]
+      },
+      {
+        "id": "dirui-2025-p8-table0-row8-v3",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 8,
+        "section": "第二节 公司简介和主要财务指标",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=8",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=8",
+        "verification": "自动关联原文表头，待核对原PDF",
+        "source_id": "S3",
+        "content": "本页表格上方未识别到单位，请核对原页\n | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 | \n |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n加权平均净资产收益率 | -14.51% | 6.99% 3.47%2024年末 |  | -17.98%本年末比上年 | 13.84% 8.24%2023年末 |",
+        "context_pages": [
+          8
+        ]
+      },
+      {
+        "id": "dirui-2025-p218-v2-14103",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 218,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=218",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=218",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S4",
+        "content": "可收回金额按公允价值减去处置费用后的净额确定□适用 不适用可收回金额按预计未来现金流量的现值确定□适用 不适用前述信息与以前年度减值测试采用的信息或外部信息明显不一致的差异原因无公司以前年度减值测试采用信息与当年实际情况明显不一致的差异原因无\n（3） 其他说明\n无\n4、营业收入和营业成本\n单位：元营业收入、营业成本的分解信息：\n单位：元",
+        "context_pages": []
+      },
+      {
+        "id": "dirui-2025-p186-v2-13849",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 186,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=186",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=186",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S5",
+        "content": "营业收入、营业成本的分解信息：\n单位：元",
+        "context_pages": []
+      },
+      {
+        "id": "dirui-2025-p100-v2-13157",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 100,
+        "section": "第五节 重要事项",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=100",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=100",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S6",
+        "content": "注：2024 年末资产负债表项目调整前金额为 2023 年追溯调整后顺延至 2024 年末的调整前金额。\n七、与上年度财务报告相比，合并报表范围发生变化的情况说明\n适用 □不适用\n香港迪瑞有限公司已于 2025 年 12 月 19 日依据香港特别行政区相关法律法规完成注销程序，并取得注销证明文件。截至\n2025 年 12 月 31 日，该公司的法律主体资格已依法终止，不再存续。\n八、聘任、解聘会计师事务所情况",
+        "context_pages": []
+      }
+    ],
+    "coverage": {
+      "requested": [
+        "迪瑞医疗"
+      ],
+      "included": [
+        "迪瑞医疗"
+      ],
+      "missing": []
+    },
+    "excluded_count": 8,
+    "run_id": "20261204T145022Z-58abee43",
+    "model": "gpt-6.2-sol",
+    "usage": {
+      "input_tokens": 2592,
+      "input_tokens_details": {
+        "cache_write_tokens": 2589,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2589
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 681,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 3273
+    },
+    "api_called": true,
+    "notice": "已检查引用编号和引文能否回到原文；尚未人工核验答案的含义、数字及计算。"
+  }
+}

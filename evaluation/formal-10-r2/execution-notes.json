@@ -1,0 +1,7 @@
+{
+  "network_blocked_attempts": 10,
+  "diagnosis": "Windows socket WinError10013; unauthenticated probe also blocked before permission. No model responses or usage returned.",
+  "resolution": "Network permission granted, unauthenticated probe HTTP401; original process could not be stopped from new permission context, fresh service on18632. No retrieval/generation code changes.",
+  "resume": "Same frozen protocol and code, separate archived failed attempts; one new real request per case; no automatic paid retries.",
+  "actual_runtime_url": "http://127.0.0.1:18632"
+}

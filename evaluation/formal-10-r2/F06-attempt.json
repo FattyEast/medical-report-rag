@@ -1,0 +1,38 @@
+{
+  "id": "F06",
+  "started_at": "2026-12-04T23:26:59.267329+08:00",
+  "question": "开立医疗2025年经营活动产生的现金流量净额较2024年下降，年报说明的主要原因是什么？请列出2025年净额、2024年净额及年报提到的两项主要现金支出增加额，区分公司解释与自行推测，并附出处。",
+  "status": "response_saved",
+  "automatic_retries": 0,
+  "run_id": "20261204T152721Z-f0ec1431",
+  "answer_status": "answered",
+  "api_called": true,
+  "usage": {
+    "input_tokens": 2914,
+    "input_tokens_details": {
+      "cache_write_tokens": 2911,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 2911
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 871,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 3785
+  },
+  "coverage": {
+    "requested": [
+      "开立医疗"
+    ],
+    "included": [
+      "开立医疗"
+    ],
+    "missing": []
+  },
+  "claim_count": 5,
+  "finished_at": "2026-12-04T23:27:21.437259+08:00",
+  "seconds": 22.17
+}

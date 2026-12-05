@@ -1,0 +1,80 @@
+{
+  "reviewed_by": "assistant",
+  "user_reviewed": false,
+  "reference_pages_visually_checked": {
+    "united-imaging-2025": [
+      14
+    ],
+    "mindray-2025": [
+      20,
+      215,
+      222
+    ],
+    "wandong-2025": [
+      6,
+      7
+    ],
+    "sonoscape-2025": [
+      10,
+      54
+    ],
+    "chison-2025": [
+      11,
+      40
+    ],
+    "iray-2025": [
+      13
+    ],
+    "autobio-2025": [
+      8
+    ],
+    "snibe-2025": [
+      8
+    ],
+    "maccura-2025": [
+      8
+    ],
+    "dirui-2025": [
+      8,
+      148
+    ]
+  },
+  "note": "联影14和迈瑞20页图像在此前同日基础测试已核对，其余本轮复核；非全报告核验。",
+  "supplemental_cashflow_statement_text_matches": {
+    "united-imaging-2025": [
+      229,
+      230
+    ],
+    "mindray-2025": [
+      215
+    ],
+    "wandong-2025": [
+      83
+    ],
+    "sonoscape-2025": [
+      108
+    ],
+    "chison-2025": [
+      120
+    ],
+    "iray-2025": [
+      152,
+      153
+    ],
+    "autobio-2025": [
+      122,
+      123
+    ],
+    "snibe-2025": [
+      87,
+      88
+    ],
+    "maccura-2025": [
+      96
+    ],
+    "dirui-2025": [
+      127,
+      128
+    ]
+  }
+}

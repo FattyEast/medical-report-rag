@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "scope_amounts": true,
+  "panoramic_cards": 10,
+  "local_pdf": true,
+  "mobile_no_page_overflow": true,
+  "foreign_origin_rejected": true,
+  "paid_api_calls": 0
+}

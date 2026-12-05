@@ -1,0 +1,1682 @@
+{
+  "query": "仅比较已入库的这10家公司：联影医疗、迈瑞医疗、万东医疗、开立医疗、祥生医疗、奕瑞科技、安图生物、新产业、迈克生物、迪瑞医疗。请逐家列出2025年全年公司营业收入（亿元，保留两位小数）及出处，按收入从高到低排序，并指出前三名。必须覆盖全部10家，不能以产品或地区收入代替公司总收入；缺少哪家依据请明确说明，不能把部分公司排名说成全部排名。",
+  "mode": "hybrid",
+  "company_filter": "联影医疗、迈瑞医疗、万东医疗、开立医疗、祥生医疗、奕瑞科技、安图生物、新产业、迈克生物、迪瑞医疗",
+  "company_coverage": {
+    "requested": [
+      "联影医疗",
+      "迈瑞医疗",
+      "万东医疗",
+      "开立医疗",
+      "祥生医疗",
+      "奕瑞科技",
+      "安图生物",
+      "新产业",
+      "迈克生物",
+      "迪瑞医疗"
+    ],
+    "returned": [
+      "联影医疗",
+      "迈瑞医疗",
+      "万东医疗",
+      "开立医疗",
+      "祥生医疗",
+      "奕瑞科技",
+      "安图生物",
+      "新产业",
+      "迈克生物",
+      "迪瑞医疗"
+    ],
+    "balanced": true
+  },
+  "query_plan": {
+    "keywords": [
+      "仅",
+      "比较",
+      "已",
+      "入库",
+      "这",
+      "10",
+      "家",
+      "逐家",
+      "列出",
+      "全年",
+      "营业收入",
+      "亿元",
+      "保留",
+      "两位",
+      "小数",
+      "出处",
+      "按",
+      "收入",
+      "从",
+      "高到",
+      "低",
+      "排序",
+      "并",
+      "指出",
+      "前三名",
+      "必须",
+      "覆盖",
+      "全部",
+      "不能",
+      "以",
+      "产品",
+      "或",
+      "地区",
+      "代替",
+      "总收入",
+      "缺少",
+      "哪家",
+      "依据",
+      "明确",
+      "说明",
+      "把",
+      "部分",
+      "排名",
+      "说成"
+    ],
+    "financial_terms": [
+      "营业收入"
+    ],
+    "explanations": [],
+    "intent": "amount",
+    "requested_scope": "unspecified",
+    "unknown_scope_retained": false
+  },
+  "notice": "混合检索按公司和指标逐项找依据，并复查原PDF表格。公司出现或页码命中不等于问题已有完整答案。",
+  "results": [
+    {
+      "id": "united-imaging-2025-p14-recovered-t1-r1",
+      "report_id": "united-imaging-2025",
+      "company": "联影医疗",
+      "report_period": "2025",
+      "pdf_page": 14,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "kind": "recovered_table_row",
+      "text": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 13,800,251,663.95 | 10,300,104,386.97 | 33.98 | 11,410,765,602.39",
+      "row_label": "营业收入",
+      "table_header": "主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年",
+      "table_id": 1,
+      "row_index": 1,
+      "row_indices": [
+        1
+      ],
+      "header_present": true,
+      "unit": "单位：元 币种：人民币",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "主要会计数据",
+              "2025年",
+              "2024年",
+              "本期比上年同期增减(%)",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "营业收入",
+              "13,800,251,663.95",
+              "10,300,104,386.97",
+              "33.98",
+              "11,410,765,602.39"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "单位：元 币种：人民币",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 14,
+            "local_pdf": "/pdf/united-imaging-2025#page=14"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "主要会计数据",
+                "2025年",
+                "2024年",
+                "本期比上年同期增减(%)",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "营业收入",
+                "13,800,251,663.95",
+                "10,300,104,386.97",
+                "33.98",
+                "11,410,765,602.39"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "单位：元 币种：人民币",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 14,
+              "local_pdf": "/pdf/united-imaging-2025#page=14"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/united-imaging-2025#page=14",
+      "preview": "/preview/united-imaging-2025/14.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233728.PDF#page=14",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "mindray-2025-p20-recovered-t2-r1",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 20,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "kind": "recovered_table_row",
+      "text": "行标签单位：（元）\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n营业收入（元） | 33,282,159,404.00 | 36,725,749,548.00 | -9.38% | 34,931,900,884.00",
+      "row_label": "营业收入（元）",
+      "table_header": " | 2025年 | 2024年 | 本年比上年增减 | 2023年",
+      "table_id": 2,
+      "row_index": 1,
+      "row_indices": [
+        1
+      ],
+      "header_present": true,
+      "unit": "行标签单位：（元）",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "2025年",
+              "2024年",
+              "本年比上年增减",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "营业收入（元）",
+              "33,282,159,404.00",
+              "36,725,749,548.00",
+              "-9.38%",
+              "34,931,900,884.00"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "行标签单位：（元）",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 20,
+            "local_pdf": "/pdf/mindray-2025#page=20"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "2025年",
+                "2024年",
+                "本年比上年增减",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "营业收入（元）",
+                "33,282,159,404.00",
+                "36,725,749,548.00",
+                "-9.38%",
+                "34,931,900,884.00"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "行标签单位：（元）",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 20,
+              "local_pdf": "/pdf/mindray-2025#page=20"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/mindray-2025#page=20",
+      "preview": "/preview/mindray-2025/20.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "wandong-2025-p6-recovered-t3-r1",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 6,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "kind": "recovered_table_row",
+      "text": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 1,346,993,071.19 | 1,524,354,161.43 | -11.64 | 1,236,669,630.89",
+      "row_label": "营业收入",
+      "table_header": "主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年",
+      "table_id": 3,
+      "row_index": 1,
+      "row_indices": [
+        1
+      ],
+      "header_present": true,
+      "unit": "单位：元 币种：人民币",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "主要会计数据",
+              "2025年",
+              "2024年",
+              "本期比上年同期增减(%)",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "营业收入",
+              "1,346,993,071.19",
+              "1,524,354,161.43",
+              "-11.64",
+              "1,236,669,630.89"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "单位：元 币种：人民币",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 6,
+            "local_pdf": "/pdf/wandong-2025#page=6"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "主要会计数据",
+                "2025年",
+                "2024年",
+                "本期比上年同期增减(%)",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "营业收入",
+                "1,346,993,071.19",
+                "1,524,354,161.43",
+                "-11.64",
+                "1,236,669,630.89"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "单位：元 币种：人民币",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 6,
+              "local_pdf": "/pdf/wandong-2025#page=6"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/wandong-2025#page=6",
+      "preview": "/preview/wandong-2025/6.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=6",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "sonoscape-2025-p32-recovered-t0-r2",
+      "report_id": "sonoscape-2025",
+      "company": "开立医疗",
+      "report_period": "2025",
+      "pdf_page": 32,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "kind": "recovered_table_row",
+      "text": "单位：元\n | 2025年 |  | 2024年 |  | 同比增减\n | 金额 | 占营业收入比重 | 金额 | 占营业收入比重 | \n营业收入合计 | 2,308,908,666.51 | 100% | 2,013,856,558.55 | 100% | 14.65%",
+      "row_label": "营业收入合计",
+      "table_header": " | 2025年 |  | 2024年 |  | 同比增减 /  | 金额 | 占营业收入比重 | 金额 | 占营业收入比重 | ",
+      "table_id": 0,
+      "row_index": 2,
+      "row_indices": [
+        2
+      ],
+      "header_present": true,
+      "unit": "单位：元",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "2025年",
+              "",
+              "2024年",
+              "",
+              "同比增减"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "",
+              "金额",
+              "占营业收入比重",
+              "金额",
+              "占营业收入比重",
+              ""
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "营业收入合计",
+              "2,308,908,666.51",
+              "100%",
+              "2,013,856,558.55",
+              "100%",
+              "14.65%"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "单位：元",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 32,
+            "local_pdf": "/pdf/sonoscape-2025#page=32"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "2025年",
+                "",
+                "2024年",
+                "",
+                "同比增减"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "",
+                "金额",
+                "占营业收入比重",
+                "金额",
+                "占营业收入比重",
+                ""
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "营业收入合计",
+                "2,308,908,666.51",
+                "100%",
+                "2,013,856,558.55",
+                "100%",
+                "14.65%"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "单位：元",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 32,
+              "local_pdf": "/pdf/sonoscape-2025#page=32"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/sonoscape-2025#page=32",
+      "preview": "/preview/sonoscape-2025/32.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=32",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "chison-2025-p11-recovered-t0-r1",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 11,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "kind": "recovered_table_row",
+      "text": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 435,809,891.23 | 468,697,167.84 | -7.02 | 483,841,135.63",
+      "row_label": "营业收入",
+      "table_header": "主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年",
+      "table_id": 0,
+      "row_index": 1,
+      "row_indices": [
+        1
+      ],
+      "header_present": true,
+      "unit": "单位：元 币种：人民币",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "主要会计数据",
+              "2025年",
+              "2024年",
+              "本期比上年同期增减(%)",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "营业收入",
+              "435,809,891.23",
+              "468,697,167.84",
+              "-7.02",
+              "483,841,135.63"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "单位：元 币种：人民币",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 11,
+            "local_pdf": "/pdf/chison-2025#page=11"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "主要会计数据",
+                "2025年",
+                "2024年",
+                "本期比上年同期增减(%)",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "营业收入",
+                "435,809,891.23",
+                "468,697,167.84",
+                "-7.02",
+                "483,841,135.63"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "单位：元 币种：人民币",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 11,
+              "local_pdf": "/pdf/chison-2025#page=11"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/chison-2025#page=11",
+      "preview": "/preview/chison-2025/11.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=11",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "iray-2025-p13-recovered-t1-r1",
+      "report_id": "iray-2025",
+      "company": "奕瑞科技",
+      "report_period": "2025",
+      "pdf_page": 13,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "kind": "recovered_table_row",
+      "text": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 2,250,738,368.05 | 1,831,395,031.93 | 22.90 | 1,863,788,559.93",
+      "row_label": "营业收入",
+      "table_header": "主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年",
+      "table_id": 1,
+      "row_index": 1,
+      "row_indices": [
+        1
+      ],
+      "header_present": true,
+      "unit": "单位：元 币种：人民币",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "主要会计数据",
+              "2025年",
+              "2024年",
+              "本期比上年同期增减(%)",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "营业收入",
+              "2,250,738,368.05",
+              "1,831,395,031.93",
+              "22.90",
+              "1,863,788,559.93"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "单位：元 币种：人民币",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 13,
+            "local_pdf": "/pdf/iray-2025#page=13"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "主要会计数据",
+                "2025年",
+                "2024年",
+                "本期比上年同期增减(%)",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "营业收入",
+                "2,250,738,368.05",
+                "1,831,395,031.93",
+                "22.90",
+                "1,863,788,559.93"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "单位：元 币种：人民币",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 13,
+              "local_pdf": "/pdf/iray-2025#page=13"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/iray-2025#page=13",
+      "preview": "/preview/iray-2025/13.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063674.PDF#page=13",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "autobio-2025-p8-recovered-t1-r1",
+      "report_id": "autobio-2025",
+      "company": "安图生物",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "kind": "recovered_table_row",
+      "text": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 4,226,413,277.24 | 4,471,202,509.22 | -5.47 | 4,443,655,727.69",
+      "row_label": "营业收入",
+      "table_header": "主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年",
+      "table_id": 1,
+      "row_index": 1,
+      "row_indices": [
+        1
+      ],
+      "header_present": true,
+      "unit": "单位：元 币种：人民币",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "主要会计数据",
+              "2025年",
+              "2024年",
+              "本期比上年同期增减(%)",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "营业收入",
+              "4,226,413,277.24",
+              "4,471,202,509.22",
+              "-5.47",
+              "4,443,655,727.69"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "单位：元 币种：人民币",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 8,
+            "local_pdf": "/pdf/autobio-2025#page=8"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "主要会计数据",
+                "2025年",
+                "2024年",
+                "本期比上年同期增减(%)",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "营业收入",
+                "4,226,413,277.24",
+                "4,471,202,509.22",
+                "-5.47",
+                "4,443,655,727.69"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "单位：元 币种：人民币",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 8,
+              "local_pdf": "/pdf/autobio-2025#page=8"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/autobio-2025#page=8",
+      "preview": "/preview/autobio-2025/8.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=8",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "snibe-2025-p84-recovered-t1-r1",
+      "report_id": "snibe-2025",
+      "company": "新产业",
+      "report_period": "2025",
+      "pdf_page": 84,
+      "section": "原PDF页面复查",
+      "scope": "合并报表",
+      "kind": "recovered_table_row",
+      "text": "3、合并利润表\n单位：元\n项目 | 2025年度 | 2024年度\n一、营业总收入 | 4,576,759,483.11 | 4,535,404,459.13",
+      "row_label": "一、营业总收入",
+      "table_header": "项目 | 2025年度 | 2024年度",
+      "table_id": 1,
+      "row_index": 1,
+      "row_indices": [
+        1
+      ],
+      "header_present": true,
+      "unit": "单位：元",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "项目",
+              "2025年度",
+              "2024年度"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "一、营业总收入",
+              "4,576,759,483.11",
+              "4,535,404,459.13"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "单位：元",
+        "title": "3、合并利润表",
+        "context_sources": [
+          {
+            "pdf_page": 84,
+            "local_pdf": "/pdf/snibe-2025#page=84"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "项目",
+                "2025年度",
+                "2024年度"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "一、营业总收入",
+                "4,576,759,483.11",
+                "4,535,404,459.13"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "单位：元",
+          "title": "3、合并利润表",
+          "context_sources": [
+            {
+              "pdf_page": 84,
+              "local_pdf": "/pdf/snibe-2025#page=84"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/snibe-2025#page=84",
+      "preview": "/preview/snibe-2025/84.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=84",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "maccura-2025-p8-recovered-t0-r1",
+      "report_id": "maccura-2025",
+      "company": "迈克生物",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "kind": "recovered_table_row",
+      "text": "行标签单位：（元）\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n营业收入（元） | 2,170,468,429.26 | 2,548,756,678.60 | -14.84% | 2,895,769,512.02",
+      "row_label": "营业收入（元）",
+      "table_header": " | 2025年 | 2024年 | 本年比上年增减 | 2023年",
+      "table_id": 0,
+      "row_index": 1,
+      "row_indices": [
+        1
+      ],
+      "header_present": true,
+      "unit": "行标签单位：（元）",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "2025年",
+              "2024年",
+              "本年比上年增减",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "营业收入（元）",
+              "2,170,468,429.26",
+              "2,548,756,678.60",
+              "-14.84%",
+              "2,895,769,512.02"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "行标签单位：（元）",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 8,
+            "local_pdf": "/pdf/maccura-2025#page=8"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "2025年",
+                "2024年",
+                "本年比上年增减",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "营业收入（元）",
+                "2,170,468,429.26",
+                "2,548,756,678.60",
+                "-14.84%",
+                "2,895,769,512.02"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "行标签单位：（元）",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 8,
+              "local_pdf": "/pdf/maccura-2025#page=8"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/maccura-2025#page=8",
+      "preview": "/preview/maccura-2025/8.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225229818.PDF#page=8",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "dirui-2025-p8-recovered-t0-r2",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "kind": "recovered_table_row",
+      "text": "行标签单位：（元）\n | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 | \n |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n营业收入（元） | 807,057,922.69 | 1,217,807,735.16 | 977,237,480.26 | -17.41% | 1,378,059,471.02 | 1,112,115,355.95",
+      "row_label": "营业收入（元）",
+      "table_header": " | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 |  /  |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后",
+      "table_id": 0,
+      "row_index": 2,
+      "row_indices": [
+        2
+      ],
+      "header_present": true,
+      "unit": "行标签单位：（元）",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "2025年",
+              "2024年",
+              "",
+              "本年比上年增减",
+              "2023年",
+              ""
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "",
+              "",
+              "调整前",
+              "调整后",
+              "调整后",
+              "调整前",
+              "调整后"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "营业收入（元）",
+              "807,057,922.69",
+              "1,217,807,735.16",
+              "977,237,480.26",
+              "-17.41%",
+              "1,378,059,471.02",
+              "1,112,115,355.95"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "行标签单位：（元）",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 8,
+            "local_pdf": "/pdf/dirui-2025#page=8"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "2025年",
+                "2024年",
+                "",
+                "本年比上年增减",
+                "2023年",
+                ""
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "",
+                "",
+                "调整前",
+                "调整后",
+                "调整后",
+                "调整前",
+                "调整后"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "营业收入（元）",
+                "807,057,922.69",
+                "1,217,807,735.16",
+                "977,237,480.26",
+                "-17.41%",
+                "1,378,059,471.02",
+                "1,112,115,355.95"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "行标签单位：（元）",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 8,
+              "local_pdf": "/pdf/dirui-2025#page=8"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/dirui-2025#page=8",
+      "preview": "/preview/dirui-2025/8.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=8",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    }
+  ],
+  "retrieval_audit": {
+    "strategy": "按公司、指标与报表口径分别召回，再复查原PDF表格",
+    "searches": [
+      {
+        "company": "联影医疗",
+        "metric": "营业收入",
+        "scope": "unspecified",
+        "query": "联影医疗 2025  营业收入 金额是多少",
+        "candidate_pages": [
+          14,
+          225,
+          95,
+          97,
+          96,
+          16
+        ],
+        "selected_chunk_ids": [
+          "united-imaging-2025-p14-recovered-t1-r1"
+        ]
+      },
+      {
+        "company": "迈瑞医疗",
+        "metric": "营业收入",
+        "scope": "unspecified",
+        "query": "迈瑞医疗 2025  营业收入 金额是多少",
+        "candidate_pages": [
+          96,
+          20,
+          21,
+          118,
+          112,
+          211
+        ],
+        "selected_chunk_ids": [
+          "mindray-2025-p20-recovered-t2-r1"
+        ]
+      },
+      {
+        "company": "万东医疗",
+        "metric": "营业收入",
+        "scope": "unspecified",
+        "query": "万东医疗 2025  营业收入 金额是多少",
+        "candidate_pages": [
+          10,
+          6,
+          173,
+          80,
+          186,
+          24
+        ],
+        "selected_chunk_ids": [
+          "wandong-2025-p6-recovered-t3-r1"
+        ]
+      },
+      {
+        "company": "开立医疗",
+        "metric": "营业收入",
+        "scope": "unspecified",
+        "query": "开立医疗 2025  营业收入 金额是多少",
+        "candidate_pages": [
+          32,
+          184,
+          105,
+          10,
+          36,
+          75
+        ],
+        "selected_chunk_ids": [
+          "sonoscape-2025-p32-recovered-t0-r2"
+        ]
+      },
+      {
+        "company": "祥生医疗",
+        "metric": "营业收入",
+        "scope": "unspecified",
+        "query": "祥生医疗 2025  营业收入 金额是多少",
+        "candidate_pages": [
+          11,
+          46,
+          116,
+          45,
+          52,
+          12
+        ],
+        "selected_chunk_ids": [
+          "chison-2025-p11-recovered-t0-r1"
+        ]
+      },
+      {
+        "company": "奕瑞科技",
+        "metric": "营业收入",
+        "scope": "unspecified",
+        "query": "奕瑞科技 2025  营业收入 金额是多少",
+        "candidate_pages": [
+          263,
+          13,
+          148,
+          14,
+          59,
+          91
+        ],
+        "selected_chunk_ids": [
+          "iray-2025-p13-recovered-t1-r1"
+        ]
+      },
+      {
+        "company": "安图生物",
+        "metric": "营业收入",
+        "scope": "unspecified",
+        "query": "安图生物 2025  营业收入 金额是多少",
+        "candidate_pages": [
+          34,
+          32,
+          8,
+          48,
+          31,
+          9
+        ],
+        "selected_chunk_ids": [
+          "autobio-2025-p8-recovered-t1-r1"
+        ]
+      },
+      {
+        "company": "新产业",
+        "metric": "营业收入",
+        "scope": "unspecified",
+        "query": "新产业 2025  营业收入 金额是多少",
+        "candidate_pages": [
+          189,
+          163,
+          84,
+          76,
+          22,
+          23
+        ],
+        "selected_chunk_ids": [
+          "snibe-2025-p84-recovered-t1-r1"
+        ]
+      },
+      {
+        "company": "迈克生物",
+        "metric": "营业收入",
+        "scope": "unspecified",
+        "query": "迈克生物 2025  营业收入 金额是多少",
+        "candidate_pages": [
+          8,
+          156,
+          38,
+          93,
+          22,
+          155
+        ],
+        "selected_chunk_ids": [
+          "maccura-2025-p8-recovered-t0-r1"
+        ]
+      },
+      {
+        "company": "迪瑞医疗",
+        "metric": "营业收入",
+        "scope": "unspecified",
+        "query": "迪瑞医疗 2025  营业收入 金额是多少",
+        "candidate_pages": [
+          186,
+          218,
+          8,
+          57,
+          100,
+          210
+        ],
+        "selected_chunk_ids": [
+          "dirui-2025-p8-recovered-t0-r2"
+        ]
+      }
+    ],
+    "missing_evidence": [],
+    "original_primary_pages": [
+      {
+        "report_id": "united-imaging-2025",
+        "pdf_page": 244
+      },
+      {
+        "report_id": "mindray-2025",
+        "pdf_page": 118
+      },
+      {
+        "report_id": "wandong-2025",
+        "pdf_page": 31
+      },
+      {
+        "report_id": "sonoscape-2025",
+        "pdf_page": 32
+      },
+      {
+        "report_id": "chison-2025",
+        "pdf_page": 67
+      },
+      {
+        "report_id": "iray-2025",
+        "pdf_page": 263
+      }
+    ]
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "第1名（前三）：迈瑞医疗，2025年全年营业收入为332.82亿元。33,282,159,404.00元 ÷ 100,000,000元/亿元 ≈ 332.82亿元。出处：2025年报告PDF第20页。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S2",
+            "quote": "行标签单位：（元）\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n营业收入（元） | 33,282,159,404.00 | 36,725,749,548.00 | -9.38% | 34,931,900,884.00"
+          }
+        ]
+      },
+      {
+        "text": "第2名（前三）：联影医疗，2025年全年营业收入为138.00亿元。13,800,251,663.95元 ÷ 100,000,000元/亿元 ≈ 138.00亿元。出处：2025年报告PDF第14页。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S1",
+            "quote": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 13,800,251,663.95 | 10,300,104,386.97 | 33.98 | 11,410,765,602.39"
+          }
+        ]
+      },
+      {
+        "text": "第3名（前三）：新产业，2025年全年合并利润表列示的营业总收入为45.77亿元。4,576,759,483.11元 ÷ 100,000,000元/亿元 ≈ 45.77亿元。出处：2025年报告PDF第84页。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S8",
+            "quote": "3、合并利润表\n单位：元\n项目 | 2025年度 | 2024年度\n一、营业总收入 | 4,576,759,483.11 | 4,535,404,459.13"
+          }
+        ]
+      },
+      {
+        "text": "第4名：安图生物，2025年全年营业收入为42.26亿元。4,226,413,277.24元 ÷ 100,000,000元/亿元 ≈ 42.26亿元。出处：2025年报告PDF第8页。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S7",
+            "quote": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 4,226,413,277.24 | 4,471,202,509.22 | -5.47 | 4,443,655,727.69"
+          }
+        ]
+      },
+      {
+        "text": "第5名：开立医疗，2025年全年营业收入合计为23.09亿元。2,308,908,666.51元 ÷ 100,000,000元/亿元 ≈ 23.09亿元。出处：2025年报告PDF第32页。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S4",
+            "quote": "单位：元\n | 2025年 |  | 2024年 |  | 同比增减\n | 金额 | 占营业收入比重 | 金额 | 占营业收入比重 | \n营业收入合计 | 2,308,908,666.51 | 100% | 2,013,856,558.55 | 100% | 14.65%"
+          }
+        ]
+      },
+      {
+        "text": "第6名：奕瑞科技，2025年全年营业收入为22.51亿元。2,250,738,368.05元 ÷ 100,000,000元/亿元 ≈ 22.51亿元。出处：2025年报告PDF第13页。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S6",
+            "quote": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 2,250,738,368.05 | 1,831,395,031.93 | 22.90 | 1,863,788,559.93"
+          }
+        ]
+      },
+      {
+        "text": "第7名：迈克生物，2025年全年营业收入为21.70亿元。2,170,468,429.26元 ÷ 100,000,000元/亿元 ≈ 21.70亿元。出处：2025年报告PDF第8页。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S9",
+            "quote": "行标签单位：（元）\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n营业收入（元） | 2,170,468,429.26 | 2,548,756,678.60 | -14.84% | 2,895,769,512.02"
+          }
+        ]
+      },
+      {
+        "text": "第8名：万东医疗，2025年全年营业收入为13.47亿元。1,346,993,071.19元 ÷ 100,000,000元/亿元 ≈ 13.47亿元。出处：2025年报告PDF第6页。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S3",
+            "quote": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 1,346,993,071.19 | 1,524,354,161.43 | -11.64 | 1,236,669,630.89"
+          }
+        ]
+      },
+      {
+        "text": "第9名：迪瑞医疗，2025年全年营业收入为8.07亿元。807,057,922.69元 ÷ 100,000,000元/亿元 ≈ 8.07亿元。出处：2025年报告PDF第8页。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S10",
+            "quote": "行标签单位：（元）\n | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 | \n |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n营业收入（元） | 807,057,922.69 | 1,217,807,735.16 | 977,237,480.26 | -17.41% | 1,378,059,471.02 | 1,112,115,355.95"
+          }
+        ]
+      },
+      {
+        "text": "第10名：祥生医疗，2025年全年营业收入为4.36亿元。435,809,891.23元 ÷ 100,000,000元/亿元 ≈ 4.36亿元。出处：2025年报告PDF第11页。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S5",
+            "quote": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 435,809,891.23 | 468,697,167.84 | -7.02 | 483,841,135.63"
+          }
+        ]
+      }
+    ],
+    "gaps": [],
+    "sources": [
+      {
+        "id": "united-imaging-2025-p14-recovered-t1-r1",
+        "report_id": "united-imaging-2025",
+        "company": "联影医疗",
+        "report_period": "2025",
+        "pdf_page": 14,
+        "section": "原PDF页面复查",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/united-imaging-2025#page=14",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233728.PDF#page=14",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S1",
+        "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 13,800,251,663.95 | 10,300,104,386.97 | 33.98 | 11,410,765,602.39",
+        "context_pages": [
+          14
+        ]
+      },
+      {
+        "id": "mindray-2025-p20-recovered-t2-r1",
+        "report_id": "mindray-2025",
+        "company": "迈瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 20,
+        "section": "原PDF页面复查",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/mindray-2025#page=20",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S2",
+        "content": "行标签单位：（元）\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n营业收入（元） | 33,282,159,404.00 | 36,725,749,548.00 | -9.38% | 34,931,900,884.00",
+        "context_pages": [
+          20
+        ]
+      },
+      {
+        "id": "wandong-2025-p6-recovered-t3-r1",
+        "report_id": "wandong-2025",
+        "company": "万东医疗",
+        "report_period": "2025",
+        "pdf_page": 6,
+        "section": "原PDF页面复查",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/wandong-2025#page=6",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=6",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S3",
+        "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 1,346,993,071.19 | 1,524,354,161.43 | -11.64 | 1,236,669,630.89",
+        "context_pages": [
+          6
+        ]
+      },
+      {
+        "id": "sonoscape-2025-p32-recovered-t0-r2",
+        "report_id": "sonoscape-2025",
+        "company": "开立医疗",
+        "report_period": "2025",
+        "pdf_page": 32,
+        "section": "原PDF页面复查",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/sonoscape-2025#page=32",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=32",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S4",
+        "content": "单位：元\n | 2025年 |  | 2024年 |  | 同比增减\n | 金额 | 占营业收入比重 | 金额 | 占营业收入比重 | \n营业收入合计 | 2,308,908,666.51 | 100% | 2,013,856,558.55 | 100% | 14.65%",
+        "context_pages": [
+          32
+        ]
+      },
+      {
+        "id": "chison-2025-p11-recovered-t0-r1",
+        "report_id": "chison-2025",
+        "company": "祥生医疗",
+        "report_period": "2025",
+        "pdf_page": 11,
+        "section": "原PDF页面复查",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/chison-2025#page=11",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=11",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S5",
+        "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 435,809,891.23 | 468,697,167.84 | -7.02 | 483,841,135.63",
+        "context_pages": [
+          11
+        ]
+      },
+      {
+        "id": "iray-2025-p13-recovered-t1-r1",
+        "report_id": "iray-2025",
+        "company": "奕瑞科技",
+        "report_period": "2025",
+        "pdf_page": 13,
+        "section": "原PDF页面复查",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/iray-2025#page=13",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063674.PDF#page=13",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S6",
+        "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 2,250,738,368.05 | 1,831,395,031.93 | 22.90 | 1,863,788,559.93",
+        "context_pages": [
+          13
+        ]
+      },
+      {
+        "id": "autobio-2025-p8-recovered-t1-r1",
+        "report_id": "autobio-2025",
+        "company": "安图生物",
+        "report_period": "2025",
+        "pdf_page": 8,
+        "section": "原PDF页面复查",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/autobio-2025#page=8",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=8",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S7",
+        "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 4,226,413,277.24 | 4,471,202,509.22 | -5.47 | 4,443,655,727.69",
+        "context_pages": [
+          8
+        ]
+      },
+      {
+        "id": "snibe-2025-p84-recovered-t1-r1",
+        "report_id": "snibe-2025",
+        "company": "新产业",
+        "report_period": "2025",
+        "pdf_page": 84,
+        "section": "原PDF页面复查",
+        "scope": "合并报表",
+        "local_pdf": "/pdf/snibe-2025#page=84",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=84",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S8",
+        "content": "3、合并利润表\n单位：元\n项目 | 2025年度 | 2024年度\n一、营业总收入 | 4,576,759,483.11 | 4,535,404,459.13",
+        "context_pages": [
+          84
+        ]
+      },
+      {
+        "id": "maccura-2025-p8-recovered-t0-r1",
+        "report_id": "maccura-2025",
+        "company": "迈克生物",
+        "report_period": "2025",
+        "pdf_page": 8,
+        "section": "原PDF页面复查",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/maccura-2025#page=8",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225229818.PDF#page=8",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S9",
+        "content": "行标签单位：（元）\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n营业收入（元） | 2,170,468,429.26 | 2,548,756,678.60 | -14.84% | 2,895,769,512.02",
+        "context_pages": [
+          8
+        ]
+      },
+      {
+        "id": "dirui-2025-p8-recovered-t0-r2",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 8,
+        "section": "原PDF页面复查",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=8",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=8",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S10",
+        "content": "行标签单位：（元）\n | 2025年 | 2024年 |  | 本年比上年增减 | 2023年 | \n |  | 调整前 | 调整后 | 调整后 | 调整前 | 调整后\n营业收入（元） | 807,057,922.69 | 1,217,807,735.16 | 977,237,480.26 | -17.41% | 1,378,059,471.02 | 1,112,115,355.95",
+        "context_pages": [
+          8
+        ]
+      }
+    ],
+    "coverage": {
+      "requested": [
+        "联影医疗",
+        "迈瑞医疗",
+        "万东医疗",
+        "开立医疗",
+        "祥生医疗",
+        "奕瑞科技",
+        "安图生物",
+        "新产业",
+        "迈克生物",
+        "迪瑞医疗"
+      ],
+      "included": [
+        "联影医疗",
+        "迈瑞医疗",
+        "万东医疗",
+        "开立医疗",
+        "祥生医疗",
+        "奕瑞科技",
+        "安图生物",
+        "新产业",
+        "迈克生物",
+        "迪瑞医疗"
+      ],
+      "missing": []
+    },
+    "excluded_count": 0,
+    "run_id": "20261205T011934Z-90ed11c3",
+    "model": "gpt-6.2-sol",
+    "usage": {
+      "input_tokens": 3281,
+      "input_tokens_details": {
+        "cache_write_tokens": 3278,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 3278
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 1791,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 5072
+    },
+    "api_called": true,
+    "notice": "已检查引用编号和引文能否回到原文；尚未人工核验答案的含义、数字及计算。"
+  }
+}

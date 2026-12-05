@@ -1,0 +1,260 @@
+{
+  "question": "仅比较已入库的这10家公司：联影医疗、迈瑞医疗、万东医疗、开立医疗、祥生医疗、奕瑞科技、安图生物、新产业、迈克生物、迪瑞医疗。请逐家列出2025年全年公司营业收入（亿元，保留两位小数）及出处，按收入从高到低排序，并指出前三名。必须覆盖全部10家，不能以产品或地区收入代替公司总收入；缺少哪家依据请明确说明，不能把部分公司排名说成全部排名。",
+  "sources": [
+    {
+      "id": "united-imaging-2025-p54-v2-00265",
+      "report_id": "united-imaging-2025",
+      "company": "联影医疗",
+      "report_period": "2025",
+      "pdf_page": 54,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/united-imaging-2025#page=54",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233728.PDF#page=54",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S1",
+      "content": "2025 年度，公司海外业务实现收入 34.31 亿元，同比大幅增长 51.39%；海外收\n入占公司总营业收入比重达 24.86%，同比提升超 2.86 个百分点，整体收入结构更趋\n均衡。报告期内，公司在全球各区域市场形成了战略清晰、优势互补的协同推进路径，“高举高打、全线突破”的全球化战略全面铺开。\n报告期内，公司业务版图已累计覆盖全球 100 多个国家和地区，2025 年度面向各\n区域发布新产品超 80 款。产品准入端取得丰硕成果：截至报告期末累计逾 150 款产\n品获批上市（年内新增 44 款），其中 75 款获欧盟 CE 认证（年内新增 29 款），58 款",
+      "context_pages": []
+    },
+    {
+      "id": "mindray-2025-p90-v2-02185",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 90,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/mindray-2025#page=90",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=90",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S2",
+      "content": "稳居前三，丰富的产品组合已成功进入全球前 100 家医院中的 87 家。经过多年的持续耕耘，公司的业\n务已遍及 190 多个国家和地区。2025 年的国际业务收入已达人民币 176.50 亿元，占比达到 53%，其中\n国际高端战略客户贡献收入占国际整体收入比例提升至 15%。\n凭借“欧美市场树品牌，新兴市场扩规模”的思路，公司在全球医疗器械市场依然大有可为。例如，\n全球可及市场规模达 1,188 亿美元，公司占有率约 4%，拥有巨大的潜力。\n图：全球及国内可及市场分析资料来源 ：弗若斯特沙利文分析\n1、在欧美等市场以创新突破建立品牌优势",
+      "context_pages": []
+    },
+    {
+      "id": "wandong-2025-p31-table0-row5-v3",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 31,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/wandong-2025#page=31",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=31",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S3",
+      "content": "单位：万元 币种：人民币\n公司名称 | 公司类型 | 主要业务 | 注册资本 | 总资产 | 净资产 | 营业收入 | 营业利润 | 净利润\n苏州万影医疗科技有限公司 | 子公司 | 医疗器械生产销售 | 10,000 | 6,233.52 | 3,621.47 | 970.09 | -2,211.64 | -1,119.95",
+      "context_pages": [
+        31
+      ]
+    },
+    {
+      "id": "chison-2025-p35-v2-06177",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 35,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=35",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=35",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S4",
+      "content": "报告期内，公司实现销售费用率 12.51%，低于同行业其他公司，充分体现了公司极强的产品力以及优秀的合规控制能力。\n2、战略落地分析\n2025 年度，公司在总经理的领导下，全面推进战略落地，取得了一系列成就。\n（1）全球化布局持续深化，市场拓展能力进一步加强。\n报告期内，公司海外市场营业收入占比进一步提升，全球化韧性凸显。\n海外本地化建设进一步升级：海外设立供货基地，提升公司抗风险能力。\n渠道持续深化： 公司成功入围欧洲主流国家级招标项目，销售网络覆盖全球 100 多个国家和地区。",
+      "context_pages": []
+    },
+    {
+      "id": "iray-2025-p60-v2-07453",
+      "report_id": "iray-2025",
+      "company": "奕瑞科技",
+      "report_period": "2025",
+      "pdf_page": 60,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/iray-2025#page=60",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063674.PDF#page=60",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S5",
+      "content": "报告期内，公司实现营业收入 22.51 亿元，同比增加 22.90%；实现归属于母公司所有者的净\n利润 6.50 亿元，同比增加 39.73%，实现归属于上市公司股东的扣除非经常性损益的净利润 6.19\n亿元，同比增加 41.05%。\n(1). 主营业务分行业、分产品、分地区、分销售模式情况\n单位：万元 币种：人民币主营业务分行业、分产品、分地区、分销售模式情况的说明报告期内，公司主营业务收入较上年增加 24.38%，其中综合解决方案/技术服务收入增加\n97.61%，主要系本报告期内公司致力于拓展医用 X 光影像设备及工业锂电检测设备市场，带动综",
+      "context_pages": []
+    },
+    {
+      "id": "united-imaging-2025-p54-v2-00268",
+      "report_id": "united-imaging-2025",
+      "company": "联影医疗",
+      "report_period": "2025",
+      "pdf_page": 54,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/united-imaging-2025#page=54",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233728.PDF#page=54",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S6",
+      "content": "…旗舰产品持续入驻美国哈佛医学院麻省总医院（MGH）、德国汉诺威医学院（MHH）核医学科、比利时鲁汶大学（KU Leuven）、新加坡中央医院（SGH）、加拿大麦吉尔大学(McGill University)The Neuro 神经研究所等一批全球顶尖临床科研机构。\n分区域看，依托全面覆盖的创新产品矩阵，公司在全球多区域高端市场加速深耕与渗透，构建起多点突破、纵深推进的全球化业务格局：北美市场，高端版图持续拓",
+      "context_pages": []
+    },
+    {
+      "id": "united-imaging-2025-p54-v2-00264",
+      "report_id": "united-imaging-2025",
+      "company": "联影医疗",
+      "report_period": "2025",
+      "pdf_page": 54,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/united-imaging-2025#page=54",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233728.PDF#page=54",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S7",
+      "content": "…uAngio 系列产品成为首个年订单破百的国产 DSA，带动公司 DSA 产品线市占率同比增长 5.2 个百分点，排名跃升至行业第四，有效推动了 DSA 行业的国产化进程；此外，集诊断 CT 扫描、放疗模拟定位及影像引导介入穿刺手术于一体的全新超大孔径 CT 系统 uCT 610 Sim 上市首年即快速放量，带动 CT-Sim 产品线市占率同比增长 12.4 个百分点，位列行业第四。\n聚焦海外市场，在全球医疗科技竞争格局演进与国际环境复杂多变的背景下，公司海外业务正式迈入以创新技术实力、高端品牌影响力及体系化交付能力为核心的高质量收获期。",
+      "context_pages": []
+    },
+    {
+      "id": "mindray-2025-p90-v2-02184",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 90,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/mindray-2025#page=90",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=90",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S8",
+      "content": "未来，公司将围绕数智生态系统，持续进行研发投入，加强基础研究人才和工程复合人才的培养，同时加强与医疗机构、科研机构等进行多方合作，不断在数字化、智能化、云技术等以及临床需求趋势等方面进行研究和融合创新，持续提升医疗服务的精准性、质量和效率，提升医疗服务的体验感，为医疗机构提供独特的临床价值，共同推动医疗服务向着“以健康为中心”转变。\n（四）全球化布局与高度本土化运营能力\n在国际市场，公司与全球一流企业同台竞技，已在曾经独属跨国巨头的疆域中划出了属于自己的版图。目前公司已有监护仪、麻醉系统、呼吸机、除颤仪、血球、超声六大产品系列，市占率在全球市场",
+      "context_pages": []
+    },
+    {
+      "id": "wandong-2025-p31-table0-row3-v3",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 31,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/wandong-2025#page=31",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=31",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S9",
+      "content": "单位：万元 币种：人民币\n公司名称 | 公司类型 | 主要业务 | 注册资本 | 总资产 | 净资产 | 营业收入 | 营业利润 | 净利润\n万里云医疗信息科技（北京）有限公司 | 子公司 | 影像咨询服务、软件开发 | 1,146 | 34,528.89 | 31,236.34 | 10,044.28 | 538.43 | 424.22",
+      "context_pages": [
+        31
+      ]
+    },
+    {
+      "id": "wandong-2025-p31-table0-row6-v3",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 31,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/wandong-2025#page=31",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=31",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S10",
+      "content": "单位：万元 币种：人民币\n公司名称 | 公司类型 | 主要业务 | 注册资本 | 总资产 | 净资产 | 营业收入 | 营业利润 | 净利润\n上海万东影睿医疗科技有限公司 | 子公司 | 医疗器械销售 | 1,000 | 114.47 | 22.68 | 18.58 | -177.29 | -177.29",
+      "context_pages": [
+        31
+      ]
+    },
+    {
+      "id": "chison-2025-p35-v2-06178",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 35,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=35",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=35",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S11",
+      "content": "品牌建设升级： 通过举办“SonoGlobal 2025”全球大会及“常青树精英项目”，实现了从产品销售向解决方案交付的渠道能力升级。\n国际组织签约：公司与盖茨基金会签署合作协议，获 210 万美元资助用于开发创新型产科及乳腺超声设备，标志着公司技术实力获得国际顶级公益组织认可。\n（2）自主创新及数智化能力进一步提升，CHISON Pilot 全球登陆\n研发费用持续投入：公司坚持高强度的研发投入，报告期内研发费用 7,448.96 万元，占营业收入比重高达 17.09%。\n核心技术再次突破： 报告期内新增图像处理算法 4 项、AI 核心技术 4 项；新增知识产权授",
+      "context_pages": []
+    },
+    {
+      "id": "iray-2025-p60-table0-row7-v3",
+      "report_id": "iray-2025",
+      "company": "奕瑞科技",
+      "report_period": "2025",
+      "pdf_page": 60,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/iray-2025#page=60",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063674.PDF#page=60",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S12",
+      "content": "主营业务分产品情况\n单位：万元 币种：人民币\n分产品 | 营业收入 | 营业成本 | 毛利率（%） | 营业收入比上年增减（%） | 营业成本比上年增减（%） | 毛利率比上年增减（%）\n综合解决方案/技术服务 | 19,061.27 | 10,747.35 | 43.62 | 97.61 | 80.50 | 增加5.35个百分点",
+      "context_pages": [
+        60
+      ]
+    },
+    {
+      "id": "iray-2025-p60-table0-row12-v3",
+      "report_id": "iray-2025",
+      "company": "奕瑞科技",
+      "report_period": "2025",
+      "pdf_page": 60,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/iray-2025#page=60",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063674.PDF#page=60",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S13",
+      "content": "主营业务分地区情况\n单位：万元 币种：人民币\n分地区 | 营业收入 | 营业成本 | 毛利率（%） | 营业收入比上年增减（%） | 营业成本比上年增减（%） | 毛利率比上年增减（%）\n境内 | 135,624.08 | 64,615.90 | 52.36 | 24.14 | 17.83 | 增加2.55个百分点",
+      "context_pages": [
+        60
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "chunk_id": "sonoscape-2025-p10-table0-row1-v3",
+      "company": "开立医疗",
+      "pdf_page": 10,
+      "reason": "表格结构尚未可靠还原，未交给模型作为数字依据"
+    },
+    {
+      "chunk_id": "sonoscape-2025-p10-v2-04330",
+      "company": "开立医疗",
+      "pdf_page": 10,
+      "reason": "表格结构尚未可靠还原，未交给模型作为数字依据"
+    },
+    {
+      "chunk_id": "sonoscape-2025-p10-table0-row12-v3",
+      "company": "开立医疗",
+      "pdf_page": 10,
+      "reason": "表格结构尚未可靠还原，未交给模型作为数字依据"
+    }
+  ],
+  "coverage": {
+    "requested": [
+      "联影医疗",
+      "迈瑞医疗",
+      "万东医疗",
+      "开立医疗",
+      "祥生医疗",
+      "奕瑞科技",
+      "安图生物",
+      "新产业",
+      "迈克生物",
+      "迪瑞医疗"
+    ],
+    "included": [
+      "联影医疗",
+      "迈瑞医疗",
+      "万东医疗",
+      "祥生医疗",
+      "奕瑞科技"
+    ],
+    "missing": [
+      "开立医疗",
+      "安图生物",
+      "新产业",
+      "迈克生物",
+      "迪瑞医疗"
+    ]
+  },
+  "context_characters": 8107,
+  "notice": "这些是候选依据，未证明能回答问题；有引用也不代表事实判断正确。"
+}

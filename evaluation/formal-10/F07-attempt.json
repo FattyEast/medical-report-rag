@@ -1,0 +1,38 @@
+{
+  "id": "F07",
+  "started_at": "2026-12-04T22:50:56.435135+08:00",
+  "question": "祥生医疗2025年研发投入合计和费用化研发投入各是多少元？资本化研发投入在年报表格中如何列示？研发投入占营业收入比例是多少？请保留表中符号的含义，不凭空补数，并附出处。",
+  "status": "response_saved",
+  "automatic_retries": 0,
+  "run_id": "20261204T145112Z-8219f46b",
+  "answer_status": "partial",
+  "api_called": true,
+  "usage": {
+    "input_tokens": 3941,
+    "input_tokens_details": {
+      "cache_write_tokens": 3938,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 3938
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 486,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 4427
+  },
+  "coverage": {
+    "requested": [
+      "祥生医疗"
+    ],
+    "included": [
+      "祥生医疗"
+    ],
+    "missing": []
+  },
+  "claim_count": 3,
+  "finished_at": "2026-12-04T22:51:12.043823+08:00",
+  "seconds": 15.61
+}

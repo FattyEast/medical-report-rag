@@ -1,0 +1,82 @@
+[
+  {
+    "report_id": "united-imaging-2025",
+    "company": "联影医疗",
+    "revenue_page": 14,
+    "cashflow_page": 14,
+    "revenue_yuan": "13800251663.95",
+    "operating_cashflow_yuan": "2679018849.49"
+  },
+  {
+    "report_id": "mindray-2025",
+    "company": "迈瑞医疗",
+    "revenue_page": 20,
+    "cashflow_page": 20,
+    "revenue_yuan": "33282159404.00",
+    "operating_cashflow_yuan": "10144968535.00"
+  },
+  {
+    "report_id": "wandong-2025",
+    "company": "万东医疗",
+    "revenue_page": 6,
+    "cashflow_page": 7,
+    "revenue_yuan": "1346993071.19",
+    "operating_cashflow_yuan": "-251953240.28"
+  },
+  {
+    "report_id": "sonoscape-2025",
+    "company": "开立医疗",
+    "revenue_page": 10,
+    "cashflow_page": 10,
+    "revenue_yuan": "2308908666.51",
+    "operating_cashflow_yuan": "-48159565.65"
+  },
+  {
+    "report_id": "chison-2025",
+    "company": "祥生医疗",
+    "revenue_page": 11,
+    "cashflow_page": 11,
+    "revenue_yuan": "435809891.23",
+    "operating_cashflow_yuan": "107168202.86"
+  },
+  {
+    "report_id": "iray-2025",
+    "company": "奕瑞科技",
+    "revenue_page": 13,
+    "cashflow_page": 13,
+    "revenue_yuan": "2250738368.05",
+    "operating_cashflow_yuan": "1301798050.33"
+  },
+  {
+    "report_id": "autobio-2025",
+    "company": "安图生物",
+    "revenue_page": 8,
+    "cashflow_page": 8,
+    "revenue_yuan": "4226413277.24",
+    "operating_cashflow_yuan": "1341681762.75"
+  },
+  {
+    "report_id": "snibe-2025",
+    "company": "新产业",
+    "revenue_page": 8,
+    "cashflow_page": 8,
+    "revenue_yuan": "4576759483.11",
+    "operating_cashflow_yuan": "1522397398.33"
+  },
+  {
+    "report_id": "maccura-2025",
+    "company": "迈克生物",
+    "revenue_page": 8,
+    "cashflow_page": 8,
+    "revenue_yuan": "2170468429.26",
+    "operating_cashflow_yuan": "602332501.19"
+  },
+  {
+    "report_id": "dirui-2025",
+    "company": "迪瑞医疗",
+    "revenue_page": 8,
+    "cashflow_page": 8,
+    "revenue_yuan": "807057922.69",
+    "operating_cashflow_yuan": "38799820.12"
+  }
+]

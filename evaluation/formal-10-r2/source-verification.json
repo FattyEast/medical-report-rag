@@ -1,0 +1,47 @@
+{
+  "reviewed_by": "assistant",
+  "user_reviewed": false,
+  "additional_original_pdf_pages_visually_checked": {
+    "united-imaging-2025": [
+      229,
+      230
+    ],
+    "wandong-2025": [
+      83
+    ],
+    "sonoscape-2025": [
+      108,
+      32
+    ],
+    "chison-2025": [
+      120
+    ],
+    "iray-2025": [
+      152,
+      153
+    ],
+    "autobio-2025": [
+      122,
+      123
+    ],
+    "snibe-2025": [
+      87,
+      88,
+      84
+    ],
+    "maccura-2025": [
+      96
+    ],
+    "dirui-2025": [
+      127,
+      128
+    ]
+  },
+  "previous_visual_verification": "evaluation/formal-10/reference-verification.json",
+  "checked": [
+    "Company, report year, row label, financial statement scope, units, annual columns, amounts, continuation source pages",
+    "F06 source paragraph distinguishes causes of year-on-year decline from cashflow/net-profit difference",
+    "F07 dash retained without silently replacing with zero"
+  ],
+  "glyph_exception": "New Industry page8 unit-label font correction is bound to that PDF SHA256; verified original parentheses and yuan; amounts unchanged."
+}

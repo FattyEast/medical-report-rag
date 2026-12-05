@@ -1,0 +1,38 @@
+{
+  "id": "F03",
+  "started_at": "2026-12-04T22:50:02.044775+08:00",
+  "question": "迪瑞医疗2025年营业收入是多少？2024年调整前和调整后的营业收入各是多少？以调整后2024年数据为基数，2025年同比变动多少？请区分调整前后并附出处。",
+  "status": "response_saved",
+  "automatic_retries": 0,
+  "run_id": "20261204T145022Z-58abee43",
+  "answer_status": "answered",
+  "api_called": true,
+  "usage": {
+    "input_tokens": 2592,
+    "input_tokens_details": {
+      "cache_write_tokens": 2589,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 2589
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 681,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 3273
+  },
+  "coverage": {
+    "requested": [
+      "迪瑞医疗"
+    ],
+    "included": [
+      "迪瑞医疗"
+    ],
+    "missing": []
+  },
+  "claim_count": 4,
+  "finished_at": "2026-12-04T22:50:22.593295+08:00",
+  "seconds": 20.55
+}

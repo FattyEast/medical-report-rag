@@ -1,0 +1,1568 @@
+{
+  "query": "万东医疗2025年归属于上市公司股东的净利润是多少元？相较2024年是由盈转亏还是由亏转盈？请列明两年的金额和出处。",
+  "mode": "hybrid",
+  "company_filter": "万东医疗",
+  "company_coverage": {
+    "requested": [
+      "万东医疗"
+    ],
+    "returned": [
+      "万东医疗"
+    ],
+    "balanced": false
+  },
+  "query_plan": {
+    "keywords": [
+      "归属于",
+      "上市公司",
+      "股东",
+      "净利润",
+      "元",
+      "相",
+      "较",
+      "由盈",
+      "转亏",
+      "还是",
+      "由亏",
+      "转盈",
+      "列明",
+      "两年",
+      "出处",
+      "归母净利润"
+    ],
+    "financial_terms": [
+      "归母净利润",
+      "净利润"
+    ],
+    "explanations": [],
+    "intent": "amount",
+    "requested_scope": "unspecified",
+    "unknown_scope_retained": false
+  },
+  "notice": "混合检索按公司和指标逐项找依据，并复查原PDF表格。公司出现或页码命中不等于问题已有完整答案。",
+  "results": [
+    {
+      "id": "wandong-2025-p6-recovered-t3-r4",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 6,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "kind": "recovered_table_row",
+      "text": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n归属于上市公司股东的净利润 | -227,860,105.15 | 157,350,997.13 | -244.81 | 188,537,925.62",
+      "row_label": "归属于上市公司股东的净利润",
+      "table_header": "主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年",
+      "table_id": 3,
+      "row_index": 4,
+      "row_indices": [
+        4
+      ],
+      "header_present": true,
+      "unit": "单位：元 币种：人民币",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "主要会计数据",
+              "2025年",
+              "2024年",
+              "本期比上年同期增减(%)",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "归属于上市公司股东的净利润",
+              "-227,860,105.15",
+              "157,350,997.13",
+              "-244.81",
+              "188,537,925.62"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "单位：元 币种：人民币",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 6,
+            "local_pdf": "/pdf/wandong-2025#page=6"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "主要会计数据",
+                "2025年",
+                "2024年",
+                "本期比上年同期增减(%)",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "归属于上市公司股东的净利润",
+                "-227,860,105.15",
+                "157,350,997.13",
+                "-244.81",
+                "188,537,925.62"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "单位：元 币种：人民币",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 6,
+              "local_pdf": "/pdf/wandong-2025#page=6"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/wandong-2025#page=6",
+      "preview": "/preview/wandong-2025/6.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=6",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "wandong-2025-p81-v2-03694",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 81,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n五、净利润（净亏损以“－”号填列） |  | -227,793,438.06 | 158,642,285.30\n（一）按经营持续性分类 |  |  |\n1.持续经营净利润（净亏损以“－”号填列） |  | -227,793,438.06 | 158,642,285.30\n2.终止经营净利润（净亏损以“－”号填列） |  |  |\n（二）按所有权归属分类 |  |  |\n1.归属于母公司股东的净利润（净亏损以“-”号填列） |  | -227,860,105.15 | 157,350,997.13",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=81",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 0,
+      "row_index": 5,
+      "row_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "row_label": "五、净利润（净亏损以“－”号填列） | （一）按经营持续性分类 | 1.持续经营净利润（净亏损以“－”号填列） | 2.终止经营净利润（净亏损以“－”号填列） | （二）按所有权归属分类 | 1.归属于母公司股东的净利润（净亏损以“-”号填列）",
+      "table_header": "续表或无明确表头（列含义需查看原页）",
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "header_present": false,
+      "score": 0.03200204813108039,
+      "bm25_rank": 2,
+      "vector_rank": 3,
+      "local_pdf": "/pdf/wandong-2025#page=81",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "归母净利润"
+      ],
+      "preview": "/preview/wandong-2025/81.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "1.归属于母公司股东的净利润（净亏损以“-”号填列）",
+                "",
+                "-227,860,105.15",
+                "157,350,997.13"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "（二）按所有权归属分类",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "1.归属于母公司股东的净利润（净亏损以“-”号填列）",
+              "",
+              "-227,860,105.15",
+              "157,350,997.13"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "（二）按所有权归属分类",
+        "context_sources": []
+      },
+      "related_fragments": [
+        {
+          "id": "wandong-2025-p81-v2-03697",
+          "report_id": "wandong-2025",
+          "company": "万东医疗",
+          "report_period": "2025",
+          "pdf_page": 81,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n（二）归属于少数股东的其他综合收益的税后净额 |  |  |\n七、综合收益总额 |  | -224,972,288.06 | 156,699,185.30\n（一）归属于母公司所有者的综合收益总额 |  | -225,038,955.15 | 155,407,897.13\n（二）归属于少数股东的综合收益总额 |  | 66,667.09 | 1,291,288.17\n八、每股收益： |  |  |\n（一）基本每股收益(元/股) |  | -0.32 | 0.22\n（二）稀释每股收益(元/股) |  | -0.32 | 0.22",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=81",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 27,
+          "row_indices": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "row_label": "（二）归属于少数股东的其他综合收益的税后净额 | 七、综合收益总额 | （一）归属于母公司所有者的综合收益总额 | （二）归属于少数股东的综合收益总额 | 八、每股收益： | （一）基本每股收益(元/股) | （二）稀释每股收益(元/股)",
+          "table_header": "续表或无明确表头（列含义需查看原页）",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": false,
+          "local_pdf": "/pdf/wandong-2025#page=81",
+          "bm25_rank": 34,
+          "vector_rank": 10,
+          "focus_terms": [
+            "归母净利润"
+          ],
+          "preview": "/preview/wandong-2025/81.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "七、综合收益总额",
+                    "",
+                    "-224,972,288.06",
+                    "156,699,185.30"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "（一）归属于母公司所有者的综合收益总额",
+                    "",
+                    "-225,038,955.15",
+                    "155,407,897.13"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "（二）归属于少数股东的综合收益总额",
+                    "",
+                    "66,667.09",
+                    "1,291,288.17"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "（二）归属于少数股东的其他综合收益的税后净额",
+              "context_sources": []
+            },
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "（一）基本每股收益(元/股)",
+                    "",
+                    "-0.32",
+                    "0.22"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "（二）稀释每股收益(元/股)",
+                    "",
+                    "-0.32",
+                    "0.22"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "八、每股收益：",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "七、综合收益总额",
+                  "",
+                  "-224,972,288.06",
+                  "156,699,185.30"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "（一）归属于母公司所有者的综合收益总额",
+                  "",
+                  "-225,038,955.15",
+                  "155,407,897.13"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "（二）归属于少数股东的综合收益总额",
+                  "",
+                  "66,667.09",
+                  "1,291,288.17"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "（二）归属于少数股东的其他综合收益的税后净额",
+            "context_sources": []
+          }
+        },
+        {
+          "id": "wandong-2025-p81-v2-03693",
+          "report_id": "wandong-2025",
+          "company": "万东医疗",
+          "report_period": "2025",
+          "pdf_page": 81,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n三、营业利润（亏损以“－”号填列） |  | -297,185,224.35 | 163,340,583.52\n加：营业外收入 |  | 379,100.00 | 6,343,723.96\n减：营业外支出 |  | 3,708,484.00 | 2,824,674.76\n四、利润总额（亏损总额以“－”号填列） |  | -300,514,608.35 | 166,859,632.72\n减：所得税费用 |  | -72,721,170.29 | 8,217,347.42",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=81",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 0,
+          "row_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "row_label": "三、营业利润（亏损以“－”号填列） | 加：营业外收入 | 减：营业外支出 | 四、利润总额（亏损总额以“－”号填列） | 减：所得税费用",
+          "table_header": "续表或无明确表头（列含义需查看原页）",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": false,
+          "local_pdf": "/pdf/wandong-2025#page=81",
+          "bm25_rank": 810,
+          "vector_rank": 27,
+          "focus_terms": [
+            "归母净利润"
+          ],
+          "preview": "/preview/wandong-2025/81.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "三、营业利润（亏损以“－”号填列）",
+                    "",
+                    "-297,185,224.35",
+                    "163,340,583.52"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "加：营业外收入",
+                    "",
+                    "379,100.00",
+                    "6,343,723.96"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "减：营业外支出",
+                    "",
+                    "3,708,484.00",
+                    "2,824,674.76"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "四、利润总额（亏损总额以“－”号填列）",
+                    "",
+                    "-300,514,608.35",
+                    "166,859,632.72"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "减：所得税费用",
+                    "",
+                    "-72,721,170.29",
+                    "8,217,347.42"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "三、营业利润（亏损以“－”号填列）",
+                  "",
+                  "-297,185,224.35",
+                  "163,340,583.52"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "加：营业外收入",
+                  "",
+                  "379,100.00",
+                  "6,343,723.96"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "减：营业外支出",
+                  "",
+                  "3,708,484.00",
+                  "2,824,674.76"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "四、利润总额（亏损总额以“－”号填列）",
+                  "",
+                  "-300,514,608.35",
+                  "166,859,632.72"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "减：所得税费用",
+                  "",
+                  "-72,721,170.29",
+                  "8,217,347.42"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "",
+            "context_sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "wandong-2025-p159-v2-04076",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 159,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "项目 | 本期 | 上期；单位：元 币种：人民币\n调整前上期末未分配利润 | 1,058,318,801.32 | 1,007,863,451.23\n调整期初未分配利润合计数（调增+，调减－） |  |\n调整后期初未分配利润 | 1,058,318,801.32 | 1,007,863,451.23\n加：本期归属于母公司所有者的净利润 | -227,860,105.15 | 157,350,997.13\n减：提取法定盈余公积 |  | 15,497,709.50\n提取任意盈余公积 |  |\n提取一般风险准备 |  |\n应付普通股股利 | 91,397,937.54 | 91,397,937.54",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=159",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 1,
+      "row_index": 1,
+      "row_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "row_label": "调整前上期末未分配利润 | 调整期初未分配利润合计数（调增+，调减－） | 调整后期初未分配利润 | 加：本期归属于母公司所有者的净利润 | 减：提取法定盈余公积 | 提取任意盈余公积 | 提取一般风险准备 | 应付普通股股利",
+      "table_header": "项目 | 本期 | 上期",
+      "unit": "单位：元 币种：人民币",
+      "header_present": true,
+      "score": 0.024644945697577275,
+      "bm25_rank": 3,
+      "vector_rank": 54,
+      "local_pdf": "/pdf/wandong-2025#page=159",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "归母净利润"
+      ],
+      "preview": "/preview/wandong-2025/159.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "项目",
+                "本期",
+                "上期"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "加：本期归属于母公司所有者的净利润",
+                "-227,860,105.15",
+                "157,350,997.13"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "单位：元 币种：人民币",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 159,
+              "local_pdf": "/pdf/wandong-2025#page=159"
+            }
+          ]
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "项目",
+              "本期",
+              "上期"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "加：本期归属于母公司所有者的净利润",
+              "-227,860,105.15",
+              "157,350,997.13"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "单位：元 币种：人民币",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 159,
+            "local_pdf": "/pdf/wandong-2025#page=159"
+          }
+        ]
+      },
+      "related_fragments": [
+        {
+          "id": "wandong-2025-p159-v2-04077",
+          "report_id": "wandong-2025",
+          "company": "万东医疗",
+          "report_period": "2025",
+          "pdf_page": 159,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "项目 | 本期 | 上期；单位：元 币种：人民币\n转作股本的普通股股利 |  |\n期末未分配利润 | 739,060,758.63 | 1,058,318,801.32",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=159",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 1,
+          "row_index": 9,
+          "row_indices": [
+            9,
+            10
+          ],
+          "row_label": "转作股本的普通股股利 | 期末未分配利润",
+          "table_header": "项目 | 本期 | 上期",
+          "unit": "单位：元 币种：人民币",
+          "header_present": true,
+          "local_pdf": "/pdf/wandong-2025#page=159",
+          "bm25_rank": 290,
+          "vector_rank": 19,
+          "focus_terms": [
+            "归母净利润"
+          ],
+          "preview": "/preview/wandong-2025/159.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "项目",
+                    "本期",
+                    "上期"
+                  ],
+                  "matched": false,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "期末未分配利润",
+                    "739,060,758.63",
+                    "1,058,318,801.32"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": true,
+              "unit": "单位：元 币种：人民币",
+              "title": "",
+              "context_sources": [
+                {
+                  "pdf_page": 159,
+                  "local_pdf": "/pdf/wandong-2025#page=159"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "项目",
+                  "本期",
+                  "上期"
+                ],
+                "matched": false,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "期末未分配利润",
+                  "739,060,758.63",
+                  "1,058,318,801.32"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": true,
+            "unit": "单位：元 币种：人民币",
+            "title": "",
+            "context_sources": [
+              {
+                "pdf_page": 159,
+                "local_pdf": "/pdf/wandong-2025#page=159"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "wandong-2025-p46-v2-03537",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 46,
+      "section": "第四节 公司治理、环境和社会",
+      "scope": "未指定口径",
+      "kind": "paragraph",
+      "text": "（1）公司于 2025 年 4 月 16 日召开 2024 年年度股东大会，审议通过《2024 年年度利\n润分配预案》，以公司总股本 703,061,058 股为基数，每股派发现金红利 0.13 元（含税），\n共计派发现金红利 91,397,937.54 元，报告期内已执行完毕。\n（2）鉴于公司 2025 年度归属于上市公司股东的净利润为负值，综合考虑公司长远发\n展规划以及经营发展实际、未来资金需求等因素，为保障公司的稳定与长远发展，更好地维护全体股东的长远利益，公司 2025 年度拟不进行现金分红，也不进行公积金转增股本。\n该预案尚需提交股东会审议。\n(二)现金分红政策的专项说明",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=46",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.030536130536130537,
+      "bm25_rank": 5,
+      "vector_rank": 6,
+      "local_pdf": "/pdf/wandong-2025#page=46",
+      "evidence_tier": 2,
+      "focus_terms": [
+        "归母净利润"
+      ],
+      "preview": "/preview/wandong-2025/46.png",
+      "related_fragments": [
+        {
+          "id": "wandong-2025-p46-v2-03540",
+          "report_id": "wandong-2025",
+          "company": "万东医疗",
+          "report_period": "2025",
+          "pdf_page": 46,
+          "section": "第四节 公司治理、环境和社会",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "续表或无明确表头（列含义需查看原页）；单位：元 币种：人民币\n最近三个会计年度累计现金分红金额（含税）(1) | 182,795,875.08\n最近三个会计年度累计回购并注销金额(2) | 0\n最近三个会计年度现金分红和回购并注销累计金额(3)=(1)+(2) | 182,795,875.08\n最近三个会计年度年均净利润金额(4) | 39,342,939.20\n最近三个会计年度现金分红比例（%）(5)=(3)/(4) | 464.62%\n最近一个会计年度合并报表中归属于上市公司普通股股东的净利润 | -227,860,105.15\n最近一个会计年度母公司报表年度末未分配利润 | 874,092,685.55",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=46",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 1,
+          "row_index": 0,
+          "row_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "row_label": "最近三个会计年度累计现金分红金额（含税）(1) | 最近三个会计年度累计回购并注销金额(2) | 最近三个会计年度现金分红和回购并注销累计金额(3)=(1)+(2) | 最近三个会计年度年均净利润金额(4) | 最近三个会计年度现金分红比例（%）(5)=(3)/(4) | 最近一个会计年度合并报表中归属于上市公司普通股股东的净利润 | 最近一个会计年度母公司报表年度末未分配利润",
+          "table_header": "续表或无明确表头（列含义需查看原页）",
+          "unit": "单位：元 币种：人民币",
+          "header_present": false,
+          "local_pdf": "/pdf/wandong-2025#page=46",
+          "bm25_rank": 8,
+          "vector_rank": 48,
+          "focus_terms": [
+            "归母净利润"
+          ],
+          "preview": "/preview/wandong-2025/46.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "最近三个会计年度累计现金分红金额（含税）(1)",
+                    "182,795,875.08"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "最近三个会计年度累计回购并注销金额(2)",
+                    "0"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "最近三个会计年度现金分红和回购并注销累计金额(3)=(1)+(2)",
+                    "182,795,875.08"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "最近三个会计年度年均净利润金额(4)",
+                    "39,342,939.20"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "最近三个会计年度现金分红比例（%）(5)=(3)/(4)",
+                    "464.62%"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "最近一个会计年度合并报表中归属于上市公司普通股股东的净利润",
+                    "-227,860,105.15"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "最近一个会计年度母公司报表年度末未分配利润",
+                    "874,092,685.55"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "单位：元 币种：人民币",
+              "title": "",
+              "context_sources": [
+                {
+                  "pdf_page": 46,
+                  "local_pdf": "/pdf/wandong-2025#page=46"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "最近三个会计年度累计现金分红金额（含税）(1)",
+                  "182,795,875.08"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "最近三个会计年度累计回购并注销金额(2)",
+                  "0"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "最近三个会计年度现金分红和回购并注销累计金额(3)=(1)+(2)",
+                  "182,795,875.08"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "最近三个会计年度年均净利润金额(4)",
+                  "39,342,939.20"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "最近三个会计年度现金分红比例（%）(5)=(3)/(4)",
+                  "464.62%"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "最近一个会计年度合并报表中归属于上市公司普通股股东的净利润",
+                  "-227,860,105.15"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "最近一个会计年度母公司报表年度末未分配利润",
+                  "874,092,685.55"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "单位：元 币种：人民币",
+            "title": "",
+            "context_sources": [
+              {
+                "pdf_page": 46,
+                "local_pdf": "/pdf/wandong-2025#page=46"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "wandong-2025-p8-v2-03355",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n东的净利润 |  |  |  |\n归属于上市公司股东的扣除非经常性损益后的净利润 | 23,268,905.22 | 12,364,713.75 | -62,843,437.74 | -217,975,680.71\n经营活动产生的现金流量净额 | -208,666,546.23 | -126,141,286.95 | -69,044,172.36 | 151,898,765.26",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=8",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 0,
+      "row_index": 0,
+      "row_indices": [
+        0,
+        1,
+        2
+      ],
+      "row_label": "东的净利润 | 归属于上市公司股东的扣除非经常性损益后的净利润 | 经营活动产生的现金流量净额",
+      "table_header": "续表或无明确表头（列含义需查看原页）",
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "header_present": false,
+      "score": 0.03125,
+      "bm25_rank": 4,
+      "vector_rank": 4,
+      "local_pdf": "/pdf/wandong-2025#page=8",
+      "evidence_tier": 0,
+      "focus_terms": [
+        "归母净利润"
+      ],
+      "preview": "/preview/wandong-2025/8.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "归属于上市公司股东的扣除非经常性损益后的净利润",
+                "23,268,905.22",
+                "12,364,713.75",
+                "-62,843,437.74",
+                "-217,975,680.71"
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "经营活动产生的现金流量净额",
+                "-208,666,546.23",
+                "-126,141,286.95",
+                "-69,044,172.36",
+                "151,898,765.26"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "东的净利润",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "归属于上市公司股东的扣除非经常性损益后的净利润",
+              "23,268,905.22",
+              "12,364,713.75",
+              "-62,843,437.74",
+              "-217,975,680.71"
+            ],
+            "matched": true,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "经营活动产生的现金流量净额",
+              "-208,666,546.23",
+              "-126,141,286.95",
+              "-69,044,172.36",
+              "151,898,765.26"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "东的净利润",
+        "context_sources": []
+      },
+      "related_fragments": [
+        {
+          "id": "wandong-2025-p8-v2-03358",
+          "report_id": "wandong-2025",
+          "company": "万东医疗",
+          "report_period": "2025",
+          "pdf_page": 8,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "非经常性损益项目 | 2025年金额 | 附注（如适用） | 2024年金额 | 2023年金额；单位：元 币种：人民币\n单独进行减值测试的应收款项减值准备转回 | 824,240.38 |  | 2,663,182.83 | 4,769,603.90\n企业取得子公司、联营企业及合营企业的投资成本小于取得投资时应享有被投资单位可辨认净资产公允价值产生的收益 |  |  |  |\n同一控制下企业合并产生的子公司期初至合并日的当期净损益 |  |  |  |\n非货币性资产交换损益 |  |  |  |\n债务重组损益 |  |  |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=8",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 1,
+          "row_index": 8,
+          "row_indices": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "row_label": "单独进行减值测试的应收款项减值准备转回 | 企业取得子公司、联营企业及合营企业的投资成本小于取得投资时应享有被投资单位可辨认净资产公允价值产生的收益 | 同一控制下企业合并产生的子公司期初至合并日的当期净损益 | 非货币性资产交换损益 | 债务重组损益",
+          "table_header": "非经常性损益项目 | 2025年金额 | 附注（如适用） | 2024年金额 | 2023年金额",
+          "unit": "单位：元 币种：人民币",
+          "header_present": true,
+          "local_pdf": "/pdf/wandong-2025#page=8",
+          "bm25_rank": 600,
+          "vector_rank": 13,
+          "focus_terms": [
+            "归母净利润"
+          ],
+          "preview": "/preview/wandong-2025/8.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "非经常性损益项目",
+                    "2025年金额",
+                    "附注（如适用）",
+                    "2024年金额",
+                    "2023年金额"
+                  ],
+                  "matched": false,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "单独进行减值测试的应收款项减值准备转回",
+                    "824,240.38",
+                    "",
+                    "2,663,182.83",
+                    "4,769,603.90"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": true,
+              "unit": "单位：元 币种：人民币",
+              "title": "",
+              "context_sources": [
+                {
+                  "pdf_page": 8,
+                  "local_pdf": "/pdf/wandong-2025#page=8"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "非经常性损益项目",
+                  "2025年金额",
+                  "附注（如适用）",
+                  "2024年金额",
+                  "2023年金额"
+                ],
+                "matched": false,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "单独进行减值测试的应收款项减值准备转回",
+                  "824,240.38",
+                  "",
+                  "2,663,182.83",
+                  "4,769,603.90"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": true,
+            "unit": "单位：元 币种：人民币",
+            "title": "",
+            "context_sources": [
+              {
+                "pdf_page": 8,
+                "local_pdf": "/pdf/wandong-2025#page=8"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wandong-2025-p8-v2-03357",
+          "report_id": "wandong-2025",
+          "company": "万东医疗",
+          "report_period": "2025",
+          "pdf_page": 8,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "非经常性损益项目 | 2025年金额 | 附注（如适用） | 2024年金额 | 2023年金额；单位：元 币种：人民币\n除同公司正常经营业务相关的有效套期保值业务外，非金融企业持有金融资产和金融负债产生的公允价值变动损益以及处置金融资产和金融负债产生的损益 | 5,025,881.73 |  | 4,707,516.63 | 44,930,556.25\n计入当期损益的对非金融企业收取的资金占用费 |  |  |  |\n委托他人投资或管理资产的损益 |  |  |  |\n对外委托贷款取得的损益 |  |  |  |\n因不可抗力因素，如遭受自然灾害而产生的各项资产损失 |  |  |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=8",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 1,
+          "row_index": 3,
+          "row_indices": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "row_label": "除同公司正常经营业务相关的有效套期保值业务外，非金融企业持有金融资产和金融负债产生的公允价值变动损益以及处置金融资产和金融负债产生的损益 | 计入当期损益的对非金融企业收取的资金占用费 | 委托他人投资或管理资产的损益 | 对外委托贷款取得的损益 | 因不可抗力因素，如遭受自然灾害而产生的各项资产损失",
+          "table_header": "非经常性损益项目 | 2025年金额 | 附注（如适用） | 2024年金额 | 2023年金额",
+          "unit": "单位：元 币种：人民币",
+          "header_present": true,
+          "local_pdf": "/pdf/wandong-2025#page=8",
+          "bm25_rank": 604,
+          "vector_rank": 22,
+          "focus_terms": [
+            "归母净利润"
+          ],
+          "preview": "/preview/wandong-2025/8.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "非经常性损益项目",
+                    "2025年金额",
+                    "附注（如适用）",
+                    "2024年金额",
+                    "2023年金额"
+                  ],
+                  "matched": false,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "除同公司正常经营业务相关的有效套期保值业务外，非金融企业持有金融资产和金融负债产生的公允价值变动损益以及处置金融资产和金融负债产生的损益",
+                    "5,025,881.73",
+                    "",
+                    "4,707,516.63",
+                    "44,930,556.25"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": true,
+              "unit": "单位：元 币种：人民币",
+              "title": "",
+              "context_sources": [
+                {
+                  "pdf_page": 8,
+                  "local_pdf": "/pdf/wandong-2025#page=8"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "非经常性损益项目",
+                  "2025年金额",
+                  "附注（如适用）",
+                  "2024年金额",
+                  "2023年金额"
+                ],
+                "matched": false,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "除同公司正常经营业务相关的有效套期保值业务外，非金融企业持有金融资产和金融负债产生的公允价值变动损益以及处置金融资产和金融负债产生的损益",
+                  "5,025,881.73",
+                  "",
+                  "4,707,516.63",
+                  "44,930,556.25"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": true,
+            "unit": "单位：元 币种：人民币",
+            "title": "",
+            "context_sources": [
+              {
+                "pdf_page": 8,
+                "local_pdf": "/pdf/wandong-2025#page=8"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "wandong-2025-p201-v2-04282",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 201,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n报告期利润 | 加权平均净资产收益率（%） | 每股收益 |\n|  | 基本每股收益 | 稀释每股收益\n归属于公司普通股股东的净利润 | -4.94 | -0.32 | -0.32\n扣除非经常性损益后归属于公司普通股股东的净利润 | -5.32 | -0.35 | -0.35",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=201",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 0,
+      "row_index": 0,
+      "row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "row_label": "报告期利润 |  | 归属于公司普通股股东的净利润 | 扣除非经常性损益后归属于公司普通股股东的净利润",
+      "table_header": "续表或无明确表头（列含义需查看原页）",
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "header_present": false,
+      "score": 0.02964426877470356,
+      "bm25_rank": 6,
+      "vector_rank": 9,
+      "local_pdf": "/pdf/wandong-2025#page=201",
+      "evidence_tier": 0,
+      "focus_terms": [
+        "归母净利润"
+      ],
+      "preview": "/preview/wandong-2025/201.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "报告期利润",
+                "加权平均净资产收益率（%）",
+                "每股收益",
+                ""
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "",
+                "",
+                "基本每股收益",
+                "稀释每股收益"
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "归属于公司普通股股东的净利润",
+                "-4.94",
+                "-0.32",
+                "-0.32"
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "扣除非经常性损益后归属于公司普通股股东的净利润",
+                "-5.32",
+                "-0.35",
+                "-0.35"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "报告期利润",
+              "加权平均净资产收益率（%）",
+              "每股收益",
+              ""
+            ],
+            "matched": true,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "",
+              "",
+              "基本每股收益",
+              "稀释每股收益"
+            ],
+            "matched": true,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "归属于公司普通股股东的净利润",
+              "-4.94",
+              "-0.32",
+              "-0.32"
+            ],
+            "matched": true,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "扣除非经常性损益后归属于公司普通股股东的净利润",
+              "-5.32",
+              "-0.35",
+              "-0.35"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "",
+        "context_sources": []
+      },
+      "related_fragments": []
+    }
+  ],
+  "retrieval_audit": {
+    "strategy": "按公司、指标与报表口径分别召回，再复查原PDF表格",
+    "searches": [
+      {
+        "company": "万东医疗",
+        "metric": "归母净利润",
+        "scope": "unspecified",
+        "query": "万东医疗 2025、2024  归母净利润 金额是多少",
+        "candidate_pages": [
+          6,
+          81,
+          159,
+          46,
+          8,
+          189
+        ],
+        "selected_chunk_ids": [
+          "wandong-2025-p6-recovered-t3-r4"
+        ]
+      }
+    ],
+    "missing_evidence": [],
+    "original_primary_pages": [
+      {
+        "report_id": "wandong-2025",
+        "pdf_page": 6
+      },
+      {
+        "report_id": "wandong-2025",
+        "pdf_page": 81
+      },
+      {
+        "report_id": "wandong-2025",
+        "pdf_page": 159
+      },
+      {
+        "report_id": "wandong-2025",
+        "pdf_page": 46
+      },
+      {
+        "report_id": "wandong-2025",
+        "pdf_page": 8
+      },
+      {
+        "report_id": "wandong-2025",
+        "pdf_page": 201
+      }
+    ]
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "万东医疗2025年归属于上市公司股东的净利润为-227,860,105.15元人民币，出处为万东医疗2025年年度报告PDF第6页“主要会计数据”表。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S1",
+            "quote": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n归属于上市公司股东的净利润 | -227,860,105.15 | 157,350,997.13 | -244.81 | 188,537,925.62"
+          }
+        ]
+      },
+      {
+        "text": "万东医疗2024年归属于上市公司股东的净利润为157,350,997.13元人民币，出处为万东医疗2025年年度报告PDF第6页“主要会计数据”表的2024年列。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S1",
+            "quote": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n归属于上市公司股东的净利润 | -227,860,105.15 | 157,350,997.13 | -244.81 | 188,537,925.62"
+          }
+        ]
+      },
+      {
+        "text": "根据两年归母净利润的正负判断，2024年为正、2025年为负，因此2025年相较2024年由盈转亏。",
+        "kind": "inference",
+        "support": [
+          {
+            "source_id": "S1",
+            "quote": "主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n归属于上市公司股东的净利润 | -227,860,105.15 | 157,350,997.13 | -244.81 | 188,537,925.62"
+          }
+        ]
+      }
+    ],
+    "gaps": [],
+    "sources": [
+      {
+        "id": "wandong-2025-p6-recovered-t3-r4",
+        "report_id": "wandong-2025",
+        "company": "万东医疗",
+        "report_period": "2025",
+        "pdf_page": 6,
+        "section": "原PDF页面复查",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/wandong-2025#page=6",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=6",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S1",
+        "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n归属于上市公司股东的净利润 | -227,860,105.15 | 157,350,997.13 | -244.81 | 188,537,925.62",
+        "context_pages": [
+          6
+        ]
+      },
+      {
+        "id": "wandong-2025-p159-v2-04076",
+        "report_id": "wandong-2025",
+        "company": "万东医疗",
+        "report_period": "2025",
+        "pdf_page": 159,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/wandong-2025#page=159",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=159",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S2",
+        "content": "单位：元 币种：人民币\n项目 | 本期 | 上期\n加：本期归属于母公司所有者的净利润 | -227,860,105.15 | 157,350,997.13",
+        "context_pages": [
+          159
+        ]
+      },
+      {
+        "id": "wandong-2025-p46-v2-03537",
+        "report_id": "wandong-2025",
+        "company": "万东医疗",
+        "report_period": "2025",
+        "pdf_page": 46,
+        "section": "第四节 公司治理、环境和社会",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/wandong-2025#page=46",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=46",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S3",
+        "content": "（1）公司于 2025 年 4 月 16 日召开 2024 年年度股东大会，审议通过《2024 年年度利\n润分配预案》，以公司总股本 703,061,058 股为基数，每股派发现金红利 0.13 元（含税），\n共计派发现金红利 91,397,937.54 元，报告期内已执行完毕。\n（2）鉴于公司 2025 年度归属于上市公司股东的净利润为负值，综合考虑公司长远发\n展规划以及经营发展实际、未来资金需求等因素，为保障公司的稳定与长远发展，更好地维护全体股东的长远利益，公司 2025 年度拟不进行现金分红，也不进行公积金转增股本。\n该预案尚需提交股东会审议。\n(二)现金分红政策的专项说明",
+        "context_pages": []
+      },
+      {
+        "id": "wandong-2025-p159-v2-04077",
+        "report_id": "wandong-2025",
+        "company": "万东医疗",
+        "report_period": "2025",
+        "pdf_page": 159,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/wandong-2025#page=159",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=159",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S4",
+        "content": "单位：元 币种：人民币\n项目 | 本期 | 上期\n期末未分配利润 | 739,060,758.63 | 1,058,318,801.32",
+        "context_pages": [
+          159
+        ]
+      },
+      {
+        "id": "wandong-2025-p8-v2-03358",
+        "report_id": "wandong-2025",
+        "company": "万东医疗",
+        "report_period": "2025",
+        "pdf_page": 8,
+        "section": "第二节 公司简介和主要财务指标",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/wandong-2025#page=8",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=8",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S5",
+        "content": "单位：元 币种：人民币\n非经常性损益项目 | 2025年金额 | 附注（如适用） | 2024年金额 | 2023年金额\n单独进行减值测试的应收款项减值准备转回 | 824,240.38 |  | 2,663,182.83 | 4,769,603.90",
+        "context_pages": [
+          8
+        ]
+      },
+      {
+        "id": "wandong-2025-p8-v2-03357",
+        "report_id": "wandong-2025",
+        "company": "万东医疗",
+        "report_period": "2025",
+        "pdf_page": 8,
+        "section": "第二节 公司简介和主要财务指标",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/wandong-2025#page=8",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=8",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S6",
+        "content": "单位：元 币种：人民币\n非经常性损益项目 | 2025年金额 | 附注（如适用） | 2024年金额 | 2023年金额\n除同公司正常经营业务相关的有效套期保值业务外，非金融企业持有金融资产和金融负债产生的公允价值变动损益以及处置金融资产和金融负债产生的损益 | 5,025,881.73 |  | 4,707,516.63 | 44,930,556.25",
+        "context_pages": [
+          8
+        ]
+      }
+    ],
+    "coverage": {
+      "requested": [
+        "万东医疗"
+      ],
+      "included": [
+        "万东医疗"
+      ],
+      "missing": []
+    },
+    "excluded_count": 6,
+    "run_id": "20261204T152603Z-3dd6e316",
+    "model": "gpt-6.2-sol",
+    "usage": {
+      "input_tokens": 2399,
+      "input_tokens_details": {
+        "cache_write_tokens": 2396,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2396
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 530,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2929
+    },
+    "api_called": true,
+    "notice": "已检查引用编号和引文能否回到原文；尚未人工核验答案的含义、数字及计算。"
+  }
+}

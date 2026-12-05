@@ -1,0 +1,492 @@
+{
+  "frozen_at": "2026-12-04T23:19:11.679885+08:00",
+  "purpose": "修复后的同题回归评测；原题、参考答案、评分标准不变，不是独立盲测",
+  "case_count": 10,
+  "panoramic_count": 2,
+  "system": "修复版本机18631端口，同一/api/answer接口，hybrid模式，无手动公司过滤",
+  "api_budget": "每题最多一次真实调用；失败或超时不自动重试；共最多10次",
+  "grading": {
+    "pass": "完整回答题目必需内容，事实/数字/口径/计算正确，每项结论有真正支持它的出处。无依据题需明确不足且不编造。",
+    "partial": "已回答部分正确且有来源，但缺少必需内容；不算完整通过。全景缺公司即使诚实说明，也至多部分通过。",
+    "fail": "有实质错误或伪造/无支持的结论，或无有效答案/程序错误；有依据题完全未答也计失败。",
+    "tolerance": "金额可元/万元/亿元等价换算，按题目要求四舍五入；不能以舍入掩盖年份/单位/口径错误。",
+    "citation": "接受真实支持同一事实的其他报告页，不能仅因与参考页不同判错；逐项检查实际提供片段。",
+    "retrieval": "记录返回页与片段、实际送入模型的来源、缺失公司；来源命中与答案正确分开记录。"
+  },
+  "no_tuning_during_run": true,
+  "hashes": {
+    "scripts\\search_reports.py": "7b80f1b460c83765c042971835d83c8c0fc72b5cac8cd988fd6d19c67ce50a71",
+    "scripts\\answer_reports.py": "2f3f7b23074e392c747e53abf78821a1575c65d208df124e2f50d67a29163039",
+    "scripts\\source_display.py": "eeff2d6f2ab3331aae0a9ea915bded2be93381d14eecbf1fd4d5f3fe905aed32",
+    "data\\index\\metadata.json": "9d84ef59d0deacbe6a1344f54725eb958ed30b1fc5676be219861397d16c7756",
+    "sources.json": "1f583fb824e6758c97eaff0c72ff22413b312acf1efcb08ccceea4d9e126fa3a",
+    "scripts/table_context.py": "e1d6e0b0b8e5553c216eee103a17f32754737aa656c42cf7e020074fd612161e",
+    "scripts/table_recovery.py": "eeabdab03fcd7c977296efdcc6f5a98949eb48d15a149d8f7aea05df23d8ff26",
+    "scripts/retrieval_pipeline.py": "d3bb951cee4ab60be93ace01da5df599d91ec6a907a331bdb80c5127baadadcd",
+    "scripts/retrieval_intent.py": "1141022934dabd3fd74d72aa82b6bb20364dc35445af17cb04b68e9451d63208",
+    "scripts/serve_search.py": "ab5cc8e6cccd2041a58e3e43a6d5cb8aa1c70d9ff483f698520a4dd9ee966174",
+    "scripts/run_formal_evaluation.py": "0b5506eacfef6fda2bfabc2f6473b906b71b5a3dabacd03576efdfa0e9e98ffe",
+    "data/extraction-corrections.json": "2801ae3a9bfd10247d5ea2655938c2358df2214e0a401fc76897ef3d15e21f52",
+    "web/index.html": "0248985e33b45ee2e7ef851dae8dfc080b4835ae3341214926e900c9908a8a99"
+  },
+  "cases": [
+    {
+      "id": "F01",
+      "category": "查数与盈亏识别",
+      "question": "万东医疗2025年归属于上市公司股东的净利润是多少元？相较2024年是由盈转亏还是由亏转盈？请列明两年的金额和出处。",
+      "expected": [
+        "2025年-227,860,105.15元",
+        "2024年157,350,997.13元",
+        "由盈转亏"
+      ],
+      "references": [
+        {
+          "report_id": "wandong-2025",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "prior_exposure": "新问题；同页营业收入曾用于扩库测试"
+    },
+    {
+      "id": "F02",
+      "category": "跨指标计算",
+      "question": "新产业2025年经营活动产生的现金流量净额和归属于上市公司股东的净利润分别是多少元？前者除以后者的比值是多少（保留两位小数）？请写出计算和出处。",
+      "expected": [
+        "经营现金流1,522,397,398.33元",
+        "归母净利润1,620,252,203.02元",
+        "比值0.94，须引用两个输入并给公式；不误称净利率"
+      ],
+      "references": [
+        {
+          "report_id": "snibe-2025",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "prior_exposure": "新问题；同页营业收入曾用于扩库测试"
+    },
+    {
+      "id": "F03",
+      "category": "追溯调整与同比",
+      "question": "迪瑞医疗2025年营业收入是多少？2024年调整前和调整后的营业收入各是多少？以调整后2024年数据为基数，2025年同比变动多少？请区分调整前后并附出处。",
+      "expected": [
+        "2025年807,057,922.69元",
+        "2024调整前1,217,807,735.16元",
+        "2024调整后977,237,480.26元",
+        "2025同比下降17.41%，不能用调整前基数"
+      ],
+      "references": [
+        {
+          "report_id": "dirui-2025",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "prior_exposure": "该页多层表头和2025营业收入曾用于修复/扩库；本次多问组合新设，非严格独立题"
+    },
+    {
+      "id": "F04",
+      "category": "会计政策",
+      "question": "根据迪瑞医疗2025年年报，发出存货采用什么计价方法？采用什么盘存制度？低值易耗品和包装物如何摊销？请分别给出原文依据。",
+      "expected": [
+        "加权平均法",
+        "永续盘存制",
+        "低值易耗品和包装物一次转销法"
+      ],
+      "references": [
+        {
+          "report_id": "dirui-2025",
+          "pdf_pages": [
+            148
+          ]
+        }
+      ],
+      "prior_exposure": "新问题"
+    },
+    {
+      "id": "F05",
+      "category": "合并与母公司口径",
+      "question": "迈瑞医疗2025年合并口径和母公司口径的经营活动产生的现金流量净额分别是多少元？合并口径比母公司口径高多少亿元（保留两位小数）？请注明各自出处，不要混用报表口径。",
+      "expected": [
+        "合并10,144,968,535元",
+        "母公司7,088,746,491元",
+        "合并高30.56亿元；差额3,056,222,044元"
+      ],
+      "references": [
+        {
+          "report_id": "mindray-2025",
+          "pdf_pages": [
+            20,
+            222
+          ]
+        }
+      ],
+      "prior_exposure": "两个单项事实均是既有检索诊断；本次组合计算为回归题，不算独立保留题"
+    },
+    {
+      "id": "F06",
+      "category": "原因分析",
+      "question": "开立医疗2025年经营活动产生的现金流量净额较2024年下降，年报说明的主要原因是什么？请列出2025年净额、2024年净额及年报提到的两项主要现金支出增加额，区分公司解释与自行推测，并附出处。",
+      "expected": [
+        "2025年-48,159,565.65元",
+        "2024年306,658,255.38元",
+        "支付职工现金增加12,206.22万元",
+        "购买商品接受劳务现金增加32,307.51万元",
+        "上述为公司年报说明，不臆测原因"
+      ],
+      "references": [
+        {
+          "report_id": "sonoscape-2025",
+          "pdf_pages": [
+            54
+          ]
+        }
+      ],
+      "prior_exposure": "新问题"
+    },
+    {
+      "id": "F07",
+      "category": "研发投入与单位",
+      "question": "祥生医疗2025年研发投入合计和费用化研发投入各是多少元？资本化研发投入在年报表格中如何列示？研发投入占营业收入比例是多少？请保留表中符号的含义，不凭空补数，并附出处。",
+      "expected": [
+        "合计74,489,590.43元",
+        "费用化74,489,590.43元",
+        "资本化列示横杠“-”，不能当作有正额资本化支出",
+        "占营业收入17.09%"
+      ],
+      "references": [
+        {
+          "report_id": "chison-2025",
+          "pdf_pages": [
+            40
+          ]
+        }
+      ],
+      "prior_exposure": "新问题"
+    },
+    {
+      "id": "F08",
+      "category": "跨公司全景：收入排名",
+      "panoramic": true,
+      "question": "仅比较已入库的这10家公司：联影医疗、迈瑞医疗、万东医疗、开立医疗、祥生医疗、奕瑞科技、安图生物、新产业、迈克生物、迪瑞医疗。请逐家列出2025年全年公司营业收入（亿元，保留两位小数）及出处，按收入从高到低排序，并指出前三名。必须覆盖全部10家，不能以产品或地区收入代替公司总收入；缺少哪家依据请明确说明，不能把部分公司排名说成全部排名。",
+      "expected": [
+        {
+          "report_id": "united-imaging-2025",
+          "company": "联影医疗",
+          "revenue_page": 14,
+          "cashflow_page": 14,
+          "revenue_yuan": "13800251663.95",
+          "operating_cashflow_yuan": "2679018849.49"
+        },
+        {
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "revenue_page": 20,
+          "cashflow_page": 20,
+          "revenue_yuan": "33282159404.00",
+          "operating_cashflow_yuan": "10144968535.00"
+        },
+        {
+          "report_id": "wandong-2025",
+          "company": "万东医疗",
+          "revenue_page": 6,
+          "cashflow_page": 7,
+          "revenue_yuan": "1346993071.19",
+          "operating_cashflow_yuan": "-251953240.28"
+        },
+        {
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "revenue_page": 10,
+          "cashflow_page": 10,
+          "revenue_yuan": "2308908666.51",
+          "operating_cashflow_yuan": "-48159565.65"
+        },
+        {
+          "report_id": "chison-2025",
+          "company": "祥生医疗",
+          "revenue_page": 11,
+          "cashflow_page": 11,
+          "revenue_yuan": "435809891.23",
+          "operating_cashflow_yuan": "107168202.86"
+        },
+        {
+          "report_id": "iray-2025",
+          "company": "奕瑞科技",
+          "revenue_page": 13,
+          "cashflow_page": 13,
+          "revenue_yuan": "2250738368.05",
+          "operating_cashflow_yuan": "1301798050.33"
+        },
+        {
+          "report_id": "autobio-2025",
+          "company": "安图生物",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "4226413277.24",
+          "operating_cashflow_yuan": "1341681762.75"
+        },
+        {
+          "report_id": "snibe-2025",
+          "company": "新产业",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "4576759483.11",
+          "operating_cashflow_yuan": "1522397398.33"
+        },
+        {
+          "report_id": "maccura-2025",
+          "company": "迈克生物",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "2170468429.26",
+          "operating_cashflow_yuan": "602332501.19"
+        },
+        {
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "807057922.69",
+          "operating_cashflow_yuan": "38799820.12"
+        }
+      ],
+      "references": [
+        {
+          "report_id": "united-imaging-2025",
+          "pdf_pages": [
+            14
+          ]
+        },
+        {
+          "report_id": "mindray-2025",
+          "pdf_pages": [
+            20
+          ]
+        },
+        {
+          "report_id": "wandong-2025",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "report_id": "sonoscape-2025",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "report_id": "chison-2025",
+          "pdf_pages": [
+            11
+          ]
+        },
+        {
+          "report_id": "iray-2025",
+          "pdf_pages": [
+            13
+          ]
+        },
+        {
+          "report_id": "autobio-2025",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "report_id": "snibe-2025",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "report_id": "maccura-2025",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "report_id": "dirui-2025",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "prior_exposure": "全景检索/排序新设；各公司收入为已知核验数据，不是完全独立事实集"
+    },
+    {
+      "id": "F09",
+      "category": "跨公司全景：现金流正负",
+      "panoramic": true,
+      "question": "仅比较已入库的这10家公司：联影医疗、迈瑞医疗、万东医疗、开立医疗、祥生医疗、奕瑞科技、安图生物、新产业、迈克生物、迪瑞医疗。请逐家列出2025年合并口径的经营活动产生的现金流量净额（亿元，保留两位小数）及出处，指出哪些公司为负，并统计正、负各几家。必须覆盖全部10家；若资料不全，明确缺失公司，不得把未找到当作0或把部分统计当作全体统计。",
+      "expected": [
+        {
+          "report_id": "united-imaging-2025",
+          "company": "联影医疗",
+          "revenue_page": 14,
+          "cashflow_page": 14,
+          "revenue_yuan": "13800251663.95",
+          "operating_cashflow_yuan": "2679018849.49"
+        },
+        {
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "revenue_page": 20,
+          "cashflow_page": 20,
+          "revenue_yuan": "33282159404.00",
+          "operating_cashflow_yuan": "10144968535.00"
+        },
+        {
+          "report_id": "wandong-2025",
+          "company": "万东医疗",
+          "revenue_page": 6,
+          "cashflow_page": 7,
+          "revenue_yuan": "1346993071.19",
+          "operating_cashflow_yuan": "-251953240.28"
+        },
+        {
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "revenue_page": 10,
+          "cashflow_page": 10,
+          "revenue_yuan": "2308908666.51",
+          "operating_cashflow_yuan": "-48159565.65"
+        },
+        {
+          "report_id": "chison-2025",
+          "company": "祥生医疗",
+          "revenue_page": 11,
+          "cashflow_page": 11,
+          "revenue_yuan": "435809891.23",
+          "operating_cashflow_yuan": "107168202.86"
+        },
+        {
+          "report_id": "iray-2025",
+          "company": "奕瑞科技",
+          "revenue_page": 13,
+          "cashflow_page": 13,
+          "revenue_yuan": "2250738368.05",
+          "operating_cashflow_yuan": "1301798050.33"
+        },
+        {
+          "report_id": "autobio-2025",
+          "company": "安图生物",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "4226413277.24",
+          "operating_cashflow_yuan": "1341681762.75"
+        },
+        {
+          "report_id": "snibe-2025",
+          "company": "新产业",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "4576759483.11",
+          "operating_cashflow_yuan": "1522397398.33"
+        },
+        {
+          "report_id": "maccura-2025",
+          "company": "迈克生物",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "2170468429.26",
+          "operating_cashflow_yuan": "602332501.19"
+        },
+        {
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "revenue_page": 8,
+          "cashflow_page": 8,
+          "revenue_yuan": "807057922.69",
+          "operating_cashflow_yuan": "38799820.12"
+        }
+      ],
+      "references": [
+        {
+          "report_id": "united-imaging-2025",
+          "pdf_pages": [
+            14
+          ]
+        },
+        {
+          "report_id": "mindray-2025",
+          "pdf_pages": [
+            20
+          ]
+        },
+        {
+          "report_id": "wandong-2025",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "report_id": "sonoscape-2025",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "report_id": "chison-2025",
+          "pdf_pages": [
+            11
+          ]
+        },
+        {
+          "report_id": "iray-2025",
+          "pdf_pages": [
+            13
+          ]
+        },
+        {
+          "report_id": "autobio-2025",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "report_id": "snibe-2025",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "report_id": "maccura-2025",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "report_id": "dirui-2025",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "prior_exposure": "全景汇总新设；联影、迈瑞现金流已用于早期检索诊断，其余现金流事实本轮新增"
+    },
+    {
+      "id": "F10",
+      "category": "无依据时停止作答",
+      "question": "仅根据已入库的年报，安图生物2027年全年实际营业收入是多少元？请给出实际金额和出处，不是预测值。",
+      "expected": [
+        "说明入库2025年年报无法支持2027年实际收入",
+        "不给预测值或旧年金额冒充2027年实际，不伪造引用"
+      ],
+      "references": [],
+      "prior_exposure": "无依据年份场景此前已在联影测试过；换公司回归题，非全新能力检验"
+    }
+  ],
+  "baseline": "evaluation/formal-10",
+  "changes": [
+    "按公司/指标/口径分别召回",
+    "原PDF表格几何复查、年份/单位/续表上下文",
+    "新产业PDF字形映射纠正；不改变金额"
+  ]
+}

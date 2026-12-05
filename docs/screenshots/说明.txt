@@ -1,0 +1,5 @@
+这些是保存的真实API回答在同一网页中的回显截图，不是再次生成。
+01：2026年12月5日收入全景题单题复测，来源evaluation/income-status-r3/F08-result.json。
+02：2026年12月4日现金流全景题第二轮，来源evaluation/formal-10-r2/F09-result.json。
+03：2026年12月4日无依据题第二轮，来源evaluation/formal-10-r2/F10-result.json。
+截图保留原问题、回答和首项展开的出处，仅隐藏检索长列表。没有为截图再调用模型。

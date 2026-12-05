@@ -1,0 +1,767 @@
+{
+  "query": "根据迪瑞医疗2025年年报，发出存货采用什么计价方法？采用什么盘存制度？低值易耗品和包装物如何摊销？请分别给出原文依据。",
+  "mode": "hybrid",
+  "company_filter": "迪瑞医疗",
+  "company_coverage": {
+    "requested": [
+      "迪瑞医疗"
+    ],
+    "returned": [
+      "迪瑞医疗"
+    ],
+    "balanced": false
+  },
+  "query_plan": {
+    "keywords": [
+      "根据",
+      "年报",
+      "发出",
+      "存货",
+      "采用",
+      "计价",
+      "方法",
+      "盘存",
+      "制度",
+      "低值易耗品",
+      "包装物",
+      "如何",
+      "摊销",
+      "分别",
+      "给出",
+      "原文",
+      "依据"
+    ],
+    "financial_terms": [
+      "存货"
+    ],
+    "explanations": [],
+    "intent": "policy",
+    "requested_scope": "unspecified",
+    "unknown_scope_retained": false
+  },
+  "notice": "这是相关原文，不是生成答案。分数不是正确概率；资料不相关时请勿据此作答。",
+  "results": [
+    {
+      "id": "dirui-2025-p148-v2-13555",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 148,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "paragraph",
+      "text": "低值易耗品和包装物采用一次转销法摊销。\n5.存货跌价准备的确认标准和计提方法\n资产负债表日，存货按照成本与可变现净值孰低计量，当期可变现净值低于成本时，提取存货跌价准备，并按单个存货项目计提存货跌价准备，但对于数量繁多、单价较低的存货，按照存货类别计提存货跌价准备。以前减记存货价值的影响因素已经消失的，存货跌价准备在原已计提的金额内转回。\n在确定存货的可变现净值时，以取得的确凿证据为基础，同时考虑持有存货的目的以及资产负债表日后事项的影响。\n18、长期应收款\n长期应收款的预期信用损失的确认方法及会计处理方法详见附注五、重要会计政策及会计估计、11、金融工具。\n19、长期股权投资",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=148",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.03252247488101534,
+      "bm25_rank": 2,
+      "vector_rank": 1,
+      "local_pdf": "/pdf/dirui-2025#page=148",
+      "evidence_tier": 3,
+      "focus_terms": [],
+      "related_fragments": [
+        {
+          "id": "dirui-2025-p148-v2-13554",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 148,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "paragraph",
+          "text": "16、合同资产\n本公司将已向客户转让商品或服务而有权收取对价的权利（且该权利取决于时间流逝之外的其他因素）作为合同资产列示。\n合同资产的减值准备计提参照附注预期信用损失的确定方法。\n17、存货\n1.存货的分类\n存货是指本公司在日常活动中持有以备出售的产成品或商品、处在生产过程中的在产品、在生产过程或提供劳务过程中耗用的材料和物料等，主要包括原材料、周转材料（包装物、低值易耗品等）、委托加工材料、在产品、自制半成品、产成品（库存商品）等。\n2.发出存货的计价方法\n存货发出时，采取加权平均法确定其发出的实际成本。\n3.存货的盘存制度\n存货盘存制度为永续盘存制。\n4.低值易耗品和包装物的摊销方法",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=148",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/dirui-2025#page=148",
+          "bm25_rank": 1,
+          "vector_rank": 3,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/148.png"
+        }
+      ],
+      "preview": "/preview/dirui-2025/148.png"
+    },
+    {
+      "id": "dirui-2025-p117-v2-13237",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 117,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "paragraph",
+      "text": "（8）检查与营业收入相关的信息是否已在财务报表中作出恰当列报。\n（二）存货跌价准备计提\n1.事项描述\n如财务报表附注三、(十三)“存货”会计政策及财务报表附注五、(七)“存货”所述，截止 2025 年\n12 月 31 日，迪瑞医疗存货账面余额 750,528,640.04 元，存货跌价准备 182,520,292.50 元，账面金额\n568,008,347.54 元，占资产总额的 20.49%。\n于资产负债表日，迪瑞医疗对存货按照成本和可变现净值孰低计量。存货可变现净值是按存货的估计售价减去至完工时估计将要发生的成本、估计的销售费用以及相关税费后的金额。",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=117",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.03128054740957967,
+      "bm25_rank": 6,
+      "vector_rank": 2,
+      "local_pdf": "/pdf/dirui-2025#page=117",
+      "evidence_tier": 3,
+      "focus_terms": [],
+      "related_fragments": [
+        {
+          "id": "dirui-2025-p117-v2-13239",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 117,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "paragraph",
+          "text": "（4）获取存货跌价准备计算表，检查是否符合公司相关会计政策，并检查计算准确性。\n五、管理层和治理层对财务报表的责任",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=117",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/dirui-2025#page=117",
+          "bm25_rank": 19,
+          "vector_rank": 5,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/117.png"
+        },
+        {
+          "id": "dirui-2025-p117-v2-13238",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 117,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "paragraph",
+          "text": "由于存货期末金额重大且存货可变现净值的确定涉及迪瑞医疗管理层(以下简称“管理层”)的重大判断，因此我们将存货跌价准备的计提确认为关键审计事项。\n2.审计应对\n（1）复核存货跌价准备计提政策的合理性及一贯性，了解和评价管理层设计存货跌价准备计提的相\n关内部控制设计的有效性，并测试关键控制运行的有效性；\n（2）对存货实施监盘，实地查看存货状况，复核管理层的工作成果以及使用的参数、假设的准确性\n和合理性；关注存货毁损、库龄较长、型号陈旧、技术淘汰等是否被有效识别；\n（3）获取并复核存货跌价准备相关基础数据，包括历史销售数据、人工成本、销售费用及相关税费\n等，分析复核相关数据的准确性；",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=117",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/dirui-2025#page=117",
+          "bm25_rank": 10,
+          "vector_rank": 6,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/117.png"
+        }
+      ],
+      "preview": "/preview/dirui-2025/117.png"
+    },
+    {
+      "id": "dirui-2025-p155-v2-13601",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 155,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "paragraph",
+      "text": "本公司采用预期信用损失模型对金融工具的减值进行评估，应用预期信用损失模型需要做出重大判断和估计，需考虑所有合理且有依据的信息，包括前瞻性信息。在做出该等判断和估计时，本公司根据历史数据结合经济政策、宏观经济指标、行业风险、外部市场环境、技术环境、客户情况的变化等因素推断债务人信用风险的预期变动。\n（3）存货跌价准备\n本公司根据存货会计政策，按照成本与可变现净值孰低计量，对成本高于可变现净值及陈旧和滞销的存货，计提存货跌价准备。存货减值至可变现净值是基于评估存货的可售性及其可变现净值。鉴定存货减值要求管理层在取得确凿证据，并且",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=155",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.02976190476190476,
+      "bm25_rank": 3,
+      "vector_rank": 12,
+      "local_pdf": "/pdf/dirui-2025#page=155",
+      "evidence_tier": 3,
+      "focus_terms": [],
+      "related_fragments": [
+        {
+          "id": "dirui-2025-p155-v2-13597",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 155,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "paragraph",
+          "text": "本公司采用租赁内含利率作为折现率；若无法合理确定租赁内含利率，则采用本公司的增量借款利率作为折现率。按照固定的周期性利率，即本公司所采用的折现率或修订后的折现率计算租赁负债在租赁期内各期间的利息费用，并计入财务费用。\n3)作为承租方对短期租赁和低价值资产租赁进行简化处理的判断依据和会计处理方法对于租赁期不超过 12 个月的短期租赁，本公司选择不确认使用权资产和租赁负债，将相关租金支出在租赁期内各个期间按照直线法计入当期损益或相关资产成本。\n（2） 作为出租方租赁的会计处理方法",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=155",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/dirui-2025#page=155",
+          "bm25_rank": 48,
+          "vector_rank": 249,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/155.png"
+        }
+      ],
+      "preview": "/preview/dirui-2025/155.png"
+    },
+    {
+      "id": "dirui-2025-p115-v2-13229",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 115,
+      "section": "第八节 财务报告",
+      "scope": "母公司报表／附注",
+      "kind": "paragraph",
+      "text": "二、形成保留意见的基础\n如财务报表附注“十五、其他重要事项（一）前期会计差错”所述，贵公司经自查，发现前期部分销售合同在未履行正常内部流程情况下签订了补充协议，补充协议的约定条款影响商品控制权的转移时\n点，导致前期收入确认不当。贵公司采用追溯重述法对 2023 年度、2024 年度财务报表进行了更正，调整\n了营业收入、营业成本、存货及其他相关项目。我们对前期会计差错进行了审计，实施了检查、监盘、函证、访谈等程序，但仍未能获取充分、适当的审计证据，无法判断前期会计差错更正的完整性、准确性和期间的恰当性，以及可能对报告期财务报表产生的影响。",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=115",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.010752688172043012,
+      "bm25_rank": 33,
+      "vector_rank": 436,
+      "local_pdf": "/pdf/dirui-2025#page=115",
+      "evidence_tier": 3,
+      "focus_terms": [],
+      "related_fragments": [],
+      "preview": "/preview/dirui-2025/115.png"
+    },
+    {
+      "id": "dirui-2025-p166-v2-13685",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 166,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "paragraph",
+      "text": "7、存货\n公司是否需要遵守房地产行业的披露要求否\n（1） 存货分类\n单位：元\n（2） 存货跌价准备和合同履约成本减值准备\n单位：元无按组合计提存货跌价准备单位：元",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=166",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.03125,
+      "bm25_rank": 4,
+      "vector_rank": 4,
+      "local_pdf": "/pdf/dirui-2025#page=166",
+      "evidence_tier": 1,
+      "focus_terms": [],
+      "related_fragments": [
+        {
+          "id": "dirui-2025-p166-v2-13686",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 166,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "source_table_image",
+          "text": "项目 |  |  |  | 期末余额 |  |  |  |  |  |  | 期初余额 |  |  |  |  | ；单位：元\n|  |  | 账面余额 |  |  | 存货跌价准备 |  | 账面价值 |  | 账面余额 |  |  | 存货跌价准备 |  | 账面价值 |\n|  |  |  |  |  | 或合同履约成 |  |  |  |  |  |  | 或合同履约成 |  |  |\n|  |  |  |  |  | 本减值准备 |  |  |  |  |  |  | 本减值准备 |  |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=166",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 1,
+          "row_indices": [
+            1,
+            2,
+            3
+          ],
+          "row_label": " |  | ",
+          "table_header": "项目 |  |  |  | 期末余额 |  |  |  |  |  |  | 期初余额 |  |  |  |  | ",
+          "unit": "单位：元",
+          "header_present": true,
+          "local_pdf": "/pdf/dirui-2025#page=166",
+          "bm25_rank": 11,
+          "vector_rank": 44,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/166.png",
+          "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+          "display_tables": [],
+          "display_table": null
+        },
+        {
+          "id": "dirui-2025-p166-v2-13689",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 166,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "source_table_image",
+          "text": "项目 |  |  |  | 期末余额 |  |  |  |  |  |  | 期初余额 |  |  |  |  | ；单位：元\n库存商品 |  |  | 222,724,026.69 |  | 63,585,895.33 |  |  | 159,138,131.36 |  | 246,950,039.48 |  | 2,384,156.77 |  |  | 244,565,882.71 |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=166",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 6,
+          "row_indices": [
+            6
+          ],
+          "row_label": "库存商品",
+          "table_header": "项目 |  |  |  | 期末余额 |  |  |  |  |  |  | 期初余额 |  |  |  |  | ",
+          "unit": "单位：元",
+          "header_present": true,
+          "local_pdf": "/pdf/dirui-2025#page=166",
+          "bm25_rank": 27,
+          "vector_rank": 289,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/166.png",
+          "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+          "display_tables": [],
+          "display_table": null
+        }
+      ],
+      "preview": "/preview/dirui-2025/166.png"
+    },
+    {
+      "id": "dirui-2025-p194-table1-row24-v3",
+      "report_id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 194,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "“－”号填列）\n续表表头未确认\n单位：元\n | 存货的减少（增加以“－”号 |  | 178,887,173.39 |  |  | -209,307,731.08 |  | ",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=194",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "table_id": 1,
+      "row_index": 24,
+      "row_indices": [
+        24
+      ],
+      "row_label": "",
+      "table_header": "续表表头未确认",
+      "header_present": false,
+      "unit": "单位：元",
+      "context_pages": [
+        194
+      ],
+      "score": 0.0259915611814346,
+      "bm25_rank": 15,
+      "vector_rank": 19,
+      "local_pdf": "/pdf/dirui-2025#page=194",
+      "evidence_tier": 1,
+      "focus_terms": [],
+      "related_fragments": [
+        {
+          "id": "dirui-2025-p194-table1-row8-v3",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 194,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "耗、生产性生物资产折旧\n续表表头未确认\n单位：元\n | 长期待摊费用摊销 |  | 8,969,197.76 |  |  | 7,421,304.54 |  | ",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=194",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 1,
+          "row_index": 8,
+          "row_indices": [
+            8
+          ],
+          "row_label": "",
+          "table_header": "续表表头未确认",
+          "header_present": false,
+          "unit": "单位：元",
+          "context_pages": [
+            194
+          ],
+          "local_pdf": "/pdf/dirui-2025#page=194",
+          "bm25_rank": 105,
+          "vector_rank": 9,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/194.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "长期待摊费用摊销",
+                    "",
+                    "8,969,197.76",
+                    "",
+                    "",
+                    "7,421,304.54",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "单位：元",
+              "title": "耗、生产性生物资产折旧",
+              "context_sources": [
+                {
+                  "pdf_page": 194,
+                  "local_pdf": "/pdf/dirui-2025#page=194"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "长期待摊费用摊销",
+                  "",
+                  "8,969,197.76",
+                  "",
+                  "",
+                  "7,421,304.54",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "单位：元",
+            "title": "耗、生产性生物资产折旧",
+            "context_sources": [
+              {
+                "pdf_page": 194,
+                "local_pdf": "/pdf/dirui-2025#page=194"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dirui-2025-p194-table1-row7-v3",
+          "report_id": "dirui-2025",
+          "company": "迪瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 194,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "耗、生产性生物资产折旧\n续表表头未确认\n单位：元\n | 无形资产摊销 |  | 13,130,035.56 |  |  | 12,236,023.48 |  | ",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=194",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 1,
+          "row_index": 7,
+          "row_indices": [
+            7
+          ],
+          "row_label": "",
+          "table_header": "续表表头未确认",
+          "header_present": false,
+          "unit": "单位：元",
+          "context_pages": [
+            194
+          ],
+          "local_pdf": "/pdf/dirui-2025#page=194",
+          "bm25_rank": 103,
+          "vector_rank": 20,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/dirui-2025/194.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "无形资产摊销",
+                    "",
+                    "13,130,035.56",
+                    "",
+                    "",
+                    "12,236,023.48",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "单位：元",
+              "title": "耗、生产性生物资产折旧",
+              "context_sources": [
+                {
+                  "pdf_page": 194,
+                  "local_pdf": "/pdf/dirui-2025#page=194"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "无形资产摊销",
+                  "",
+                  "13,130,035.56",
+                  "",
+                  "",
+                  "12,236,023.48",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "单位：元",
+            "title": "耗、生产性生物资产折旧",
+            "context_sources": [
+              {
+                "pdf_page": 194,
+                "local_pdf": "/pdf/dirui-2025#page=194"
+              }
+            ]
+          }
+        }
+      ],
+      "preview": "/preview/dirui-2025/194.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "存货的减少（增加以“－”号",
+                "",
+                "178,887,173.39",
+                "",
+                "",
+                "-209,307,731.08",
+                "",
+                ""
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "单位：元",
+          "title": "“－”号填列）",
+          "context_sources": [
+            {
+              "pdf_page": 194,
+              "local_pdf": "/pdf/dirui-2025#page=194"
+            }
+          ]
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "存货的减少（增加以“－”号",
+              "",
+              "178,887,173.39",
+              "",
+              "",
+              "-209,307,731.08",
+              "",
+              ""
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "单位：元",
+        "title": "“－”号填列）",
+        "context_sources": [
+          {
+            "pdf_page": 194,
+            "local_pdf": "/pdf/dirui-2025#page=194"
+          }
+        ]
+      }
+    }
+  ],
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "发出存货采用加权平均法计价。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S6",
+            "quote": "存货发出时，采取加权平均法确定其发出的实际成本。"
+          }
+        ]
+      },
+      {
+        "text": "存货采用永续盘存制。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S6",
+            "quote": "存货盘存制度为永续盘存制。"
+          }
+        ]
+      },
+      {
+        "text": "低值易耗品和包装物均采用一次转销法摊销。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S1",
+            "quote": "低值易耗品和包装物采用一次转销法摊销。"
+          }
+        ]
+      }
+    ],
+    "gaps": [],
+    "sources": [
+      {
+        "id": "dirui-2025-p148-v2-13555",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 148,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=148",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=148",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S1",
+        "content": "低值易耗品和包装物采用一次转销法摊销。\n5.存货跌价准备的确认标准和计提方法\n资产负债表日，存货按照成本与可变现净值孰低计量，当期可变现净值低于成本时，提取存货跌价准备，并按单个存货项目计提存货跌价准备，但对于数量繁多、单价较低的存货，按照存货类别计提存货跌价准备。以前减记存货价值的影响因素已经消失的，存货跌价准备在原已计提的金额内转回。\n在确定存货的可变现净值时，以取得的确凿证据为基础，同时考虑持有存货的目的以及资产负债表日后事项的影响。\n18、长期应收款\n长期应收款的预期信用损失的确认方法及会计处理方法详见附注五、重要会计政策及会计估计、11、金融工具。\n19、长期股权投资",
+        "context_pages": []
+      },
+      {
+        "id": "dirui-2025-p117-v2-13237",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 117,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=117",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=117",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S2",
+        "content": "（8）检查与营业收入相关的信息是否已在财务报表中作出恰当列报。\n（二）存货跌价准备计提\n1.事项描述\n如财务报表附注三、(十三)“存货”会计政策及财务报表附注五、(七)“存货”所述，截止 2025 年\n12 月 31 日，迪瑞医疗存货账面余额 750,528,640.04 元，存货跌价准备 182,520,292.50 元，账面金额\n568,008,347.54 元，占资产总额的 20.49%。\n于资产负债表日，迪瑞医疗对存货按照成本和可变现净值孰低计量。存货可变现净值是按存货的估计售价减去至完工时估计将要发生的成本、估计的销售费用以及相关税费后的金额。",
+        "context_pages": []
+      },
+      {
+        "id": "dirui-2025-p155-v2-13601",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 155,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=155",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=155",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S3",
+        "content": "本公司采用预期信用损失模型对金融工具的减值进行评估，应用预期信用损失模型需要做出重大判断和估计，需考虑所有合理且有依据的信息，包括前瞻性信息。在做出该等判断和估计时，本公司根据历史数据结合经济政策、宏观经济指标、行业风险、外部市场环境、技术环境、客户情况的变化等因素推断债务人信用风险的预期变动。\n（3）存货跌价准备\n本公司根据存货会计政策，按照成本与可变现净值孰低计量，对成本高于可变现净值及陈旧和滞销的存货，计提存货跌价准备。存货减值至可变现净值是基于评估存货的可售性及其可变现净值。鉴定存货减值要求管理层在取得确凿证据，并且",
+        "context_pages": []
+      },
+      {
+        "id": "dirui-2025-p115-v2-13229",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 115,
+        "section": "第八节 财务报告",
+        "scope": "母公司报表／附注",
+        "local_pdf": "/pdf/dirui-2025#page=115",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=115",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S4",
+        "content": "二、形成保留意见的基础\n如财务报表附注“十五、其他重要事项（一）前期会计差错”所述，贵公司经自查，发现前期部分销售合同在未履行正常内部流程情况下签订了补充协议，补充协议的约定条款影响商品控制权的转移时\n点，导致前期收入确认不当。贵公司采用追溯重述法对 2023 年度、2024 年度财务报表进行了更正，调整\n了营业收入、营业成本、存货及其他相关项目。我们对前期会计差错进行了审计，实施了检查、监盘、函证、访谈等程序，但仍未能获取充分、适当的审计证据，无法判断前期会计差错更正的完整性、准确性和期间的恰当性，以及可能对报告期财务报表产生的影响。",
+        "context_pages": []
+      },
+      {
+        "id": "dirui-2025-p166-v2-13685",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 166,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=166",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=166",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S5",
+        "content": "7、存货\n公司是否需要遵守房地产行业的披露要求否\n（1） 存货分类\n单位：元\n（2） 存货跌价准备和合同履约成本减值准备\n单位：元无按组合计提存货跌价准备单位：元",
+        "context_pages": []
+      },
+      {
+        "id": "dirui-2025-p148-v2-13554",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 148,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=148",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=148",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S6",
+        "content": "16、合同资产\n本公司将已向客户转让商品或服务而有权收取对价的权利（且该权利取决于时间流逝之外的其他因素）作为合同资产列示。\n合同资产的减值准备计提参照附注预期信用损失的确定方法。\n17、存货\n1.存货的分类\n存货是指本公司在日常活动中持有以备出售的产成品或商品、处在生产过程中的在产品、在生产过程或提供劳务过程中耗用的材料和物料等，主要包括原材料、周转材料（包装物、低值易耗品等）、委托加工材料、在产品、自制半成品、产成品（库存商品）等。\n2.发出存货的计价方法\n存货发出时，采取加权平均法确定其发出的实际成本。\n3.存货的盘存制度\n存货盘存制度为永续盘存制。\n4.低值易耗品和包装物的摊销方法",
+        "context_pages": []
+      },
+      {
+        "id": "dirui-2025-p117-v2-13239",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 117,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=117",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=117",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S7",
+        "content": "（4）获取存货跌价准备计算表，检查是否符合公司相关会计政策，并检查计算准确性。\n五、管理层和治理层对财务报表的责任",
+        "context_pages": []
+      },
+      {
+        "id": "dirui-2025-p117-v2-13238",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 117,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=117",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=117",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S8",
+        "content": "由于存货期末金额重大且存货可变现净值的确定涉及迪瑞医疗管理层(以下简称“管理层”)的重大判断，因此我们将存货跌价准备的计提确认为关键审计事项。\n2.审计应对\n（1）复核存货跌价准备计提政策的合理性及一贯性，了解和评价管理层设计存货跌价准备计提的相\n关内部控制设计的有效性，并测试关键控制运行的有效性；\n（2）对存货实施监盘，实地查看存货状况，复核管理层的工作成果以及使用的参数、假设的准确性\n和合理性；关注存货毁损、库龄较长、型号陈旧、技术淘汰等是否被有效识别；\n（3）获取并复核存货跌价准备相关基础数据，包括历史销售数据、人工成本、销售费用及相关税费\n等，分析复核相关数据的准确性；",
+        "context_pages": []
+      },
+      {
+        "id": "dirui-2025-p155-v2-13597",
+        "report_id": "dirui-2025",
+        "company": "迪瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 155,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/dirui-2025#page=155",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262642.PDF#page=155",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S9",
+        "content": "本公司采用租赁内含利率作为折现率；若无法合理确定租赁内含利率，则采用本公司的增量借款利率作为折现率。按照固定的周期性利率，即本公司所采用的折现率或修订后的折现率计算租赁负债在租赁期内各期间的利息费用，并计入财务费用。\n3)作为承租方对短期租赁和低价值资产租赁进行简化处理的判断依据和会计处理方法对于租赁期不超过 12 个月的短期租赁，本公司选择不确认使用权资产和租赁负债，将相关租金支出在租赁期内各个期间按照直线法计入当期损益或相关资产成本。\n（2） 作为出租方租赁的会计处理方法",
+        "context_pages": []
+      }
+    ],
+    "coverage": {
+      "requested": [
+        "迪瑞医疗"
+      ],
+      "included": [
+        "迪瑞医疗"
+      ],
+      "missing": []
+    },
+    "excluded_count": 5,
+    "run_id": "20261204T152645Z-bb5e67c2",
+    "model": "gpt-6.2-sol",
+    "usage": {
+      "input_tokens": 3865,
+      "input_tokens_details": {
+        "cache_write_tokens": 3862,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 3862
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 242,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 4107
+    },
+    "api_called": true,
+    "notice": "已检查引用编号和引文能否回到原文；尚未人工核验答案的含义、数字及计算。"
+  }
+}

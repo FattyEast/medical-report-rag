@@ -1,0 +1,249 @@
+{
+  "question": "祥生医疗2025年研发投入合计和费用化研发投入各是多少元？资本化研发投入在年报表格中如何列示？研发投入占营业收入比例是多少？请保留表中符号的含义，不凭空补数，并附出处。",
+  "sources": [
+    {
+      "id": "chison-2025-p11-recovered-t0-r1",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 11,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=11",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=11",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "source_id": "S1",
+      "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 435,809,891.23 | 468,697,167.84 | -7.02 | 483,841,135.63",
+      "context_pages": [
+        11
+      ]
+    },
+    {
+      "id": "chison-2025-p40-recovered-t1-r1",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 40,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=40",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=40",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "source_id": "S2",
+      "content": "单位：元 币种：人民币\n | 本年度 | 上年度 | 变化幅度（%）\n费用化研发投入 | 74,489,590.43 | 79,633,906.16 | -6.46",
+      "context_pages": [
+        40
+      ]
+    },
+    {
+      "id": "chison-2025-p39-v2-06196",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 39,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=39",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=39",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S3",
+      "content": "声领域技术 20 项，探头核心技术 14 项。\n国家科学技术奖项获奖情况□适用 √不适用国家级专精特新“小巨人”企业、制造业“单项冠军”认定情况√适用 □不适用\n2、 报告期内获得的研发成果\n2025 年公司全年研发投入 7,448.96 万元，占营业收入 17.09%。公司全年新增知识产权授权\n33 项，其中新增发明专利授权 11 项；新增知识产权申请 76 项，其中发明专利申请 23 项。截至\n报告期末，公司累计拥有发明专利 162 项（其中有效授权国际专利 12 项）。\n报告期内获得的知识产权列表",
+      "context_pages": []
+    },
+    {
+      "id": "chison-2025-p35-v2-06178",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 35,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=35",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=35",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S4",
+      "content": "品牌建设升级： 通过举办“SonoGlobal 2025”全球大会及“常青树精英项目”，实现了从产品销售向解决方案交付的渠道能力升级。\n国际组织签约：公司与盖茨基金会签署合作协议，获 210 万美元资助用于开发创新型产科及乳腺超声设备，标志着公司技术实力获得国际顶级公益组织认可。\n（2）自主创新及数智化能力进一步提升，CHISON Pilot 全球登陆\n研发费用持续投入：公司坚持高强度的研发投入，报告期内研发费用 7,448.96 万元，占营业收入比重高达 17.09%。\n核心技术再次突破： 报告期内新增图像处理算法 4 项、AI 核心技术 4 项；新增知识产权授",
+      "context_pages": []
+    },
+    {
+      "id": "chison-2025-p46-table0-row7-v3",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 46,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=46",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=46",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S5",
+      "content": "主营业务分产品情况\n单位：元 币种：人民币\n分产品 | 营业收入 | 营业成本 | 毛利率（%） | 营业收入比上年增减（%） | 营业成本比上年增减（%） | 毛利率比上年增减（%）\n技术服务费 | 7,707,805.39 | 446,784.87 | 94.20 | -27.56 | -6.93 | -1.29",
+      "context_pages": [
+        46
+      ]
+    },
+    {
+      "id": "chison-2025-p40-recovered-t1-r2",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 40,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=40",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=40",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "source_id": "S6",
+      "content": "单位：元 币种：人民币\n | 本年度 | 上年度 | 变化幅度（%）\n资本化研发投入 | - | - | -",
+      "context_pages": [
+        40
+      ]
+    },
+    {
+      "id": "chison-2025-p40-recovered-t1-r3",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 40,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=40",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=40",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "source_id": "S7",
+      "content": "单位：元 币种：人民币\n | 本年度 | 上年度 | 变化幅度（%）\n研发投入合计 | 74,489,590.43 | 79,633,906.16 | -6.46",
+      "context_pages": [
+        40
+      ]
+    },
+    {
+      "id": "chison-2025-p40-recovered-t1-r4",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 40,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=40",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=40",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "source_id": "S8",
+      "content": "单位：元 币种：人民币\n | 本年度 | 上年度 | 变化幅度（%）\n研发投入总额占营业收入比例（%） | 17.09 | 16.99 | 增加0.1个百分点",
+      "context_pages": [
+        40
+      ]
+    },
+    {
+      "id": "chison-2025-p40-recovered-t1-r5",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 40,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=40",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=40",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "source_id": "S9",
+      "content": "单位：元 币种：人民币\n | 本年度 | 上年度 | 变化幅度（%）\n研发投入资本化的比重（%） | - | - |",
+      "context_pages": [
+        40
+      ]
+    },
+    {
+      "id": "chison-2025-p40-v2-06201",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 40,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=40",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=40",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S10",
+      "content": "3、 研发投入情况表\n单位：元 币种：人民币研发投入总额较上年发生重大变化的原因□适用 √不适用研发投入资本化的比重大幅变动的原因及其合理性说明□适用 √不适用\n4、 在研项目情况\n√适用 □不适用单位：万元",
+      "context_pages": []
+    },
+    {
+      "id": "chison-2025-p35-v2-06177",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 35,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=35",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=35",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S11",
+      "content": "报告期内，公司实现销售费用率 12.51%，低于同行业其他公司，充分体现了公司极强的产品力以及优秀的合规控制能力。\n2、战略落地分析\n2025 年度，公司在总经理的领导下，全面推进战略落地，取得了一系列成就。\n（1）全球化布局持续深化，市场拓展能力进一步加强。\n报告期内，公司海外市场营业收入占比进一步提升，全球化韧性凸显。\n海外本地化建设进一步升级：海外设立供货基地，提升公司抗风险能力。\n渠道持续深化： 公司成功入围欧洲主流国家级招标项目，销售网络覆盖全球 100 多个国家和地区。",
+      "context_pages": []
+    },
+    {
+      "id": "chison-2025-p46-table0-row2-v3",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 46,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=46",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=46",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S12",
+      "content": "主营业务分行业情况\n单位：元 币种：人民币\n分行业 | 营业收入 | 营业成本 | 毛利率（%） | 营业收入比上年增减（%） | 营业成本比上年增减（%） | 毛利率比上年增减（%）\n医疗器械 | 435,602,209.32 | 178,218,494.30 | 59.09 | -6.95 | -7.29 | 0.15",
+      "context_pages": [
+        46
+      ]
+    },
+    {
+      "id": "chison-2025-p46-table0-row5-v3",
+      "report_id": "chison-2025",
+      "company": "祥生医疗",
+      "report_period": "2025",
+      "pdf_page": 46,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/chison-2025#page=46",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-20/1225124312.PDF#page=46",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S13",
+      "content": "主营业务分产品情况\n单位：元 币种：人民币\n分产品 | 营业收入 | 营业成本 | 毛利率（%） | 营业收入比上年增减（%） | 营业成本比上年增减（%） | 毛利率比上年增减（%）\n超声医学影像设备 | 390,569,309.15 | 164,808,191.10 | 57.80 | -8.55 | -8.36 | -0.09",
+      "context_pages": [
+        46
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "chunk_id": "chison-2025-p67-table1-row8-v3",
+      "company": "祥生医疗",
+      "pdf_page": 67,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "chison-2025-p67-table1-row7-v3",
+      "company": "祥生医疗",
+      "pdf_page": 67,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "chison-2025-p67-v2-06331",
+      "company": "祥生医疗",
+      "pdf_page": 67,
+      "reason": "表格缺少可靠表头"
+    }
+  ],
+  "coverage": {
+    "requested": [
+      "祥生医疗"
+    ],
+    "included": [
+      "祥生医疗"
+    ],
+    "missing": []
+  },
+  "context_characters": 7012,
+  "notice": "这些是候选依据，未证明能回答问题；有引用也不代表事实判断正确。"
+}

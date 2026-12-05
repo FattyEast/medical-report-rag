@@ -1,0 +1,128 @@
+{
+  "question": "仅比较已入库的这10家公司：联影医疗、迈瑞医疗、万东医疗、开立医疗、祥生医疗、奕瑞科技、安图生物、新产业、迈克生物、迪瑞医疗。请逐家列出2025年合并口径的经营活动产生的现金流量净额（亿元，保留两位小数）及出处，指出哪些公司为负，并统计正、负各几家。必须覆盖全部10家；若资料不全，明确缺失公司，不得把未找到当作0或把部分统计当作全体统计。",
+  "sources": [
+    {
+      "id": "united-imaging-2025-p14-01353",
+      "report_id": "united-imaging-2025",
+      "company": "联影医疗",
+      "report_period": "2025",
+      "pdf_page": 14,
+      "section": "第二节 公司简介和主要财务指标 / 主要会计数据",
+      "scope": "主要财务指标",
+      "local_pdf": "/pdf/united-imaging-2025#page=14",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233728.PDF#page=14",
+      "verification": "该表格行、年份、单位已对照原PDF核验",
+      "source_id": "S1",
+      "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n经营活动产生的现金流量净额 | 2,679,018,849.49 | -619,024,253.25 | 不适用 | 132,511,079.76",
+      "context_pages": [
+        14
+      ]
+    },
+    {
+      "id": "mindray-2025-p20-v2-01853",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 20,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/mindray-2025#page=20",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S2",
+      "content": "本页表格上方未识别到单位，请核对原页\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n经营活动产生的现金流量净额（元） | 10,144,968,535.00 | 12,432,041,281.00 | -18.40% | 11,062,025,295.00",
+      "context_pages": [
+        20
+      ]
+    },
+    {
+      "id": "sonoscape-2025-p108-v2-05062",
+      "report_id": "sonoscape-2025",
+      "company": "开立医疗",
+      "report_period": "2025",
+      "pdf_page": 108,
+      "section": "第八节 财务报告",
+      "scope": "合并报表／附注",
+      "local_pdf": "/pdf/sonoscape-2025#page=108",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=108",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S3",
+      "content": "5、合并现金流量表\n单位：元",
+      "context_pages": []
+    }
+  ],
+  "excluded": [
+    {
+      "chunk_id": "wandong-2025-p7-table0-row0-v3",
+      "company": "万东医疗",
+      "pdf_page": 7,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "sonoscape-2025-p108-v2-05068",
+      "company": "开立医疗",
+      "pdf_page": 108,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "chison-2025-p221-v2-06962",
+      "company": "祥生医疗",
+      "pdf_page": 221,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "iray-2025-p153-v2-07974",
+      "company": "奕瑞科技",
+      "pdf_page": 153,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "wandong-2025-p7-v2-03353",
+      "company": "万东医疗",
+      "pdf_page": 7,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "sonoscape-2025-p108-v2-05064",
+      "company": "开立医疗",
+      "pdf_page": 108,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "iray-2025-p153-v2-07977",
+      "company": "奕瑞科技",
+      "pdf_page": 153,
+      "reason": "表格缺少可靠表头"
+    }
+  ],
+  "coverage": {
+    "requested": [
+      "联影医疗",
+      "迈瑞医疗",
+      "万东医疗",
+      "开立医疗",
+      "祥生医疗",
+      "奕瑞科技",
+      "安图生物",
+      "新产业",
+      "迈克生物",
+      "迪瑞医疗"
+    ],
+    "included": [
+      "联影医疗",
+      "迈瑞医疗",
+      "开立医疗"
+    ],
+    "missing": [
+      "万东医疗",
+      "祥生医疗",
+      "奕瑞科技",
+      "安图生物",
+      "新产业",
+      "迈克生物",
+      "迪瑞医疗"
+    ]
+  },
+  "context_characters": 1507,
+  "notice": "这些是候选依据，未证明能回答问题；有引用也不代表事实判断正确。"
+}

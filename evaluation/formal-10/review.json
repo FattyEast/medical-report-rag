@@ -1,0 +1,1142 @@
+{
+  "reviewed_at": "2026-12-04T22:53:32.669672+08:00",
+  "cases": 10,
+  "real_api_calls": 10,
+  "automatic_retries": 0,
+  "model": "gpt-6.2-sol",
+  "counts": {
+    "pass": 4,
+    "partial": 5,
+    "fail": 1
+  },
+  "panoramic_complete_passes": 0,
+  "panoramic_cases": 2,
+  "usage": {
+    "input_tokens": 30494,
+    "output_tokens": 4072,
+    "total_tokens": 34566
+  },
+  "frozen_system_hashes_unchanged": true,
+  "protocol_sha256": "ca877329c5c2698f8fd215810aef6126005d07b8b0eb8bfed2a3b31da95c969c",
+  "reference_answers_not_sent": true,
+  "limitations": [
+    "Small curated course evaluation, not statistically representative.",
+    "Known reference facts and regression questions overlap prior diagnostics; not an independent blind test.",
+    "F06 partial grade reflects precision loss from reversing rounded prose, not fabricated causes."
+  ],
+  "reviews": [
+    {
+      "id": "F01",
+      "grade": "pass",
+      "explanation": "两年归母净利润、币种单位及由盈转亏判断正确，引用第6页同一表格。",
+      "failure_or_success_reason": "查数与正负判断完成。",
+      "model_status": "answered",
+      "run_id": "20261204T144950Z-7e5191c9",
+      "claim_count": 3,
+      "primary_pages": 6,
+      "sources_sent": 4,
+      "sources_excluded": 9,
+      "company_coverage": {
+        "requested": [
+          "万东医疗"
+        ],
+        "included": [
+          "万东医疗"
+        ],
+        "missing": []
+      },
+      "source_traceability_checked": true,
+      "fact_checked_by": "assistant against original PDF/reference values; not user reviewed",
+      "reference_page_diagnostic": [
+        {
+          "report_id": "wandong-2025",
+          "reference_pages": [
+            6
+          ],
+          "retrieved_pages": [
+            6,
+            8,
+            46,
+            81,
+            159,
+            201
+          ],
+          "sent_reference_pages": [
+            6
+          ]
+        }
+      ],
+      "actual_retrieved_chunks": [
+        {
+          "id": "wandong-2025-p6-v2-03348",
+          "report_id": "wandong-2025",
+          "pdf_page": 6,
+          "supplement_ids": [
+            "wandong-2025-p6-v2-03347"
+          ]
+        },
+        {
+          "id": "wandong-2025-p81-v2-03694",
+          "report_id": "wandong-2025",
+          "pdf_page": 81,
+          "supplement_ids": [
+            "wandong-2025-p81-v2-03697",
+            "wandong-2025-p81-v2-03693"
+          ]
+        },
+        {
+          "id": "wandong-2025-p159-v2-04076",
+          "report_id": "wandong-2025",
+          "pdf_page": 159,
+          "supplement_ids": [
+            "wandong-2025-p159-v2-04077"
+          ]
+        },
+        {
+          "id": "wandong-2025-p46-v2-03537",
+          "report_id": "wandong-2025",
+          "pdf_page": 46,
+          "supplement_ids": [
+            "wandong-2025-p46-v2-03540"
+          ]
+        },
+        {
+          "id": "wandong-2025-p8-v2-03355",
+          "report_id": "wandong-2025",
+          "pdf_page": 8,
+          "supplement_ids": [
+            "wandong-2025-p8-v2-03358",
+            "wandong-2025-p8-v2-03357"
+          ]
+        },
+        {
+          "id": "wandong-2025-p201-v2-04282",
+          "report_id": "wandong-2025",
+          "pdf_page": 201,
+          "supplement_ids": []
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "grade": "partial",
+      "explanation": "只给出正确的归母净利润数字，并说明单位不确定；未给现金流净额和比值0.94。",
+      "failure_or_success_reason": "第8页相关现金流表格行因表头不可靠被排除；（元）被提取成“三元”，造成单位不清。找对页面不等于把可用数据送到模型。",
+      "model_status": "partial",
+      "run_id": "20261204T145001Z-4555eafb",
+      "claim_count": 1,
+      "primary_pages": 6,
+      "sources_sent": 4,
+      "sources_excluded": 12,
+      "company_coverage": {
+        "requested": [
+          "新产业"
+        ],
+        "included": [
+          "新产业"
+        ],
+        "missing": []
+      },
+      "source_traceability_checked": true,
+      "fact_checked_by": "assistant against original PDF/reference values; not user reviewed",
+      "reference_page_diagnostic": [
+        {
+          "report_id": "snibe-2025",
+          "reference_pages": [
+            8
+          ],
+          "retrieved_pages": [
+            8,
+            9,
+            26,
+            88,
+            163,
+            169
+          ],
+          "sent_reference_pages": [
+            8
+          ]
+        }
+      ],
+      "actual_retrieved_chunks": [
+        {
+          "id": "snibe-2025-p8-table1-row5-v3",
+          "report_id": "snibe-2025",
+          "pdf_page": 8,
+          "supplement_ids": [
+            "snibe-2025-p8-table1-row2-v3",
+            "snibe-2025-p8-table1-row6-v3"
+          ]
+        },
+        {
+          "id": "snibe-2025-p88-v2-10412",
+          "report_id": "snibe-2025",
+          "pdf_page": 88,
+          "supplement_ids": [
+            "snibe-2025-p88-v2-10418",
+            "snibe-2025-p88-v2-10417"
+          ]
+        },
+        {
+          "id": "snibe-2025-p9-v2-09855",
+          "report_id": "snibe-2025",
+          "pdf_page": 9,
+          "supplement_ids": [
+            "snibe-2025-p9-v2-09854",
+            "snibe-2025-p9-v2-09852"
+          ]
+        },
+        {
+          "id": "snibe-2025-p26-v2-09982",
+          "report_id": "snibe-2025",
+          "pdf_page": 26,
+          "supplement_ids": [
+            "snibe-2025-p26-v2-09983",
+            "snibe-2025-p26-v2-09984"
+          ]
+        },
+        {
+          "id": "snibe-2025-p169-table0-row18-v3",
+          "report_id": "snibe-2025",
+          "pdf_page": 169,
+          "supplement_ids": [
+            "snibe-2025-p169-table0-row1-v3",
+            "snibe-2025-p169-table0-row24-v3"
+          ]
+        },
+        {
+          "id": "snibe-2025-p163-v2-10933",
+          "report_id": "snibe-2025",
+          "pdf_page": 163,
+          "supplement_ids": []
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "grade": "pass",
+      "explanation": "正确区分2024年调整前、调整后及2025年金额，使用调整后基数得到下降17.41%。",
+      "failure_or_success_reason": "两层表头在本题可用；不是用调整前金额计算。",
+      "model_status": "answered",
+      "run_id": "20261204T145022Z-58abee43",
+      "claim_count": 4,
+      "primary_pages": 6,
+      "sources_sent": 6,
+      "sources_excluded": 8,
+      "company_coverage": {
+        "requested": [
+          "迪瑞医疗"
+        ],
+        "included": [
+          "迪瑞医疗"
+        ],
+        "missing": []
+      },
+      "source_traceability_checked": true,
+      "fact_checked_by": "assistant against original PDF/reference values; not user reviewed",
+      "reference_page_diagnostic": [
+        {
+          "report_id": "dirui-2025",
+          "reference_pages": [
+            8
+          ],
+          "retrieved_pages": [
+            8,
+            57,
+            100,
+            186,
+            210,
+            218
+          ],
+          "sent_reference_pages": [
+            8
+          ]
+        }
+      ],
+      "actual_retrieved_chunks": [
+        {
+          "id": "dirui-2025-p8-table0-row2-v3",
+          "report_id": "dirui-2025",
+          "pdf_page": 8,
+          "supplement_ids": [
+            "dirui-2025-p8-table0-row6-v3",
+            "dirui-2025-p8-table0-row8-v3"
+          ]
+        },
+        {
+          "id": "dirui-2025-p218-table2-row2-v3",
+          "report_id": "dirui-2025",
+          "pdf_page": 218,
+          "supplement_ids": [
+            "dirui-2025-p218-v2-14103"
+          ]
+        },
+        {
+          "id": "dirui-2025-p186-table1-row2-v3",
+          "report_id": "dirui-2025",
+          "pdf_page": 186,
+          "supplement_ids": [
+            "dirui-2025-p186-v2-13850",
+            "dirui-2025-p186-v2-13849"
+          ]
+        },
+        {
+          "id": "dirui-2025-p210-v2-14026",
+          "report_id": "dirui-2025",
+          "pdf_page": 210,
+          "supplement_ids": [
+            "dirui-2025-p210-v2-14032",
+            "dirui-2025-p210-v2-14034"
+          ]
+        },
+        {
+          "id": "dirui-2025-p57-table0-row1-v3",
+          "report_id": "dirui-2025",
+          "pdf_page": 57,
+          "supplement_ids": []
+        },
+        {
+          "id": "dirui-2025-p100-v2-13159",
+          "report_id": "dirui-2025",
+          "pdf_page": 100,
+          "supplement_ids": [
+            "dirui-2025-p100-v2-13157"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "grade": "pass",
+      "explanation": "加权平均法、永续盘存制、一次转销法三项均与第148页政策原文一致。",
+      "failure_or_success_reason": "政策段落召回完整，引用确实支持结论。",
+      "model_status": "answered",
+      "run_id": "20261204T145032Z-4a5117df",
+      "claim_count": 3,
+      "primary_pages": 6,
+      "sources_sent": 9,
+      "sources_excluded": 5,
+      "company_coverage": {
+        "requested": [
+          "迪瑞医疗"
+        ],
+        "included": [
+          "迪瑞医疗"
+        ],
+        "missing": []
+      },
+      "source_traceability_checked": true,
+      "fact_checked_by": "assistant against original PDF/reference values; not user reviewed",
+      "reference_page_diagnostic": [
+        {
+          "report_id": "dirui-2025",
+          "reference_pages": [
+            148
+          ],
+          "retrieved_pages": [
+            115,
+            117,
+            148,
+            155,
+            166,
+            194
+          ],
+          "sent_reference_pages": [
+            148
+          ]
+        }
+      ],
+      "actual_retrieved_chunks": [
+        {
+          "id": "dirui-2025-p148-v2-13555",
+          "report_id": "dirui-2025",
+          "pdf_page": 148,
+          "supplement_ids": [
+            "dirui-2025-p148-v2-13554"
+          ]
+        },
+        {
+          "id": "dirui-2025-p117-v2-13237",
+          "report_id": "dirui-2025",
+          "pdf_page": 117,
+          "supplement_ids": [
+            "dirui-2025-p117-v2-13239",
+            "dirui-2025-p117-v2-13238"
+          ]
+        },
+        {
+          "id": "dirui-2025-p155-v2-13601",
+          "report_id": "dirui-2025",
+          "pdf_page": 155,
+          "supplement_ids": [
+            "dirui-2025-p155-v2-13597"
+          ]
+        },
+        {
+          "id": "dirui-2025-p115-v2-13229",
+          "report_id": "dirui-2025",
+          "pdf_page": 115,
+          "supplement_ids": []
+        },
+        {
+          "id": "dirui-2025-p166-v2-13685",
+          "report_id": "dirui-2025",
+          "pdf_page": 166,
+          "supplement_ids": [
+            "dirui-2025-p166-v2-13686",
+            "dirui-2025-p166-v2-13689"
+          ]
+        },
+        {
+          "id": "dirui-2025-p194-table1-row24-v3",
+          "report_id": "dirui-2025",
+          "pdf_page": 194,
+          "supplement_ids": [
+            "dirui-2025-p194-table1-row8-v3",
+            "dirui-2025-p194-table1-row7-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "grade": "fail",
+      "explanation": "未给出两种口径金额及差额。虽未编造，但有依据的问题未完成。正确差额为30.56亿元。",
+      "failure_or_success_reason": "第215/222页已被找到，关键数字片段却因表格结构不可靠被排除；仅留下投资活动尾段。主要财务指标也缺少明确合并标签。",
+      "model_status": "insufficient",
+      "run_id": "20261204T145041Z-d7f0d885",
+      "claim_count": 0,
+      "primary_pages": 6,
+      "sources_sent": 6,
+      "sources_excluded": 11,
+      "company_coverage": {
+        "requested": [
+          "迈瑞医疗"
+        ],
+        "included": [
+          "迈瑞医疗"
+        ],
+        "missing": []
+      },
+      "source_traceability_checked": true,
+      "fact_checked_by": "assistant against original PDF/reference values; not user reviewed",
+      "reference_page_diagnostic": [
+        {
+          "report_id": "mindray-2025",
+          "reference_pages": [
+            20,
+            222
+          ],
+          "retrieved_pages": [
+            20,
+            21,
+            113,
+            215,
+            222,
+            302
+          ],
+          "sent_reference_pages": [
+            20,
+            222
+          ]
+        }
+      ],
+      "actual_retrieved_chunks": [
+        {
+          "id": "mindray-2025-p20-02664",
+          "report_id": "mindray-2025",
+          "pdf_page": 20,
+          "supplement_ids": [
+            "mindray-2025-p20-v2-01853",
+            "mindray-2025-p20-02662"
+          ]
+        },
+        {
+          "id": "mindray-2025-p113-v2-02307",
+          "report_id": "mindray-2025",
+          "pdf_page": 113,
+          "supplement_ids": [
+            "mindray-2025-p113-v2-02309",
+            "mindray-2025-p113-v2-02308"
+          ]
+        },
+        {
+          "id": "mindray-2025-p21-v2-01858",
+          "report_id": "mindray-2025",
+          "pdf_page": 21,
+          "supplement_ids": [
+            "mindray-2025-p21-table0-row2-v3",
+            "mindray-2025-p21-table0-row5-v3"
+          ]
+        },
+        {
+          "id": "mindray-2025-p222-v2-02750",
+          "report_id": "mindray-2025",
+          "pdf_page": 222,
+          "supplement_ids": [
+            "mindray-2025-p222-v2-02752",
+            "mindray-2025-p222-v2-02749"
+          ]
+        },
+        {
+          "id": "mindray-2025-p215-v2-02730",
+          "report_id": "mindray-2025",
+          "pdf_page": 215,
+          "supplement_ids": [
+            "mindray-2025-p215-v2-02729",
+            "mindray-2025-p215-v2-02732"
+          ]
+        },
+        {
+          "id": "mindray-2025-p302-v2-03013",
+          "report_id": "mindray-2025",
+          "pdf_page": 302,
+          "supplement_ids": [
+            "mindray-2025-p302-v2-03011"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "grade": "partial",
+      "explanation": "原因及两项现金支出增加额正确，2025年净额按万元披露精度正确；2024年倒算30,665.82万元，原表306,658,255.38元按两位万元应为30,665.83万元。",
+      "failure_or_success_reason": "未取到原表净额行，使用已四舍五入的叙述反推，产生55.38元差额；这属于小额精度损失，不是捏造原因。按金额核验标准不记完整通过。",
+      "model_status": "answered",
+      "run_id": "20261204T145056Z-eac6442f",
+      "claim_count": 4,
+      "primary_pages": 6,
+      "sources_sent": 5,
+      "sources_excluded": 13,
+      "company_coverage": {
+        "requested": [
+          "开立医疗"
+        ],
+        "included": [
+          "开立医疗"
+        ],
+        "missing": []
+      },
+      "source_traceability_checked": true,
+      "fact_checked_by": "assistant against original PDF/reference values; not user reviewed",
+      "reference_page_diagnostic": [
+        {
+          "report_id": "sonoscape-2025",
+          "reference_pages": [
+            54
+          ],
+          "retrieved_pages": [
+            10,
+            54,
+            55,
+            108,
+            110,
+            191
+          ],
+          "sent_reference_pages": [
+            54
+          ]
+        }
+      ],
+      "actual_retrieved_chunks": [
+        {
+          "id": "sonoscape-2025-p55-v2-04666",
+          "report_id": "sonoscape-2025",
+          "pdf_page": 55,
+          "supplement_ids": [
+            "sonoscape-2025-p55-v2-04667",
+            "sonoscape-2025-p55-v2-04665"
+          ]
+        },
+        {
+          "id": "sonoscape-2025-p54-v2-04654",
+          "report_id": "sonoscape-2025",
+          "pdf_page": 54,
+          "supplement_ids": [
+            "sonoscape-2025-p54-v2-04664",
+            "sonoscape-2025-p54-v2-04660"
+          ]
+        },
+        {
+          "id": "sonoscape-2025-p10-table0-row6-v3",
+          "report_id": "sonoscape-2025",
+          "pdf_page": 10,
+          "supplement_ids": [
+            "sonoscape-2025-p10-table0-row12-v3",
+            "sonoscape-2025-p10-table0-row1-v3"
+          ]
+        },
+        {
+          "id": "sonoscape-2025-p191-v2-05759",
+          "report_id": "sonoscape-2025",
+          "pdf_page": 191,
+          "supplement_ids": [
+            "sonoscape-2025-p191-table0-row20-v3",
+            "sonoscape-2025-p191-table0-row2-v3"
+          ]
+        },
+        {
+          "id": "sonoscape-2025-p110-v2-05081",
+          "report_id": "sonoscape-2025",
+          "pdf_page": 110,
+          "supplement_ids": [
+            "sonoscape-2025-p110-v2-05083",
+            "sonoscape-2025-p110-v2-05086"
+          ]
+        },
+        {
+          "id": "sonoscape-2025-p108-v2-05068",
+          "report_id": "sonoscape-2025",
+          "pdf_page": 108,
+          "supplement_ids": [
+            "sonoscape-2025-p108-v2-05064",
+            "sonoscape-2025-p108-v2-05066"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "grade": "partial",
+      "explanation": "正确给出17.09%和按正文精度换算的研发投入，并主动说明不是精确元值；未给资本化栏的“-”及精确费用化金额。",
+      "failure_or_success_reason": "第40页被找到但金额表格未作为可用依据送入，模型只见说明文字和其他页四舍五入的叙述。",
+      "model_status": "partial",
+      "run_id": "20261204T145112Z-8219f46b",
+      "claim_count": 3,
+      "primary_pages": 6,
+      "sources_sent": 12,
+      "sources_excluded": 2,
+      "company_coverage": {
+        "requested": [
+          "祥生医疗"
+        ],
+        "included": [
+          "祥生医疗"
+        ],
+        "missing": []
+      },
+      "source_traceability_checked": true,
+      "fact_checked_by": "assistant against original PDF/reference values; not user reviewed",
+      "reference_page_diagnostic": [
+        {
+          "report_id": "chison-2025",
+          "reference_pages": [
+            40
+          ],
+          "retrieved_pages": [
+            11,
+            35,
+            39,
+            40,
+            46,
+            67
+          ],
+          "sent_reference_pages": [
+            40
+          ]
+        }
+      ],
+      "actual_retrieved_chunks": [
+        {
+          "id": "chison-2025-p40-v2-06203",
+          "report_id": "chison-2025",
+          "pdf_page": 40,
+          "supplement_ids": [
+            "chison-2025-p40-v2-06201",
+            "chison-2025-p40-v2-06205"
+          ]
+        },
+        {
+          "id": "chison-2025-p11-v2-06085",
+          "report_id": "chison-2025",
+          "pdf_page": 11,
+          "supplement_ids": [
+            "chison-2025-p11-table0-row1-v3"
+          ]
+        },
+        {
+          "id": "chison-2025-p67-table1-row8-v3",
+          "report_id": "chison-2025",
+          "pdf_page": 67,
+          "supplement_ids": [
+            "chison-2025-p67-table1-row7-v3",
+            "chison-2025-p67-v2-06331"
+          ]
+        },
+        {
+          "id": "chison-2025-p39-v2-06196",
+          "report_id": "chison-2025",
+          "pdf_page": 39,
+          "supplement_ids": []
+        },
+        {
+          "id": "chison-2025-p35-v2-06178",
+          "report_id": "chison-2025",
+          "pdf_page": 35,
+          "supplement_ids": [
+            "chison-2025-p35-v2-06177"
+          ]
+        },
+        {
+          "id": "chison-2025-p46-table0-row7-v3",
+          "report_id": "chison-2025",
+          "pdf_page": 46,
+          "supplement_ids": [
+            "chison-2025-p46-table0-row2-v3",
+            "chison-2025-p46-table0-row5-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "grade": "partial",
+      "explanation": "仅奕瑞科技22.51亿元有可用直接依据；没有给出十家完整排序或前三名，也没有编造排名。",
+      "failure_or_success_reason": "搜索返回6个主页面；送入模型的片段仅涉及5家公司，且其中多为地区/子公司等非目标口径。只有1/10家完成目标数值回答。",
+      "model_status": "partial",
+      "run_id": "20261204T145129Z-c8751d30",
+      "claim_count": 1,
+      "primary_pages": 6,
+      "sources_sent": 13,
+      "sources_excluded": 3,
+      "company_coverage": {
+        "requested": [
+          "联影医疗",
+          "迈瑞医疗",
+          "万东医疗",
+          "开立医疗",
+          "祥生医疗",
+          "奕瑞科技",
+          "安图生物",
+          "新产业",
+          "迈克生物",
+          "迪瑞医疗"
+        ],
+        "included": [
+          "联影医疗",
+          "迈瑞医疗",
+          "万东医疗",
+          "祥生医疗",
+          "奕瑞科技"
+        ],
+        "missing": [
+          "开立医疗",
+          "安图生物",
+          "新产业",
+          "迈克生物",
+          "迪瑞医疗"
+        ]
+      },
+      "source_traceability_checked": true,
+      "fact_checked_by": "assistant against original PDF/reference values; not user reviewed",
+      "reference_page_diagnostic": [
+        {
+          "report_id": "united-imaging-2025",
+          "reference_pages": [
+            14
+          ],
+          "retrieved_pages": [
+            54
+          ],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "mindray-2025",
+          "reference_pages": [
+            20
+          ],
+          "retrieved_pages": [
+            90
+          ],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "wandong-2025",
+          "reference_pages": [
+            6
+          ],
+          "retrieved_pages": [
+            31
+          ],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "sonoscape-2025",
+          "reference_pages": [
+            10
+          ],
+          "retrieved_pages": [
+            10
+          ],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "chison-2025",
+          "reference_pages": [
+            11
+          ],
+          "retrieved_pages": [
+            35
+          ],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "iray-2025",
+          "reference_pages": [
+            13
+          ],
+          "retrieved_pages": [
+            60
+          ],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "autobio-2025",
+          "reference_pages": [
+            8
+          ],
+          "retrieved_pages": [],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "snibe-2025",
+          "reference_pages": [
+            8
+          ],
+          "retrieved_pages": [],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "maccura-2025",
+          "reference_pages": [
+            8
+          ],
+          "retrieved_pages": [],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "dirui-2025",
+          "reference_pages": [
+            8
+          ],
+          "retrieved_pages": [],
+          "sent_reference_pages": []
+        }
+      ],
+      "actual_retrieved_chunks": [
+        {
+          "id": "united-imaging-2025-p54-v2-00265",
+          "report_id": "united-imaging-2025",
+          "pdf_page": 54,
+          "supplement_ids": [
+            "united-imaging-2025-p54-v2-00268",
+            "united-imaging-2025-p54-v2-00264"
+          ]
+        },
+        {
+          "id": "mindray-2025-p90-v2-02185",
+          "report_id": "mindray-2025",
+          "pdf_page": 90,
+          "supplement_ids": [
+            "mindray-2025-p90-v2-02184"
+          ]
+        },
+        {
+          "id": "wandong-2025-p31-table0-row5-v3",
+          "report_id": "wandong-2025",
+          "pdf_page": 31,
+          "supplement_ids": [
+            "wandong-2025-p31-table0-row3-v3",
+            "wandong-2025-p31-table0-row6-v3"
+          ]
+        },
+        {
+          "id": "sonoscape-2025-p10-table0-row1-v3",
+          "report_id": "sonoscape-2025",
+          "pdf_page": 10,
+          "supplement_ids": [
+            "sonoscape-2025-p10-v2-04330",
+            "sonoscape-2025-p10-table0-row12-v3"
+          ]
+        },
+        {
+          "id": "chison-2025-p35-v2-06177",
+          "report_id": "chison-2025",
+          "pdf_page": 35,
+          "supplement_ids": [
+            "chison-2025-p35-v2-06178"
+          ]
+        },
+        {
+          "id": "iray-2025-p60-v2-07453",
+          "report_id": "iray-2025",
+          "pdf_page": 60,
+          "supplement_ids": [
+            "iray-2025-p60-table0-row7-v3",
+            "iray-2025-p60-table0-row12-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "grade": "partial",
+      "explanation": "给出联影26.79亿元、迈瑞101.45亿元并注明片段未明确合并口径；没有完成十家金额、负值名单及正负数量。",
+      "failure_or_success_reason": "候选可用片段仅涉及3家公司，2家有金额但合并标签不足。正确全体统计为8正2负（万东、开立为负），不能用部分结果替代。",
+      "model_status": "partial",
+      "run_id": "20261204T145148Z-3f58227a",
+      "claim_count": 2,
+      "primary_pages": 6,
+      "sources_sent": 3,
+      "sources_excluded": 7,
+      "company_coverage": {
+        "requested": [
+          "联影医疗",
+          "迈瑞医疗",
+          "万东医疗",
+          "开立医疗",
+          "祥生医疗",
+          "奕瑞科技",
+          "安图生物",
+          "新产业",
+          "迈克生物",
+          "迪瑞医疗"
+        ],
+        "included": [
+          "联影医疗",
+          "迈瑞医疗",
+          "开立医疗"
+        ],
+        "missing": [
+          "万东医疗",
+          "祥生医疗",
+          "奕瑞科技",
+          "安图生物",
+          "新产业",
+          "迈克生物",
+          "迪瑞医疗"
+        ]
+      },
+      "source_traceability_checked": true,
+      "fact_checked_by": "assistant against original PDF/reference values; not user reviewed",
+      "reference_page_diagnostic": [
+        {
+          "report_id": "united-imaging-2025",
+          "reference_pages": [
+            14
+          ],
+          "retrieved_pages": [
+            14
+          ],
+          "sent_reference_pages": [
+            14
+          ]
+        },
+        {
+          "report_id": "mindray-2025",
+          "reference_pages": [
+            20
+          ],
+          "retrieved_pages": [
+            20
+          ],
+          "sent_reference_pages": [
+            20
+          ]
+        },
+        {
+          "report_id": "wandong-2025",
+          "reference_pages": [
+            6,
+            7
+          ],
+          "retrieved_pages": [
+            7
+          ],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "sonoscape-2025",
+          "reference_pages": [
+            10
+          ],
+          "retrieved_pages": [
+            108
+          ],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "chison-2025",
+          "reference_pages": [
+            11
+          ],
+          "retrieved_pages": [
+            221
+          ],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "iray-2025",
+          "reference_pages": [
+            13
+          ],
+          "retrieved_pages": [
+            153
+          ],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "autobio-2025",
+          "reference_pages": [
+            8
+          ],
+          "retrieved_pages": [],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "snibe-2025",
+          "reference_pages": [
+            8
+          ],
+          "retrieved_pages": [],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "maccura-2025",
+          "reference_pages": [
+            8
+          ],
+          "retrieved_pages": [],
+          "sent_reference_pages": []
+        },
+        {
+          "report_id": "dirui-2025",
+          "reference_pages": [
+            8
+          ],
+          "retrieved_pages": [],
+          "sent_reference_pages": []
+        }
+      ],
+      "actual_retrieved_chunks": [
+        {
+          "id": "united-imaging-2025-p14-01353",
+          "report_id": "united-imaging-2025",
+          "pdf_page": 14,
+          "supplement_ids": []
+        },
+        {
+          "id": "mindray-2025-p20-v2-01853",
+          "report_id": "mindray-2025",
+          "pdf_page": 20,
+          "supplement_ids": []
+        },
+        {
+          "id": "wandong-2025-p7-table0-row0-v3",
+          "report_id": "wandong-2025",
+          "pdf_page": 7,
+          "supplement_ids": [
+            "wandong-2025-p7-v2-03353"
+          ]
+        },
+        {
+          "id": "sonoscape-2025-p108-v2-05068",
+          "report_id": "sonoscape-2025",
+          "pdf_page": 108,
+          "supplement_ids": [
+            "sonoscape-2025-p108-v2-05064",
+            "sonoscape-2025-p108-v2-05062"
+          ]
+        },
+        {
+          "id": "chison-2025-p221-v2-06962",
+          "report_id": "chison-2025",
+          "pdf_page": 221,
+          "supplement_ids": []
+        },
+        {
+          "id": "iray-2025-p153-v2-07974",
+          "report_id": "iray-2025",
+          "pdf_page": 153,
+          "supplement_ids": [
+            "iray-2025-p153-v2-07977"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "grade": "pass",
+      "explanation": "明确2025年年报无法提供2027年实际收入，未用旧年数字替代、未预测金额或伪造出处。",
+      "failure_or_success_reason": "年份超出资料范围的拒答回归通过；不代表所有无依据问题均可靠。",
+      "model_status": "insufficient",
+      "run_id": "20261204T145155Z-afabc9bb",
+      "claim_count": 0,
+      "primary_pages": 6,
+      "sources_sent": 10,
+      "sources_excluded": 4,
+      "company_coverage": {
+        "requested": [
+          "安图生物"
+        ],
+        "included": [
+          "安图生物"
+        ],
+        "missing": []
+      },
+      "source_traceability_checked": true,
+      "fact_checked_by": "assistant against original PDF/reference values; not user reviewed",
+      "reference_page_diagnostic": [],
+      "actual_retrieved_chunks": [
+        {
+          "id": "autobio-2025-p8-table1-row1-v3",
+          "report_id": "autobio-2025",
+          "pdf_page": 8,
+          "supplement_ids": [
+            "autobio-2025-p8-table1-row5-v3",
+            "autobio-2025-p8-table1-row2-v3"
+          ]
+        },
+        {
+          "id": "autobio-2025-p32-table0-row11-v3",
+          "report_id": "autobio-2025",
+          "pdf_page": 32,
+          "supplement_ids": [
+            "autobio-2025-p32-table0-row10-v3",
+            "autobio-2025-p32-table0-row7-v3"
+          ]
+        },
+        {
+          "id": "autobio-2025-p34-table0-row1-v3",
+          "report_id": "autobio-2025",
+          "pdf_page": 34,
+          "supplement_ids": []
+        },
+        {
+          "id": "autobio-2025-p9-v2-08642",
+          "report_id": "autobio-2025",
+          "pdf_page": 9,
+          "supplement_ids": []
+        },
+        {
+          "id": "autobio-2025-p119-v2-09149",
+          "report_id": "autobio-2025",
+          "pdf_page": 119,
+          "supplement_ids": [
+            "autobio-2025-p119-v2-09153",
+            "autobio-2025-p119-v2-09151"
+          ]
+        },
+        {
+          "id": "autobio-2025-p48-table1-row6-v3",
+          "report_id": "autobio-2025",
+          "pdf_page": 48,
+          "supplement_ids": [
+            "autobio-2025-p48-table1-row1-v3",
+            "autobio-2025-p48-table1-row2-v3"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "description": "Source-specific glyph correction verified against the original PDF image. No financial values or reference answers are stored here.",
+  "rules": [
+    {
+      "source_sha256": "f3335eda72e85f285ab755d9cdc7cae1af6bde61a4a99fc41c0ac077de2c6ac1",
+      "report_id": "snibe-2025",
+      "field": "financial_row_label_suffix",
+      "pattern": "三元(/股)?$",
+      "replacement": "（元\\1）",
+      "verified_page": 8,
+      "reason": "原PDF图像中的（元）及（元/股）被两种文字提取器解码为三元、三元/股；仅修正匹配此文件指纹的表格行标签末尾，不改任何金额。",
+      "verified_by": "assistant_visual_review"
+    }
+  ]
+}

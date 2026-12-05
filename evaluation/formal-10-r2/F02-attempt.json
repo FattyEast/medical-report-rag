@@ -1,0 +1,38 @@
+{
+  "id": "F02",
+  "started_at": "2026-12-04T23:26:04.298399+08:00",
+  "question": "新产业2025年经营活动产生的现金流量净额和归属于上市公司股东的净利润分别是多少元？前者除以后者的比值是多少（保留两位小数）？请写出计算和出处。",
+  "status": "response_saved",
+  "automatic_retries": 0,
+  "run_id": "20261204T152619Z-b1bec7db",
+  "answer_status": "answered",
+  "api_called": true,
+  "usage": {
+    "input_tokens": 2238,
+    "input_tokens_details": {
+      "cache_write_tokens": 2235,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 2235
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 575,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 2813
+  },
+  "coverage": {
+    "requested": [
+      "新产业"
+    ],
+    "included": [
+      "新产业"
+    ],
+    "missing": []
+  },
+  "claim_count": 3,
+  "finished_at": "2026-12-04T23:26:19.393081+08:00",
+  "seconds": 15.09
+}

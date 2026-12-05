@@ -1,0 +1,38 @@
+{
+  "id": "F05",
+  "started_at": "2026-12-04T23:26:45.410732+08:00",
+  "question": "迈瑞医疗2025年合并口径和母公司口径的经营活动产生的现金流量净额分别是多少元？合并口径比母公司口径高多少亿元（保留两位小数）？请注明各自出处，不要混用报表口径。",
+  "status": "response_saved",
+  "automatic_retries": 0,
+  "run_id": "20261204T152659Z-88700a73",
+  "answer_status": "answered",
+  "api_called": true,
+  "usage": {
+    "input_tokens": 2858,
+    "input_tokens_details": {
+      "cache_write_tokens": 2855,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 2855
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 506,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 3364
+  },
+  "coverage": {
+    "requested": [
+      "迈瑞医疗"
+    ],
+    "included": [
+      "迈瑞医疗"
+    ],
+    "missing": []
+  },
+  "claim_count": 3,
+  "finished_at": "2026-12-04T23:26:59.073742+08:00",
+  "seconds": 13.66
+}

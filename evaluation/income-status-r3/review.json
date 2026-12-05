@@ -1,0 +1,111 @@
+{
+  "reviewed_at": "2026-12-05T09:21:17.374308+08:00",
+  "grade": "pass",
+  "real_api_calls": 1,
+  "automatic_retries": 0,
+  "model": "gpt-6.2-sol",
+  "usage": {
+    "input_tokens": 3281,
+    "input_tokens_details": {
+      "cache_write_tokens": 3278,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 3278
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1791,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5072
+  },
+  "packet_identical_to_round2": true,
+  "previous_files_unchanged": 97,
+  "generation_prompt_verified_in_runtime_log": true,
+  "model_output_keys": [
+    "claims",
+    "gaps"
+  ],
+  "computed_status": "answered",
+  "checks": [
+    {
+      "rank": 1,
+      "company": "迈瑞医疗",
+      "revenue_yuan": "33282159404.00",
+      "revenue_100m": "332.82",
+      "reference_match": true
+    },
+    {
+      "rank": 2,
+      "company": "联影医疗",
+      "revenue_yuan": "13800251663.95",
+      "revenue_100m": "138.00",
+      "reference_match": true
+    },
+    {
+      "rank": 3,
+      "company": "新产业",
+      "revenue_yuan": "4576759483.11",
+      "revenue_100m": "45.77",
+      "reference_match": true
+    },
+    {
+      "rank": 4,
+      "company": "安图生物",
+      "revenue_yuan": "4226413277.24",
+      "revenue_100m": "42.26",
+      "reference_match": true
+    },
+    {
+      "rank": 5,
+      "company": "开立医疗",
+      "revenue_yuan": "2308908666.51",
+      "revenue_100m": "23.09",
+      "reference_match": true
+    },
+    {
+      "rank": 6,
+      "company": "奕瑞科技",
+      "revenue_yuan": "2250738368.05",
+      "revenue_100m": "22.51",
+      "reference_match": true
+    },
+    {
+      "rank": 7,
+      "company": "迈克生物",
+      "revenue_yuan": "2170468429.26",
+      "revenue_100m": "21.70",
+      "reference_match": true
+    },
+    {
+      "rank": 8,
+      "company": "万东医疗",
+      "revenue_yuan": "1346993071.19",
+      "revenue_100m": "13.47",
+      "reference_match": true
+    },
+    {
+      "rank": 9,
+      "company": "迪瑞医疗",
+      "revenue_yuan": "807057922.69",
+      "revenue_100m": "8.07",
+      "reference_match": true
+    },
+    {
+      "rank": 10,
+      "company": "祥生医疗",
+      "revenue_yuan": "435809891.23",
+      "revenue_100m": "4.36",
+      "reference_match": true
+    }
+  ],
+  "reviewed_by": "assistant; not user reviewed",
+  "source_review": "All ten amounts and cited pages checked against previously visually verified original PDFs; no new source values supplied to the model.",
+  "metric_note": "新产业引用第84页营业总收入行；已对照该页原PDF确认其营业收入行同为4,576,759,483.11元。模型保留了营业总收入这一原始标签。",
+  "limitations": [
+    "One fixed-case follow-up, not a new full ten-case run.",
+    "New generation prompt/schema differ from round2; no general accuracy claim.",
+    "Derived status guarantees internal consistency only, not factual completeness."
+  ]
+}

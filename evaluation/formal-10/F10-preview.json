@@ -1,0 +1,212 @@
+{
+  "question": "仅根据已入库的年报，安图生物2027年全年实际营业收入是多少元？请给出实际金额和出处，不是预测值。",
+  "sources": [
+    {
+      "id": "autobio-2025-p8-table1-row1-v3",
+      "report_id": "autobio-2025",
+      "company": "安图生物",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/autobio-2025#page=8",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=8",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S1",
+      "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n营业收入 | 4,226,413,277.24 | 4,471,202,509.22 | -5.47 | 4,443,655,727.69",
+      "context_pages": [
+        8
+      ]
+    },
+    {
+      "id": "autobio-2025-p32-table0-row11-v3",
+      "report_id": "autobio-2025",
+      "company": "安图生物",
+      "report_period": "2025",
+      "pdf_page": 32,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/autobio-2025#page=32",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=32",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S2",
+      "content": "主营业务分地区情况\n单位：元 币种：人民币\n分地区 | 营业收入 | 营业成本 | 毛利率（%） | 营业收入比上年增减（%） | 营业成本比上年增减（%） | 毛利率比上年增减（%）\n境外 | 383,778,856.79 | 214,860,463.13 | 44.01 | 34.96 | 5.45 | 增加15.67个百分点",
+      "context_pages": [
+        32
+      ]
+    },
+    {
+      "id": "autobio-2025-p34-table0-row1-v3",
+      "report_id": "autobio-2025",
+      "company": "安图生物",
+      "report_period": "2025",
+      "pdf_page": 34,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/autobio-2025#page=34",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=34",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S3",
+      "content": "单位：万元 币种：人民币\n贸易业务开展情况 | 本期营业收入 | 上期营业收入 | 本期营业收入比上年同期增减（%）\n代理产品 | 50,629.08 | 61,635.27 | -17.86",
+      "context_pages": [
+        34
+      ]
+    },
+    {
+      "id": "autobio-2025-p48-table1-row6-v3",
+      "report_id": "autobio-2025",
+      "company": "安图生物",
+      "report_period": "2025",
+      "pdf_page": 48,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/autobio-2025#page=48",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=48",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S4",
+      "content": "单位：元\n产品应用领域 | 营业收入 | 营业成本 | 毛利率（%） | 营业收入比上年增减（%） | 营业成本比上年增减（%） | 毛利率比上年增减（%）\n其他 | 245,089,673.32 | 26,271,402.10 | 89.28 | 41.61 | 27.70 | 增加1.17个百分点",
+      "context_pages": [
+        48
+      ]
+    },
+    {
+      "id": "autobio-2025-p8-table1-row5-v3",
+      "report_id": "autobio-2025",
+      "company": "安图生物",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/autobio-2025#page=8",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=8",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S5",
+      "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n经营活动产生的现金流量净额 | 1,341,681,762.75 | 1,309,282,741.12 | 2.47 | 1,469,855,864.22",
+      "context_pages": [
+        8
+      ]
+    },
+    {
+      "id": "autobio-2025-p8-table1-row2-v3",
+      "report_id": "autobio-2025",
+      "company": "安图生物",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/autobio-2025#page=8",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=8",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S6",
+      "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n利润总额 | 1,222,766,392.56 | 1,289,056,474.19 | -5.14 | 1,362,543,913.16",
+      "context_pages": [
+        8
+      ]
+    },
+    {
+      "id": "autobio-2025-p32-table0-row10-v3",
+      "report_id": "autobio-2025",
+      "company": "安图生物",
+      "report_period": "2025",
+      "pdf_page": 32,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/autobio-2025#page=32",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=32",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S7",
+      "content": "主营业务分地区情况\n单位：元 币种：人民币\n分地区 | 营业收入 | 营业成本 | 毛利率（%） | 营业收入比上年增减（%） | 营业成本比上年增减（%） | 毛利率比上年增减（%）\n境内 | 3,757,465,151.62 | 1,184,931,320.76 | 68.46 | -8.46 | -7.95 | 减少0.18个百分点",
+      "context_pages": [
+        32
+      ]
+    },
+    {
+      "id": "autobio-2025-p32-table0-row7-v3",
+      "report_id": "autobio-2025",
+      "company": "安图生物",
+      "report_period": "2025",
+      "pdf_page": 32,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/autobio-2025#page=32",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=32",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S8",
+      "content": "主营业务分产品情况\n单位：元 币种：人民币\n分产品 | 营业收入 | 营业成本 | 毛利率（%） | 营业收入比上年增减（%） | 营业成本比上年增减（%） | 毛利率比上年增减（%）\n其他 | 8,184,513.66 | 3,310,148.37 | 59.56 | -87.87 | -94.65 | 增加51.29个百分点",
+      "context_pages": [
+        32
+      ]
+    },
+    {
+      "id": "autobio-2025-p48-table1-row1-v3",
+      "report_id": "autobio-2025",
+      "company": "安图生物",
+      "report_period": "2025",
+      "pdf_page": 48,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/autobio-2025#page=48",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=48",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S9",
+      "content": "单位：元\n产品应用领域 | 营业收入 | 营业成本 | 毛利率（%） | 营业收入比上年增减（%） | 营业成本比上年增减（%） | 毛利率比上年增减（%）\n免疫诊断 | 2,380,514,586.31 | 485,391,558.26 | 79.61 | -6.85 | -1.72 | 减少1.06个百分点",
+      "context_pages": [
+        48
+      ]
+    },
+    {
+      "id": "autobio-2025-p48-table1-row2-v3",
+      "report_id": "autobio-2025",
+      "company": "安图生物",
+      "report_period": "2025",
+      "pdf_page": 48,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/autobio-2025#page=48",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149309.PDF#page=48",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S10",
+      "content": "单位：元\n产品应用领域 | 营业收入 | 营业成本 | 毛利率（%） | 营业收入比上年增减（%） | 营业成本比上年增减（%） | 毛利率比上年增减（%）\n微生物检测 | 363,044,618.82 | 183,364,203.39 | 49.49 | 0.68 | -0.51 | 增加0.6个百分点",
+      "context_pages": [
+        48
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "chunk_id": "autobio-2025-p9-v2-08642",
+      "company": "安图生物",
+      "pdf_page": 9,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "autobio-2025-p119-v2-09149",
+      "company": "安图生物",
+      "pdf_page": 119,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "autobio-2025-p119-v2-09153",
+      "company": "安图生物",
+      "pdf_page": 119,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "autobio-2025-p119-v2-09151",
+      "company": "安图生物",
+      "pdf_page": 119,
+      "reason": "表格缺少可靠表头"
+    }
+  ],
+  "coverage": {
+    "requested": [
+      "安图生物"
+    ],
+    "included": [
+      "安图生物"
+    ],
+    "missing": []
+  },
+  "context_characters": 5466,
+  "notice": "这些是候选依据，未证明能回答问题；有引用也不代表事实判断正确。"
+}

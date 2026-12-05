@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "cases": 10,
+  "counts": "9 pass, 1 fail",
+  "local_links": true,
+  "failed_answer_disclosure": true,
+  "real_answer_expansion": true,
+  "mobile_no_page_overflow": true,
+  "api_calls": 0
+}

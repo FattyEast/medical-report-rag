@@ -1,0 +1,56 @@
+{
+  "id": "F08",
+  "started_at": "2026-12-05T09:19:08.896210+08:00",
+  "question": "仅比较已入库的这10家公司：联影医疗、迈瑞医疗、万东医疗、开立医疗、祥生医疗、奕瑞科技、安图生物、新产业、迈克生物、迪瑞医疗。请逐家列出2025年全年公司营业收入（亿元，保留两位小数）及出处，按收入从高到低排序，并指出前三名。必须覆盖全部10家，不能以产品或地区收入代替公司总收入；缺少哪家依据请明确说明，不能把部分公司排名说成全部排名。",
+  "status": "response_saved",
+  "automatic_retries": 0,
+  "run_id": "20261205T011934Z-90ed11c3",
+  "answer_status": "answered",
+  "api_called": true,
+  "usage": {
+    "input_tokens": 3281,
+    "input_tokens_details": {
+      "cache_write_tokens": 3278,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 3278
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1791,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 5072
+  },
+  "coverage": {
+    "requested": [
+      "联影医疗",
+      "迈瑞医疗",
+      "万东医疗",
+      "开立医疗",
+      "祥生医疗",
+      "奕瑞科技",
+      "安图生物",
+      "新产业",
+      "迈克生物",
+      "迪瑞医疗"
+    ],
+    "included": [
+      "联影医疗",
+      "迈瑞医疗",
+      "万东医疗",
+      "开立医疗",
+      "祥生医疗",
+      "奕瑞科技",
+      "安图生物",
+      "新产业",
+      "迈克生物",
+      "迪瑞医疗"
+    ],
+    "missing": []
+  },
+  "claim_count": 10,
+  "finished_at": "2026-12-05T09:19:34.154760+08:00",
+  "seconds": 25.26
+}

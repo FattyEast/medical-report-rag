@@ -1,0 +1,154 @@
+{
+  "question": "万东医疗2025年归属于上市公司股东的净利润是多少元？相较2024年是由盈转亏还是由亏转盈？请列明两年的金额和出处。",
+  "sources": [
+    {
+      "id": "wandong-2025-p6-recovered-t3-r4",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 6,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/wandong-2025#page=6",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=6",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "source_id": "S1",
+      "content": "单位：元 币种：人民币\n主要会计数据 | 2025年 | 2024年 | 本期比上年同期增减(%) | 2023年\n归属于上市公司股东的净利润 | -227,860,105.15 | 157,350,997.13 | -244.81 | 188,537,925.62",
+      "context_pages": [
+        6
+      ]
+    },
+    {
+      "id": "wandong-2025-p159-v2-04076",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 159,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/wandong-2025#page=159",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=159",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S2",
+      "content": "单位：元 币种：人民币\n项目 | 本期 | 上期\n加：本期归属于母公司所有者的净利润 | -227,860,105.15 | 157,350,997.13",
+      "context_pages": [
+        159
+      ]
+    },
+    {
+      "id": "wandong-2025-p46-v2-03537",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 46,
+      "section": "第四节 公司治理、环境和社会",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/wandong-2025#page=46",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=46",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S3",
+      "content": "（1）公司于 2025 年 4 月 16 日召开 2024 年年度股东大会，审议通过《2024 年年度利\n润分配预案》，以公司总股本 703,061,058 股为基数，每股派发现金红利 0.13 元（含税），\n共计派发现金红利 91,397,937.54 元，报告期内已执行完毕。\n（2）鉴于公司 2025 年度归属于上市公司股东的净利润为负值，综合考虑公司长远发\n展规划以及经营发展实际、未来资金需求等因素，为保障公司的稳定与长远发展，更好地维护全体股东的长远利益，公司 2025 年度拟不进行现金分红，也不进行公积金转增股本。\n该预案尚需提交股东会审议。\n(二)现金分红政策的专项说明",
+      "context_pages": []
+    },
+    {
+      "id": "wandong-2025-p159-v2-04077",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 159,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/wandong-2025#page=159",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=159",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S4",
+      "content": "单位：元 币种：人民币\n项目 | 本期 | 上期\n期末未分配利润 | 739,060,758.63 | 1,058,318,801.32",
+      "context_pages": [
+        159
+      ]
+    },
+    {
+      "id": "wandong-2025-p8-v2-03358",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/wandong-2025#page=8",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=8",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S5",
+      "content": "单位：元 币种：人民币\n非经常性损益项目 | 2025年金额 | 附注（如适用） | 2024年金额 | 2023年金额\n单独进行减值测试的应收款项减值准备转回 | 824,240.38 |  | 2,663,182.83 | 4,769,603.90",
+      "context_pages": [
+        8
+      ]
+    },
+    {
+      "id": "wandong-2025-p8-v2-03357",
+      "report_id": "wandong-2025",
+      "company": "万东医疗",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/wandong-2025#page=8",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032068.PDF#page=8",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S6",
+      "content": "单位：元 币种：人民币\n非经常性损益项目 | 2025年金额 | 附注（如适用） | 2024年金额 | 2023年金额\n除同公司正常经营业务相关的有效套期保值业务外，非金融企业持有金融资产和金融负债产生的公允价值变动损益以及处置金融资产和金融负债产生的损益 | 5,025,881.73 |  | 4,707,516.63 | 44,930,556.25",
+      "context_pages": [
+        8
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "chunk_id": "wandong-2025-p81-v2-03694",
+      "company": "万东医疗",
+      "pdf_page": 81,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "wandong-2025-p8-v2-03355",
+      "company": "万东医疗",
+      "pdf_page": 8,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "wandong-2025-p201-v2-04282",
+      "company": "万东医疗",
+      "pdf_page": 201,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "wandong-2025-p81-v2-03697",
+      "company": "万东医疗",
+      "pdf_page": 81,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "wandong-2025-p81-v2-03693",
+      "company": "万东医疗",
+      "pdf_page": 81,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "wandong-2025-p46-v2-03540",
+      "company": "万东医疗",
+      "pdf_page": 46,
+      "reason": "表格缺少可靠表头"
+    }
+  ],
+  "coverage": {
+    "requested": [
+      "万东医疗"
+    ],
+    "included": [
+      "万东医疗"
+    ],
+    "missing": []
+  },
+  "context_characters": 3236,
+  "notice": "这些是候选依据，未证明能回答问题；有引用也不代表事实判断正确。"
+}

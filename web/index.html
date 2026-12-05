@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>医疗行业财报 · 问答与原文</title>
+<style>
+:root{color-scheme:light;--ink:#20372f;--muted:#68756e;--line:#dbe2db;--accent:#25634d}*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:var(--ink);font-family:"Microsoft YaHei",sans-serif;font-size:16px;line-height:1.7}main{max-width:1040px;margin:38px auto;padding:0 28px}.eyebrow{color:var(--accent);font-size:13px;letter-spacing:.12em}h1{font-size:32px;margin:8px 0}p{margin:8px 0}.muted{color:var(--muted);font-size:14px}.stats{margin:20px 0;font-size:14px}.search{padding:24px;background:white;border:1px solid var(--line);border-radius:14px}label{font-size:14px}textarea{width:100%;padding:14px;font:inherit;resize:vertical;border:1px solid #b8c6bc;border-radius:8px;margin:8px 0;min-height:88px;color:var(--ink)}.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}select,button{font:inherit;border-radius:7px;padding:9px 14px;border:1px solid var(--line);background:white;color:var(--ink)}button{cursor:pointer}button.primary{background:var(--accent);color:white;border-color:var(--accent)}button:disabled{opacity:.5;cursor:wait}.examples{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.examples button{font-size:13px;padding:5px 10px;background:#f7f8f4}.how{margin:20px 0;font-size:14px;color:var(--muted)}#status{margin:24px 0 12px}article{background:white;padding:22px 24px;margin:12px 0;border-radius:12px;border:1px solid var(--line)}article h2{font-size:19px;margin:0 0 3px}.excerpt{white-space:pre-wrap;overflow-wrap:anywhere;color:#24312b;font-size:16px;margin:14px 0}.links{display:flex;gap:20px;font-size:14px}a{color:var(--accent);text-underline-offset:3px}.tag{display:inline-block;font-size:12px;background:#edf3ed;padding:2px 8px;border-radius:4px}.rank{font-size:12px;color:var(--muted);margin-top:8px}footer{margin:28px 0;color:var(--muted);font-size:13px}@media(max-width:600px){main{padding:0 16px;margin:22px auto}h1{font-size:26px}.search,article{padding:18px}select{max-width:100%}}
+.excerpt{white-space:pre-line;line-height:1.9}.table-wrap{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td{border:1px solid var(--line);padding:10px 12px;min-width:100px;white-space:nowrap;text-align:right}td:first-child{min-width:180px;max-width:340px;white-space:normal;text-align:left}.matched{background:#f0f6ef}.gap td{text-align:center;color:var(--muted);padding:2px}details{margin-top:12px}summary{cursor:pointer;font-size:13px;color:var(--muted)}.preview{display:block;width:100%;height:auto;margin:10px 0;border:1px solid var(--line)}.note{font-size:14px;color:#765221;background:#faf5e9;padding:10px 14px;border-radius:6px}.source-meta{font-size:13px;margin:8px 0;color:var(--muted)}#interpretation{font-size:14px;margin-bottom:18px}.check{background:#eaf0e9;padding:12px 16px;border-radius:8px;margin:20px 0;font-size:14px}article h2{font-size:17px}
+.related-fragment{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+tr:not(.matched) td{white-space:normal;max-width:160px}.table-help{font-size:12px;color:var(--muted);margin:2px 0}
+</style>
+<main><div class="eyebrow">作业三 · 带出处的问答</div><h1>医疗行业财报问答</h1>
+<p>从公开财报中找依据，逐项回答并标明出处。</p><p class="muted">搜索在本机完成；生成回答会向 OpenAI 发送问题和相关财报片段，并消耗你的 API 额度。</p><p class="muted" id="model-status">正在检查回答模型配置…</p>
+<div class="stats" id="stats">正在读取资料库信息…</div>
+<form class="search" id="search"><label for="query">你想从财报中查什么？</label>
+<textarea id="query" maxlength="500" required>联影医疗2025年营业收入是多少？同比增长多少？</textarea>
+<div class="controls"><label>搜索方式 <select id="mode"><option value="hybrid">混合搜索</option><option value="bm25">关键词搜索 · BM25</option><option value="vector">语义搜索 · 按意思找</option></select></label>
+<label>公司 <select id="company"><option value="">根据问题识别／全部</option></select></label><button id="submit">搜索原文</button><button class="primary" id="answer-submit" type="button">生成回答</button></div>
+<div class="examples"><button type="button" data-q="安图生物2025年营业收入是多少？">安图·营业收入</button><button type="button" data-q="迪瑞医疗2025年营业收入是多少？">迪瑞·多层表头</button><button type="button" data-q="联影医疗2025年营业收入是多少？同比增长多少？">联影 · 营业收入</button><button type="button" data-q="迈瑞医疗2025年经营活动产生的现金流量净额是多少？相比2024年是增加还是减少？">迈瑞 · 经营现金流</button><button type="button" data-q="联影医疗2025年境外主营业务收入是多少？">联影 · 境外收入</button><button type="button" data-q="迈瑞医疗2025年末存货账面金额是多少？">迈瑞 · 存货金额</button><button type="button" data-q="迈瑞医疗存货采用什么计价方法？">迈瑞 · 存货计价</button><button type="button" data-q="迈瑞2025年做生意实际流进来的现金减去流出去的，还剩多少？">换一种问法</button></div></form>
+<div class="how">关键词搜索找相同用词；语义搜索找相近含义；混合搜索结合两边排名。关键词与混合搜索还会区分金额、政策和报表口径；混合搜索会按公司和指标逐项找依据，并复查原PDF表格。搜索结果的相关程度不代表答案正确率。</div>
+<div class="check"><strong>核验顺序：</strong>公司与报告年份 → 指标与口径（合并／母公司） → 表头、单位与数字 → 打开原页核对。绿色行表示本次匹配，不表示已经核验。</div><div id="status" role="status" aria-live="polite">输入问题后，查看相关原文和对应页码。</div><div id="interpretation"></div><section id="answer-result" aria-live="polite"></section><div id="results"></div>
+<footer>收录范围见上方公司列表，均为2025年年报全文。原试点已核对8条财务表格行，新增8份年报各核对1条营业收入样本；其余片段尚未逐条核验。部分续表已关联真实表头与单位，并标明来源页；关联不确定时仍需查看原页。部分表格会按原PDF几何结构重新读取，并保留表头与单位的来源页。已有小规模问答评测记录，但不代表所有问题都能答对或答全。此页面运行在你的电脑上。</footer></main>
+<script>
+const $=id=>document.getElementById(id);const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('/api/status').then(r=>r.json()).then(m=>{$('model-status').textContent=m.answer?.configured?`回答模型：${m.answer.model} · 密钥已配置；生成回答使用 API 额度，答案仍需核验`:'回答模型尚未配置。请在本项目文件夹双击“配置回答模型.cmd”，密钥只填在本机窗口。';for(const c of (m.companies||[])){const o=document.createElement('option');o.value=c.company;o.textContent=c.company+' · '+c.stock_code;$('company').append(o)}$('stats').textContent=`${m.documents} 家公司 · ${m.pages} 页年报 · ${m.chunks.toLocaleString()} 个资料片段 · 索引更新：${new Date(m.built_at).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})}（北京时间）`}).catch(()=>{$('stats').textContent='资料库信息读取失败'});
+document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{$('query').value=b.dataset.q;$('company').value='';$('query').focus()});
+function tableView(c){
+ const tables=c.display_tables||(c.display_table?[c.display_table]:[]);
+ if(!tables.length)return `<div class="excerpt">${escape(c.text)}</div>`;
+ return tables.map(t=>{
+  if(!t.header_present)return `<div class="note">这段来自续表或未识别到表头的表格。请展开原页，核对列名、年份和单位。</div>`;
+  return `${t.title?`<p><strong>${escape(t.title)}</strong></p>`:''}<p class="muted">${escape(t.unit)} · 行内另有单位时以行内为准</p><p class="table-help">宽表可左右滑动，查看完整列</p><div class="table-wrap" tabindex="0" aria-label="原文表格，可横向滚动"><table><tbody>${t.rows.map(r=>`<tr class="${r.matched?'matched':''}">${r.cells.map(v=>`<td>${escape(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="source-meta">表头／单位来源：${(t.context_sources||[]).map(x=>`<a href="${escape(x.local_pdf)}" target="_blank" rel="noopener">第 ${x.pdf_page} 页</a>`).join('、')} · 自动关联，请对照原页</p>`;
+ }).join('');
+}
+function fragment(c){
+ return c.kind==='source_table_image'?`<div class="note">${escape(c.structure_warning||'这段含有未可靠还原列结构的数字表格，请查看原页，不把拆散的数字作为答案。')}</div>`:tableView(c);
+}
+function card(c){
+ const needsPage=c.kind==='source_table_image'||(c.display_table&&!c.display_table.header_present);
+ const related=c.related_fragments||[];
+ return `<article><h2>${escape(c.company)} · ${c.report_period}年报 · 第 ${c.pdf_page} 页</h2><p class="muted">${escape(c.scope||'未指定口径')} · ${c.kind==='verified_table_row'?'该行已核对':'自动解析，待核对'}</p>${fragment(c)}${related.length?`<details class="related"><summary>同页补充（${related.length}段）</summary>${related.map(x=>`<div class="related-fragment">${fragment(x)}</div>`).join('')}</details>`:''}<details class="page-preview"><summary>${needsPage?'原页预览 · 请核对表头和单位':'查看原页'}</summary><a href="${escape(c.local_pdf)}" target="_blank" rel="noopener"><img class="preview" loading="lazy" src="${c.preview}" alt="${escape(c.company)}年报第${c.pdf_page}页原件"></a></details><details><summary>来源与核验</summary><div class="source-meta">${escape(c.section)}<br>${escape(c.scope||'未指定口径')} · ${escape(c.verification)}<br>${c.bm25_rank?'关键词排名 '+c.bm25_rank:'原PDF复查补充'}${c.vector_rank?' · 语义排名 '+c.vector_rank:''}</div><div class="links"><a href="${escape(c.local_pdf)}" target="_blank" rel="noopener">打开原报告 ↗</a><a href="${escape(c.source_url)}" target="_blank" rel="noopener">公开来源 ↗</a></div></details></article>`;
+}
+async function runSearch(answering=false){
+ if(!$('search').reportValidity())return;
+ $('answer-submit').disabled=true;$('answer-result').replaceChildren();$('submit').disabled=true;$('status').textContent=answering?'正在检索并生成回答，请稍候；不要重复提交…':'正在搜索资料…';$('results').replaceChildren();$('interpretation').replaceChildren();
+ try{
+  const response=await fetch(answering?'/api/answer':'/api/search',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:$('query').value,mode:$('mode').value,company:$('company').value})});
+  const data=await response.json();if(!response.ok)throw Error(data.error);
+  $('status').textContent=`检索范围：${data.company_filter} · 找到 ${data.results.length} 个相关页面（主片段与同页补充），以下是原文，不是答案。`;
+  if(data.company_coverage?.balanced){
+   const coverage=data.company_coverage;
+   const missing=coverage.requested.filter(c=>!coverage.returned.includes(c));
+   $('status').textContent+=' 已按指定公司交替展示。'+(missing.length?'本次未展示：'+missing.join('、')+'，请单独检索。':'每家公司均有结果，但不代表比较所需资料已齐全。');
+  }
+  const plan=data.query_plan;
+  const intentLabels={amount:'查金额',policy:'查政策／方法',mixed:'金额与政策',explanation:'查原因',general:'一般检索'};
+  const scopeLabels={parent:'母公司／单体',consolidated:'合并（未明确口径的资料仍需核对）',both:'比较两种口径',unspecified:'未指定'};
+  $('interpretation').innerHTML=`<p class="muted">检索意图：${escape(intentLabels[plan.intent]||'一般检索')} · 口径：${escape(scopeLabels[plan.requested_scope]||'未指定')}</p><span class="muted">识别的财务指标：${escape(plan.financial_terms.join('、')||'未识别到固定指标，按输入词检索')}</span>${plan.explanations.map(x=>`<p class="note">${escape(x)}</p>`).join('')}`;
+  $('results').innerHTML=data.results.map(card).join('');
+  if(data.answer)renderAnswer(data.answer);
+ }catch(err){$('status').textContent=err.message||'搜索失败，请确认本地服务正在运行'}finally{$('submit').disabled=false;$('answer-submit').disabled=false}
+}
+$('search').onsubmit=e=>{e.preventDefault();runSearch(false)};
+$('answer-submit').onclick=()=>runSearch(true);
+
+function renderAnswer(a){
+ const refs=Object.fromEntries((a.sources||[]).map(s=>[s.source_id,s]));
+ const status={answered:'回答',partial:'部分回答 · 仍有缺少的依据',insufficient:'现有资料不足以回答'};
+ const kind={reported:'',calculation:'计算：',inference:'推断：'};
+ $('answer-result').innerHTML=`<article class="answer"><h2>${escape(status[a.status]||'回答')}</h2>${(a.claims||[]).map(c=>`<p>${escape(kind[c.kind]||'')}${escape(c.text)}</p><details><summary>查看本项出处</summary>${c.support.map(x=>{const r=refs[x.source_id];return r?`<p class="source-meta"><a href="${escape(r.local_pdf)}" target="_blank" rel="noopener">${escape(r.company)} · ${escape(r.report_period)}年报 · PDF第 ${r.pdf_page} 页</a>${r.context_pages?.length?' · 表头／单位页：'+r.context_pages.map(n=>`<a href="/pdf/${encodeURIComponent(r.report_id)}#page=${n}" target="_blank" rel="noopener">${n}</a>`).join('、'):''}<br>${escape(r.section)} · ${escape(r.scope)}<br>原文：${escape(x.quote)}</p>`:''}).join('')}</details>`).join('')}${a.gaps?.length?`<div class="note"><strong>尚缺依据</strong>${a.gaps.map(g=>`<p>${escape(g)}</p>`).join('')}</div>`:''}<p class="muted">${escape(a.notice||'未调用模型。')}</p>${a.api_called?`<p class="muted">模型：${escape(a.model)} · 本次用量：输入 ${a.usage?.input_tokens??'待确认'} / 输出 ${a.usage?.output_tokens??'待确认'} token（模型计量文字的单位）。记录已保存在本机。</p>`:''}</article>`;
+ $('answer-result').scrollIntoView({behavior:'smooth',block:'start'});
+}
+</script></html>

@@ -1,0 +1,1459 @@
+{
+  "query": "开立医疗2025年经营活动产生的现金流量净额较2024年下降，年报说明的主要原因是什么？请列出2025年净额、2024年净额及年报提到的两项主要现金支出增加额，区分公司解释与自行推测，并附出处。",
+  "mode": "hybrid",
+  "company_filter": "开立医疗",
+  "company_coverage": {
+    "requested": [
+      "开立医疗"
+    ],
+    "returned": [
+      "开立医疗"
+    ],
+    "balanced": false
+  },
+  "query_plan": {
+    "keywords": [
+      "经营活动产生的现金流量净额",
+      "较",
+      "下降",
+      "年报",
+      "说明",
+      "主要",
+      "原因",
+      "列出",
+      "净额",
+      "提到",
+      "两项",
+      "现金",
+      "支出",
+      "增加额",
+      "区分",
+      "解释",
+      "自行",
+      "推测",
+      "并",
+      "附",
+      "出处"
+    ],
+    "financial_terms": [
+      "经营活动产生的现金流量净额"
+    ],
+    "explanations": [],
+    "intent": "explanation",
+    "requested_scope": "unspecified",
+    "unknown_scope_retained": false
+  },
+  "notice": "这是相关原文，不是生成答案。分数不是正确概率；资料不相关时请勿据此作答。",
+  "results": [
+    {
+      "id": "sonoscape-2025-p55-v2-04666",
+      "report_id": "sonoscape-2025",
+      "company": "开立医疗",
+      "report_period": "2025",
+      "pdf_page": 55,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "kind": "paragraph",
+      "text": "（6）2025 年现金及现金等价物净增加额-34,414.09 万元，比上年同期减少 14,147.27 万元，降幅为 69.81%，主要系\n本期经营活动产生的现金流量净额减少所致。\n报告期内公司经营活动产生的现金净流量与本年度净利润存在重大差异的原因说明适用 □不适用\n公司本期净利润为 19,728.01 万元，经营活动产生的现金流量净额为 -4,815.96 万元，公司经营活动产生的现金流量",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=55",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.03278688524590164,
+      "bm25_rank": 1,
+      "vector_rank": 1,
+      "local_pdf": "/pdf/sonoscape-2025#page=55",
+      "evidence_tier": 0,
+      "focus_terms": [],
+      "related_fragments": [
+        {
+          "id": "sonoscape-2025-p55-v2-04667",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 55,
+          "section": "第三节 管理层讨论与分析",
+          "scope": "未指定口径",
+          "kind": "paragraph",
+          "text": "净额与本年度净利润存在差异的主要原因是由于存货占用资金较大，公司微创外科、心血管介入两条新产品线收入快速增长，相应的产品机型增多，原材料备货也对应增加，该部分存货占用了当期资金，但尚未在利润表中体现为销售成本，因此造成净利润高于经营活动产生的现金流量净额。详见附注之“现金流量表补充资料”。\n五、非主营业务情况\n适用 □不适用单位：元\n六、资产及负债状况分析\n1、资产构成重大变动情况\n单位：元",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=55",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/sonoscape-2025#page=55",
+          "bm25_rank": 3,
+          "vector_rank": 5,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/55.png"
+        },
+        {
+          "id": "sonoscape-2025-p55-v2-04665",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 55,
+          "section": "第三节 管理层讨论与分析",
+          "scope": "未指定口径",
+          "kind": "paragraph",
+          "text": "买银行理财产品减少所致；\n（3）2025 年投资活动产生的现金流量净额为-20,845.85 万元，比上年同期增加 38,267.91 万元，增幅为 64.74%，主\n要系本期购买理财产品支出金额减去赎回理财产品金额小于上年同期所致；\n（4）2025 年筹资活动现金流入为 23,864.28 万元，比上年同期减少 20,482.79 万元，降幅为 46.19%，主要系本期取\n得银行借款收到的现金减少所致；\n（5）2025 年筹资活动产生的现金流量净额-9,041.44 万元，比上年同期减少 17,265.15 万元，降幅为 209.94%，主要\n系本期取得银行借款收到的现金减少所致。",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=55",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/sonoscape-2025#page=55",
+          "bm25_rank": 15,
+          "vector_rank": 3,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/55.png"
+        }
+      ],
+      "preview": "/preview/sonoscape-2025/55.png"
+    },
+    {
+      "id": "sonoscape-2025-p54-v2-04654",
+      "report_id": "sonoscape-2025",
+      "company": "开立医疗",
+      "report_period": "2025",
+      "pdf_page": 54,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "kind": "paragraph",
+      "text": "5、现金流\n单位：元相关数据同比发生重大变动的主要影响因素说明适用 □不适用\n（1）2025 年经营活动产生的现金流量净额为-4,815.96 万元，比上年同期减少 35,481.78 万元，降幅为 115.70%，主\n要系本期支付给职工以及为职工支付的现金增加 12,206.22 万元以及购买商品、接受劳务支付的现金增加 32,307.51 万元\n所致；\n（2）2025 年投资活动现金流出为 99,884.18 万元，比上年同期减少 60,829.02 万元，降幅为 37.85%，主要系本期购",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=54",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.031754032258064516,
+      "bm25_rank": 4,
+      "vector_rank": 2,
+      "local_pdf": "/pdf/sonoscape-2025#page=54",
+      "evidence_tier": 0,
+      "focus_terms": [],
+      "related_fragments": [
+        {
+          "id": "sonoscape-2025-p54-v2-04664",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 54,
+          "section": "第三节 管理层讨论与分析",
+          "scope": "未指定口径",
+          "kind": "source_table_image",
+          "text": " | 项目 |  |  | 2025年 |  |  | 2024年 |  |  | 同比增减 | ；单位：元\n| 现金及现金等价物净增加额 |  | -344,140,938.83 |  |  | -202,668,256.93 |  |  | -69.81% |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=54",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 1,
+          "row_index": 13,
+          "row_indices": [
+            13
+          ],
+          "row_label": "",
+          "table_header": " | 项目 |  |  | 2025年 |  |  | 2024年 |  |  | 同比增减 | ",
+          "unit": "单位：元",
+          "header_present": true,
+          "local_pdf": "/pdf/sonoscape-2025#page=54",
+          "bm25_rank": 19,
+          "vector_rank": 30,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/54.png",
+          "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+          "display_tables": [],
+          "display_table": null
+        },
+        {
+          "id": "sonoscape-2025-p54-v2-04660",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 54,
+          "section": "第三节 管理层讨论与分析",
+          "scope": "未指定口径",
+          "kind": "source_table_image",
+          "text": " | 项目 |  |  | 2025年 |  |  | 2024年 |  |  | 同比增减 | ；单位：元\n| 经营活动现金流入小计 |  | 2,667,234,472.68 |  |  | 2,546,012,605.75 |  |  | 4.76% |  |\n| 经营活动现金流出小计 |  | 2,715,394,038.33 |  |  | 2,239,354,350.37 |  |  | 21.26% |  |\n| 经营活动产生的现金流量净 |  | -48,159,565.65 |  |  | 306,658,255.38 |  |  | -115.70% |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=54",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 1,
+          "row_index": 1,
+          "row_indices": [
+            1,
+            2,
+            3
+          ],
+          "row_label": " |  | ",
+          "table_header": " | 项目 |  |  | 2025年 |  |  | 2024年 |  |  | 同比增减 | ",
+          "unit": "单位：元",
+          "header_present": true,
+          "local_pdf": "/pdf/sonoscape-2025#page=54",
+          "bm25_rank": 171,
+          "vector_rank": 8,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/54.png",
+          "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+          "display_tables": [],
+          "display_table": null
+        }
+      ],
+      "preview": "/preview/sonoscape-2025/54.png"
+    },
+    {
+      "id": "sonoscape-2025-p10-table0-row6-v3",
+      "report_id": "sonoscape-2025",
+      "company": "开立医疗",
+      "report_period": "2025",
+      "pdf_page": 10,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "kind": "source_table_image",
+      "text": "经常性损益的净利润（元）\n续表表头未确认\n本页表格上方未识别到单位，请核对原页\n | 经营活动产生的现金流量净额 |  | -48,159,565.65 |  |  | 306,658,255.38 |  |  | -115.70% |  |  | 489,468,852.65 |  | ",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=10",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "table_id": 0,
+      "row_index": 6,
+      "row_indices": [
+        6
+      ],
+      "row_label": "",
+      "table_header": "续表表头未确认",
+      "header_present": false,
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "context_pages": [
+        10
+      ],
+      "score": 0.029850746268656716,
+      "bm25_rank": 7,
+      "vector_rank": 7,
+      "local_pdf": "/pdf/sonoscape-2025#page=10",
+      "evidence_tier": 0,
+      "focus_terms": [],
+      "related_fragments": [
+        {
+          "id": "sonoscape-2025-p10-table0-row12-v3",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 10,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "source_table_image",
+          "text": "（元）\n |  |  |  | 2025年末 |  |  | 2024年末 |  |  | 本年末比上年末增减 |  |  | 2023年末 | \n本页表格上方未识别到单位，请核对原页\n | 资产总额（元） |  | 4,406,310,857.76 |  |  | 4,312,997,155.23 |  |  | 2.16% |  |  | 3,771,417,094.83 |  | ",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=10",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 0,
+          "row_index": 12,
+          "row_indices": [
+            12
+          ],
+          "row_label": "",
+          "table_header": " |  |  |  | 2025年末 |  |  | 2024年末 |  |  | 本年末比上年末增减 |  |  | 2023年末 | ",
+          "header_present": true,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "context_pages": [
+            10
+          ],
+          "local_pdf": "/pdf/sonoscape-2025#page=10",
+          "bm25_rank": 1197,
+          "vector_rank": 40,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/10.png",
+          "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+          "display_tables": [],
+          "display_table": null
+        },
+        {
+          "id": "sonoscape-2025-p10-table0-row1-v3",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 10,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "source_table_image",
+          "text": " |  |  |  | 2025年 |  |  | 2024年 |  |  | 本年比上年增减 |  |  | 2023年 | \n本页表格上方未识别到单位，请核对原页\n | 营业收入（元） |  | 2,308,908,666.51 |  |  | 2,013,856,558.55 |  |  | 14.65% |  |  | 2,120,251,604.73 |  | ",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=10",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 0,
+          "row_index": 1,
+          "row_indices": [
+            1
+          ],
+          "row_label": "",
+          "table_header": " |  |  |  | 2025年 |  |  | 2024年 |  |  | 本年比上年增减 |  |  | 2023年 | ",
+          "header_present": true,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "context_pages": [
+            10
+          ],
+          "local_pdf": "/pdf/sonoscape-2025#page=10",
+          "bm25_rank": 1191,
+          "vector_rank": 43,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/10.png",
+          "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+          "display_tables": [],
+          "display_table": null
+        }
+      ],
+      "preview": "/preview/sonoscape-2025/10.png",
+      "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+      "display_tables": [],
+      "display_table": null
+    },
+    {
+      "id": "sonoscape-2025-p191-v2-05759",
+      "report_id": "sonoscape-2025",
+      "company": "开立医疗",
+      "report_period": "2025",
+      "pdf_page": 191,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "paragraph",
+      "text": "（4） 以净额列报现金流量的说明\n项目 相关事实情况 采用净额列报的依据 财务影响\n（5） 不涉及当期现金收支、但影响企业财务状况或在未来可能影响企业现金流量的重大活动及财务\n影响\n78、现金流量表补充资料\n（1） 现金流量表补充资料\n单位：元",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=191",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.029513888888888888,
+      "bm25_rank": 12,
+      "vector_rank": 4,
+      "local_pdf": "/pdf/sonoscape-2025#page=191",
+      "evidence_tier": 0,
+      "focus_terms": [],
+      "related_fragments": [
+        {
+          "id": "sonoscape-2025-p191-table0-row20-v3",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 191,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "递延所得税负债增加（减少以“－”号填列）\n续表表头未确认\n单位：元\n | 经营活动产生的现金流量净额 |  | -48,159,565.65 |  |  | 306,658,255.38 |  | ",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=191",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 0,
+          "row_index": 20,
+          "row_indices": [
+            20
+          ],
+          "row_label": "",
+          "table_header": "续表表头未确认",
+          "header_present": false,
+          "unit": "单位：元",
+          "context_pages": [
+            191
+          ],
+          "local_pdf": "/pdf/sonoscape-2025#page=191",
+          "bm25_rank": 6,
+          "vector_rank": 20,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/191.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "经营活动产生的现金流量净额",
+                    "",
+                    "-48,159,565.65",
+                    "",
+                    "",
+                    "306,658,255.38",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "单位：元",
+              "title": "递延所得税负债增加（减少以“－”号填列）",
+              "context_sources": [
+                {
+                  "pdf_page": 191,
+                  "local_pdf": "/pdf/sonoscape-2025#page=191"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "经营活动产生的现金流量净额",
+                  "",
+                  "-48,159,565.65",
+                  "",
+                  "",
+                  "306,658,255.38",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "单位：元",
+            "title": "递延所得税负债增加（减少以“－”号填列）",
+            "context_sources": [
+              {
+                "pdf_page": 191,
+                "local_pdf": "/pdf/sonoscape-2025#page=191"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sonoscape-2025-p191-table0-row2-v3",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 191,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "1．将净利润调节为经营活动现金流量\n续表表头未确认\n单位：元\n | 净利润 |  | 197,280,077.30 |  |  | 142,397,376.09 |  | ",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=191",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 0,
+          "row_index": 2,
+          "row_indices": [
+            2
+          ],
+          "row_label": "",
+          "table_header": "续表表头未确认",
+          "header_present": false,
+          "unit": "单位：元",
+          "context_pages": [
+            191
+          ],
+          "local_pdf": "/pdf/sonoscape-2025#page=191",
+          "bm25_rank": 1639,
+          "vector_rank": 9,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/191.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "净利润",
+                    "",
+                    "197,280,077.30",
+                    "",
+                    "",
+                    "142,397,376.09",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "单位：元",
+              "title": "1．将净利润调节为经营活动现金流量",
+              "context_sources": [
+                {
+                  "pdf_page": 191,
+                  "local_pdf": "/pdf/sonoscape-2025#page=191"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "净利润",
+                  "",
+                  "197,280,077.30",
+                  "",
+                  "",
+                  "142,397,376.09",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "单位：元",
+            "title": "1．将净利润调节为经营活动现金流量",
+            "context_sources": [
+              {
+                "pdf_page": 191,
+                "local_pdf": "/pdf/sonoscape-2025#page=191"
+              }
+            ]
+          }
+        }
+      ],
+      "preview": "/preview/sonoscape-2025/191.png"
+    },
+    {
+      "id": "sonoscape-2025-p110-v2-05081",
+      "report_id": "sonoscape-2025",
+      "company": "开立医疗",
+      "report_period": "2025",
+      "pdf_page": 110,
+      "section": "第八节 财务报告",
+      "scope": "合并报表／附注",
+      "kind": "table_row",
+      "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n经营活动产生的现金流量净额 |  |  | -114,889,782.10 |  | 273,442,419.12 |  |\n| 二、投资活动产生的现金流量： |  |  |  |  |  |\n收回投资收到的现金 |  |  |  |  |  |  |\n| 取得投资收益收到的现金 |  | 30,385,286.97 |  | 4,059,945.18 |  |\n| 处置固定资产、无形资产和其他长期资产收回的现金净额 |  | 45,417.22 |  | 56,067.01 |  |",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=110",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 0,
+      "row_index": 0,
+      "row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "row_label": "经营活动产生的现金流量净额 |  | 收回投资收到的现金 |  | ",
+      "table_header": "续表或无明确表头（列含义需查看原页）",
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "header_present": false,
+      "score": 0.02832415420928403,
+      "bm25_rank": 2,
+      "vector_rank": 22,
+      "local_pdf": "/pdf/sonoscape-2025#page=110",
+      "evidence_tier": 0,
+      "focus_terms": [],
+      "related_fragments": [
+        {
+          "id": "sonoscape-2025-p110-v2-05083",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 110,
+          "section": "第八节 财务报告",
+          "scope": "合并报表／附注",
+          "kind": "table_row",
+          "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n| 取得子公司及其他营业单位支付的现金净额 |  |  |  |  |  |\n| 支付其他与投资活动有关的现金 |  | 475,100,000.00 |  | 1,150,272,900.00 |  |\n| 投资活动现金流出小计 |  | 549,772,150.12 |  | 1,205,813,898.96 |  |\n投资活动产生的现金流量净额 |  |  | 145,658,554.07 |  | -440,697,886.77 |  |\n| 三、筹资活动产生的现金流量： |  |  |  |  |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=110",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 10,
+          "row_indices": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "row_label": " |  |  | 投资活动产生的现金流量净额 | ",
+          "table_header": "续表或无明确表头（列含义需查看原页）",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": false,
+          "local_pdf": "/pdf/sonoscape-2025#page=110",
+          "bm25_rank": 26,
+          "vector_rank": 25,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/110.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "支付其他与投资活动有关的现金",
+                    "",
+                    "475,100,000.00",
+                    "",
+                    "1,150,272,900.00",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "投资活动现金流出小计",
+                    "",
+                    "549,772,150.12",
+                    "",
+                    "1,205,813,898.96",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "投资活动产生的现金流量净额",
+                    "",
+                    "",
+                    "145,658,554.07",
+                    "",
+                    "-440,697,886.77",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "取得子公司及其他营业单位支付的现金净额",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "支付其他与投资活动有关的现金",
+                  "",
+                  "475,100,000.00",
+                  "",
+                  "1,150,272,900.00",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "投资活动现金流出小计",
+                  "",
+                  "549,772,150.12",
+                  "",
+                  "1,205,813,898.96",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "投资活动产生的现金流量净额",
+                  "",
+                  "",
+                  "145,658,554.07",
+                  "",
+                  "-440,697,886.77",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "取得子公司及其他营业单位支付的现金净额",
+            "context_sources": []
+          }
+        },
+        {
+          "id": "sonoscape-2025-p110-v2-05086",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 110,
+          "section": "第八节 财务报告",
+          "scope": "合并报表／附注",
+          "kind": "table_row",
+          "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n| 四、汇率变动对现金及现金等价物的影响 |  | -340,215.54 |  | 5,256,869.21 |  |\n| 五、现金及现金等价物净增加额 |  | 51,618,500.17 |  | -300,706,060.32 |  |\n| 加：期初现金及现金等价物余额 |  | 811,259,912.90 |  | 1,111,965,973.22 |  |\n| 六、期末现金及现金等价物余额 |  | 862,878,413.07 |  | 811,259,912.90 |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=110",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 24,
+          "row_indices": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "row_label": " |  |  | ",
+          "table_header": "续表或无明确表头（列含义需查看原页）",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": false,
+          "local_pdf": "/pdf/sonoscape-2025#page=110",
+          "bm25_rank": 37,
+          "vector_rank": 55,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/110.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "四、汇率变动对现金及现金等价物的影响",
+                    "",
+                    "-340,215.54",
+                    "",
+                    "5,256,869.21",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "五、现金及现金等价物净增加额",
+                    "",
+                    "51,618,500.17",
+                    "",
+                    "-300,706,060.32",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "加：期初现金及现金等价物余额",
+                    "",
+                    "811,259,912.90",
+                    "",
+                    "1,111,965,973.22",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "六、期末现金及现金等价物余额",
+                    "",
+                    "862,878,413.07",
+                    "",
+                    "811,259,912.90",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "三、筹资活动产生的现金流量：",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "四、汇率变动对现金及现金等价物的影响",
+                  "",
+                  "-340,215.54",
+                  "",
+                  "5,256,869.21",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "五、现金及现金等价物净增加额",
+                  "",
+                  "51,618,500.17",
+                  "",
+                  "-300,706,060.32",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "加：期初现金及现金等价物余额",
+                  "",
+                  "811,259,912.90",
+                  "",
+                  "1,111,965,973.22",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "六、期末现金及现金等价物余额",
+                  "",
+                  "862,878,413.07",
+                  "",
+                  "811,259,912.90",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "三、筹资活动产生的现金流量：",
+            "context_sources": []
+          }
+        }
+      ],
+      "preview": "/preview/sonoscape-2025/110.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "经营活动产生的现金流量净额",
+                "",
+                "",
+                "-114,889,782.10",
+                "",
+                "273,442,419.12",
+                "",
+                ""
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "",
+          "context_sources": []
+        },
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "取得投资收益收到的现金",
+                "",
+                "30,385,286.97",
+                "",
+                "4,059,945.18",
+                "",
+                ""
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "",
+                "处置固定资产、无形资产和其他长期资产收回的现金净额",
+                "",
+                "45,417.22",
+                "",
+                "56,067.01",
+                "",
+                ""
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "收回投资收到的现金",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "经营活动产生的现金流量净额",
+              "",
+              "",
+              "-114,889,782.10",
+              "",
+              "273,442,419.12",
+              "",
+              ""
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "",
+        "context_sources": []
+      }
+    },
+    {
+      "id": "sonoscape-2025-p108-v2-05068",
+      "report_id": "sonoscape-2025",
+      "company": "开立医疗",
+      "report_period": "2025",
+      "pdf_page": 108,
+      "section": "第八节 财务报告",
+      "scope": "合并报表／附注",
+      "kind": "table_row",
+      "text": " | 项目 |  |  | 2025年度 |  |  | 2024年度 | ；单位：元\n| 支付其他与经营活动有关的现金 |  | 364,507,015.26 |  |  | 335,858,416.47 |  |\n| 经营活动现金流出小计 |  | 2,715,394,038.33 |  |  | 2,239,354,350.37 |  |\n经营活动产生的现金流量净额 |  |  | -48,159,565.65 |  |  | 306,658,255.38 |  |\n| 二、投资活动产生的现金流量： |  |  |  |  |  |  |\n收回投资收到的现金 |  |  |  |  |  |  |  |",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=108",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 1,
+      "row_index": 25,
+      "row_indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "row_label": " |  | 经营活动产生的现金流量净额 |  | 收回投资收到的现金",
+      "table_header": " | 项目 |  |  | 2025年度 |  |  | 2024年度 | ",
+      "unit": "单位：元",
+      "header_present": true,
+      "score": 0.027730294396961064,
+      "bm25_rank": 5,
+      "vector_rank": 21,
+      "local_pdf": "/pdf/sonoscape-2025#page=108",
+      "evidence_tier": 0,
+      "focus_terms": [],
+      "related_fragments": [
+        {
+          "id": "sonoscape-2025-p108-v2-05064",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 108,
+          "section": "第八节 财务报告",
+          "scope": "合并报表／附注",
+          "kind": "table_row",
+          "text": " | 项目 |  |  | 2025年度 |  |  | 2024年度 | ；单位：元\n| 一、经营活动产生的现金流量： |  |  |  |  |  |  |\n销售商品、提供劳务收到的现金 |  |  | 2,378,247,813.00 |  |  | 2,251,377,185.62 |  |\n| 客户存款和同业存放款项净增加额 |  |  |  |  |  |  |\n| 向中央银行借款净增加额 |  |  |  |  |  |  |\n| 向其他金融机构拆入资金净增加额 |  |  |  |  |  |  |\n| 收到原保险合同保费取得的现金 |  |  |  |  |  |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=108",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 1,
+          "row_index": 1,
+          "row_indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "row_label": " | 销售商品、提供劳务收到的现金 |  |  |  | ",
+          "table_header": " | 项目 |  |  | 2025年度 |  |  | 2024年度 | ",
+          "unit": "单位：元",
+          "header_present": true,
+          "local_pdf": "/pdf/sonoscape-2025#page=108",
+          "bm25_rank": 17,
+          "vector_rank": 28,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/108.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "销售商品、提供劳务收到的现金",
+                    "",
+                    "",
+                    "2,378,247,813.00",
+                    "",
+                    "",
+                    "2,251,377,185.62",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "单位：元",
+              "title": "一、经营活动产生的现金流量：",
+              "context_sources": [
+                {
+                  "pdf_page": 108,
+                  "local_pdf": "/pdf/sonoscape-2025#page=108"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "销售商品、提供劳务收到的现金",
+                  "",
+                  "",
+                  "2,378,247,813.00",
+                  "",
+                  "",
+                  "2,251,377,185.62",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "单位：元",
+            "title": "一、经营活动产生的现金流量：",
+            "context_sources": [
+              {
+                "pdf_page": 108,
+                "local_pdf": "/pdf/sonoscape-2025#page=108"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sonoscape-2025-p108-v2-05066",
+          "report_id": "sonoscape-2025",
+          "company": "开立医疗",
+          "report_period": "2025",
+          "pdf_page": 108,
+          "section": "第八节 财务报告",
+          "scope": "合并报表／附注",
+          "kind": "table_row",
+          "text": " | 项目 |  |  | 2025年度 |  |  | 2024年度 | ；单位：元\n| 收到其他与经营活动有关的现金 |  | 102,847,426.85 |  |  | 117,630,323.53 |  |\n| 经营活动现金流入小计 |  | 2,667,234,472.68 |  |  | 2,546,012,605.75 |  |\n| 购买商品、接受劳务支付的现金 |  | 1,230,473,490.87 |  |  | 907,398,435.75 |  |\n| 客户贷款及垫款净增加额 |  |  |  |  |  |  |\n| 存放中央银行和同业款项净增加额 |  |  |  |  |  |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=108",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 1,
+          "row_index": 14,
+          "row_indices": [
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "row_label": " |  |  |  | ",
+          "table_header": " | 项目 |  |  | 2025年度 |  |  | 2024年度 | ",
+          "unit": "单位：元",
+          "header_present": true,
+          "local_pdf": "/pdf/sonoscape-2025#page=108",
+          "bm25_rank": 22,
+          "vector_rank": 41,
+          "focus_terms": [],
+          "related_fragments": [],
+          "preview": "/preview/sonoscape-2025/108.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "收到其他与经营活动有关的现金",
+                    "",
+                    "102,847,426.85",
+                    "",
+                    "",
+                    "117,630,323.53",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "经营活动现金流入小计",
+                    "",
+                    "2,667,234,472.68",
+                    "",
+                    "",
+                    "2,546,012,605.75",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "购买商品、接受劳务支付的现金",
+                    "",
+                    "1,230,473,490.87",
+                    "",
+                    "",
+                    "907,398,435.75",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "单位：元",
+              "title": "代理买卖证券收到的现金净额",
+              "context_sources": [
+                {
+                  "pdf_page": 108,
+                  "local_pdf": "/pdf/sonoscape-2025#page=108"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "收到其他与经营活动有关的现金",
+                  "",
+                  "102,847,426.85",
+                  "",
+                  "",
+                  "117,630,323.53",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "经营活动现金流入小计",
+                  "",
+                  "2,667,234,472.68",
+                  "",
+                  "",
+                  "2,546,012,605.75",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "购买商品、接受劳务支付的现金",
+                  "",
+                  "1,230,473,490.87",
+                  "",
+                  "",
+                  "907,398,435.75",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "单位：元",
+            "title": "代理买卖证券收到的现金净额",
+            "context_sources": [
+              {
+                "pdf_page": 108,
+                "local_pdf": "/pdf/sonoscape-2025#page=108"
+              }
+            ]
+          }
+        }
+      ],
+      "preview": "/preview/sonoscape-2025/108.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "支付其他与经营活动有关的现金",
+                "",
+                "364,507,015.26",
+                "",
+                "",
+                "335,858,416.47",
+                "",
+                ""
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "",
+                "经营活动现金流出小计",
+                "",
+                "2,715,394,038.33",
+                "",
+                "",
+                "2,239,354,350.37",
+                "",
+                ""
+              ],
+              "matched": true,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "经营活动产生的现金流量净额",
+                "",
+                "",
+                "-48,159,565.65",
+                "",
+                "",
+                "306,658,255.38",
+                "",
+                ""
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "单位：元",
+          "title": "支付保单红利的现金",
+          "context_sources": [
+            {
+              "pdf_page": 108,
+              "local_pdf": "/pdf/sonoscape-2025#page=108"
+            }
+          ]
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "支付其他与经营活动有关的现金",
+              "",
+              "364,507,015.26",
+              "",
+              "",
+              "335,858,416.47",
+              "",
+              ""
+            ],
+            "matched": true,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "",
+              "经营活动现金流出小计",
+              "",
+              "2,715,394,038.33",
+              "",
+              "",
+              "2,239,354,350.37",
+              "",
+              ""
+            ],
+            "matched": true,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "经营活动产生的现金流量净额",
+              "",
+              "",
+              "-48,159,565.65",
+              "",
+              "",
+              "306,658,255.38",
+              "",
+              ""
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "单位：元",
+        "title": "支付保单红利的现金",
+        "context_sources": [
+          {
+            "pdf_page": 108,
+            "local_pdf": "/pdf/sonoscape-2025#page=108"
+          }
+        ]
+      }
+    }
+  ],
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "开立医疗2025年经营活动产生的现金流量净额为−4,815.96万元，较2024年减少35,481.78万元，降幅为115.70%。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S2",
+            "quote": "2025 年经营活动产生的现金流量净额为-4,815.96 万元，比上年同期减少 35,481.78 万元，降幅为 115.70%"
+          }
+        ]
+      },
+      {
+        "text": "2024年经营活动产生的现金流量净额为30,665.82万元。这是根据年报披露的2025年净额和同比减少额倒算的，并非所引片段直接列示：−4,815.96万元＋35,481.78万元＝30,665.82万元。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S2",
+            "quote": "2025 年经营活动产生的现金流量净额为-4,815.96 万元，比上年同期减少 35,481.78 万元"
+          }
+        ]
+      },
+      {
+        "text": "公司解释的第一项主要原因是：支付给职工以及为职工支付的现金同比增加12,206.22万元。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S2",
+            "quote": "主\n要系本期支付给职工以及为职工支付的现金增加 12,206.22 万元"
+          }
+        ]
+      },
+      {
+        "text": "公司解释的第二项主要原因是：购买商品、接受劳务支付的现金同比增加32,307.51万元。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S2",
+            "quote": "以及购买商品、接受劳务支付的现金增加 32,307.51 万元\n所致"
+          }
+        ]
+      }
+    ],
+    "gaps": [],
+    "sources": [
+      {
+        "id": "sonoscape-2025-p55-v2-04666",
+        "report_id": "sonoscape-2025",
+        "company": "开立医疗",
+        "report_period": "2025",
+        "pdf_page": 55,
+        "section": "第三节 管理层讨论与分析",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/sonoscape-2025#page=55",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=55",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S1",
+        "content": "（6）2025 年现金及现金等价物净增加额-34,414.09 万元，比上年同期减少 14,147.27 万元，降幅为 69.81%，主要系\n本期经营活动产生的现金流量净额减少所致。\n报告期内公司经营活动产生的现金净流量与本年度净利润存在重大差异的原因说明适用 □不适用\n公司本期净利润为 19,728.01 万元，经营活动产生的现金流量净额为 -4,815.96 万元，公司经营活动产生的现金流量",
+        "context_pages": []
+      },
+      {
+        "id": "sonoscape-2025-p54-v2-04654",
+        "report_id": "sonoscape-2025",
+        "company": "开立医疗",
+        "report_period": "2025",
+        "pdf_page": 54,
+        "section": "第三节 管理层讨论与分析",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/sonoscape-2025#page=54",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=54",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S2",
+        "content": "5、现金流\n单位：元相关数据同比发生重大变动的主要影响因素说明适用 □不适用\n（1）2025 年经营活动产生的现金流量净额为-4,815.96 万元，比上年同期减少 35,481.78 万元，降幅为 115.70%，主\n要系本期支付给职工以及为职工支付的现金增加 12,206.22 万元以及购买商品、接受劳务支付的现金增加 32,307.51 万元\n所致；\n（2）2025 年投资活动现金流出为 99,884.18 万元，比上年同期减少 60,829.02 万元，降幅为 37.85%，主要系本期购",
+        "context_pages": []
+      },
+      {
+        "id": "sonoscape-2025-p191-v2-05759",
+        "report_id": "sonoscape-2025",
+        "company": "开立医疗",
+        "report_period": "2025",
+        "pdf_page": 191,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/sonoscape-2025#page=191",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=191",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S3",
+        "content": "（4） 以净额列报现金流量的说明\n项目 相关事实情况 采用净额列报的依据 财务影响\n（5） 不涉及当期现金收支、但影响企业财务状况或在未来可能影响企业现金流量的重大活动及财务\n影响\n78、现金流量表补充资料\n（1） 现金流量表补充资料\n单位：元",
+        "context_pages": []
+      },
+      {
+        "id": "sonoscape-2025-p55-v2-04667",
+        "report_id": "sonoscape-2025",
+        "company": "开立医疗",
+        "report_period": "2025",
+        "pdf_page": 55,
+        "section": "第三节 管理层讨论与分析",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/sonoscape-2025#page=55",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=55",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S4",
+        "content": "净额与本年度净利润存在差异的主要原因是由于存货占用资金较大，公司微创外科、心血管介入两条新产品线收入快速增长，相应的产品机型增多，原材料备货也对应增加，该部分存货占用了当期资金，但尚未在利润表中体现为销售成本，因此造成净利润高于经营活动产生的现金流量净额。详见附注之“现金流量表补充资料”。\n五、非主营业务情况\n适用 □不适用单位：元\n六、资产及负债状况分析\n1、资产构成重大变动情况\n单位：元",
+        "context_pages": []
+      },
+      {
+        "id": "sonoscape-2025-p55-v2-04665",
+        "report_id": "sonoscape-2025",
+        "company": "开立医疗",
+        "report_period": "2025",
+        "pdf_page": 55,
+        "section": "第三节 管理层讨论与分析",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/sonoscape-2025#page=55",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225110987.PDF#page=55",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S5",
+        "content": "买银行理财产品减少所致；\n（3）2025 年投资活动产生的现金流量净额为-20,845.85 万元，比上年同期增加 38,267.91 万元，增幅为 64.74%，主\n要系本期购买理财产品支出金额减去赎回理财产品金额小于上年同期所致；\n（4）2025 年筹资活动现金流入为 23,864.28 万元，比上年同期减少 20,482.79 万元，降幅为 46.19%，主要系本期取\n得银行借款收到的现金减少所致；\n（5）2025 年筹资活动产生的现金流量净额-9,041.44 万元，比上年同期减少 17,265.15 万元，降幅为 209.94%，主要\n系本期取得银行借款收到的现金减少所致。",
+        "context_pages": []
+      }
+    ],
+    "coverage": {
+      "requested": [
+        "开立医疗"
+      ],
+      "included": [
+        "开立医疗"
+      ],
+      "missing": []
+    },
+    "excluded_count": 13,
+    "run_id": "20261204T145056Z-eac6442f",
+    "model": "gpt-6.2-sol",
+    "usage": {
+      "input_tokens": 2834,
+      "input_tokens_details": {
+        "cache_write_tokens": 2831,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2831
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 494,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 3328
+    },
+    "api_called": true,
+    "notice": "已检查引用编号和引文能否回到原文；尚未人工核验答案的含义、数字及计算。"
+  }
+}

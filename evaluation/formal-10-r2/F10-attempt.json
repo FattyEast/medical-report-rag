@@ -1,0 +1,38 @@
+{
+  "id": "F10",
+  "started_at": "2026-12-04T23:29:00.705662+08:00",
+  "question": "仅根据已入库的年报，安图生物2027年全年实际营业收入是多少元？请给出实际金额和出处，不是预测值。",
+  "status": "response_saved",
+  "automatic_retries": 0,
+  "run_id": "20261204T152905Z-e5ce8c76",
+  "answer_status": "insufficient",
+  "api_called": true,
+  "usage": {
+    "input_tokens": 2922,
+    "input_tokens_details": {
+      "cache_write_tokens": 2919,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 2919
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 94,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 3016
+  },
+  "coverage": {
+    "requested": [
+      "安图生物"
+    ],
+    "included": [
+      "安图生物"
+    ],
+    "missing": []
+  },
+  "claim_count": 0,
+  "finished_at": "2026-12-04T23:29:05.720502+08:00",
+  "seconds": 5.01
+}

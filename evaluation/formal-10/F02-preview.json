@@ -1,0 +1,154 @@
+{
+  "question": "新产业2025年经营活动产生的现金流量净额和归属于上市公司股东的净利润分别是多少元？前者除以后者的比值是多少（保留两位小数）？请写出计算和出处。",
+  "sources": [
+    {
+      "id": "snibe-2025-p163-v2-10933",
+      "report_id": "snibe-2025",
+      "company": "新产业",
+      "report_period": "2025",
+      "pdf_page": 163,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/snibe-2025#page=163",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=163",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S1",
+      "content": "38、营业收入和营业成本\n单位：元公司报告期内经审计利润总额、净利润、扣除非经常性损益后的净利润三者孰低为负值□是 否营业收入、营业成本的分解信息：\n单位：元\n39、税金及附加\n单位：元\n40、管理费用\n单位：元",
+      "context_pages": []
+    },
+    {
+      "id": "snibe-2025-p8-table1-row2-v3",
+      "report_id": "snibe-2025",
+      "company": "新产业",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/snibe-2025#page=8",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=8",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S2",
+      "content": "本页表格上方未识别到单位，请核对原页\n |  |  | 2025年 | 2024年 | 本年比上年增减 |  |  | 2023年\n | 归属于上市公司股东的净利润三元 |  | 1,620,252,203.02 | 1,828,456,618.27 | -11.39% |  |  | 1,653,653,244.98",
+      "context_pages": [
+        8
+      ]
+    },
+    {
+      "id": "snibe-2025-p9-v2-09852",
+      "report_id": "snibe-2025",
+      "company": "新产业",
+      "report_period": "2025",
+      "pdf_page": 9,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/snibe-2025#page=9",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=9",
+      "verification": "自动解析，待核对原PDF",
+      "source_id": "S3",
+      "content": "上述财务指标或其加总数是否与公司已披露季度报告、半年度报告相关财务指标存在重大差异□是 否\n七、境内外会计准则下会计数据差异\n1、同时按照国际会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况\n□适用 不适用公司报告期不存在按照国际会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况。\n2、同时按照境外会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况\n□适用 不适用公司报告期不存在按照境外会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况。\n八、非经常性损益项目及金额",
+      "context_pages": []
+    },
+    {
+      "id": "snibe-2025-p169-table0-row1-v3",
+      "report_id": "snibe-2025",
+      "company": "新产业",
+      "report_period": "2025",
+      "pdf_page": 169,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "local_pdf": "/pdf/snibe-2025#page=169",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=169",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "source_id": "S4",
+      "content": "本页表格上方未识别到单位，请核对原页\n | 补充资料 | 本期金额 |  |  | 上期金额 | \n | 净利润 | 1,620,252,203.02 |  | 1,828,456,618.27 |  |",
+      "context_pages": [
+        169
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "chunk_id": "snibe-2025-p8-table1-row5-v3",
+      "company": "新产业",
+      "pdf_page": 8,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "snibe-2025-p88-v2-10412",
+      "company": "新产业",
+      "pdf_page": 88,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "snibe-2025-p9-v2-09855",
+      "company": "新产业",
+      "pdf_page": 9,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "snibe-2025-p26-v2-09982",
+      "company": "新产业",
+      "pdf_page": 26,
+      "reason": "表格结构尚未可靠还原，未交给模型作为数字依据"
+    },
+    {
+      "chunk_id": "snibe-2025-p169-table0-row18-v3",
+      "company": "新产业",
+      "pdf_page": 169,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "snibe-2025-p8-table1-row6-v3",
+      "company": "新产业",
+      "pdf_page": 8,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "snibe-2025-p88-v2-10418",
+      "company": "新产业",
+      "pdf_page": 88,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "snibe-2025-p88-v2-10417",
+      "company": "新产业",
+      "pdf_page": 88,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "snibe-2025-p9-v2-09854",
+      "company": "新产业",
+      "pdf_page": 9,
+      "reason": "表格缺少可靠表头"
+    },
+    {
+      "chunk_id": "snibe-2025-p26-v2-09983",
+      "company": "新产业",
+      "pdf_page": 26,
+      "reason": "表格结构尚未可靠还原，未交给模型作为数字依据"
+    },
+    {
+      "chunk_id": "snibe-2025-p26-v2-09984",
+      "company": "新产业",
+      "pdf_page": 26,
+      "reason": "表格结构尚未可靠还原，未交给模型作为数字依据"
+    },
+    {
+      "chunk_id": "snibe-2025-p169-table0-row24-v3",
+      "company": "新产业",
+      "pdf_page": 169,
+      "reason": "表格缺少可靠表头"
+    }
+  ],
+  "coverage": {
+    "requested": [
+      "新产业"
+    ],
+    "included": [
+      "新产业"
+    ],
+    "missing": []
+  },
+  "context_characters": 2198,
+  "notice": "这些是候选依据，未证明能回答问题；有引用也不代表事实判断正确。"
+}

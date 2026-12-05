@@ -1,0 +1,1102 @@
+{
+  "query": "新产业2025年经营活动产生的现金流量净额和归属于上市公司股东的净利润分别是多少元？前者除以后者的比值是多少（保留两位小数）？请写出计算和出处。",
+  "mode": "hybrid",
+  "company_filter": "新产业",
+  "company_coverage": {
+    "requested": [
+      "新产业"
+    ],
+    "returned": [
+      "新产业"
+    ],
+    "balanced": false
+  },
+  "query_plan": {
+    "keywords": [
+      "经营活动产生的现金流量净额",
+      "归属于",
+      "上市公司",
+      "股东",
+      "净利润",
+      "分别",
+      "元",
+      "前者",
+      "除以",
+      "后者",
+      "比值",
+      "保留",
+      "两位",
+      "小数",
+      "写出",
+      "计算",
+      "出处",
+      "归母净利润"
+    ],
+    "financial_terms": [
+      "归母净利润",
+      "净利润",
+      "经营活动产生的现金流量净额"
+    ],
+    "explanations": [],
+    "intent": "amount",
+    "requested_scope": "unspecified",
+    "unknown_scope_retained": false
+  },
+  "notice": "混合检索按公司和指标逐项找依据，并复查原PDF表格。公司出现或页码命中不等于问题已有完整答案。",
+  "results": [
+    {
+      "id": "snibe-2025-p8-recovered-t1-r2",
+      "report_id": "snibe-2025",
+      "company": "新产业",
+      "report_period": "2025",
+      "pdf_page": 8,
+      "section": "原PDF页面复查",
+      "scope": "未指定口径",
+      "kind": "recovered_table_row",
+      "text": "行标签单位：（元）\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n归属于上市公司股东的净利润（元） | 1,620,252,203.02 | 1,828,456,618.27 | -11.39% | 1,653,653,244.98",
+      "row_label": "归属于上市公司股东的净利润（元）",
+      "table_header": " | 2025年 | 2024年 | 本年比上年增减 | 2023年",
+      "table_id": 1,
+      "row_index": 2,
+      "row_indices": [
+        2
+      ],
+      "header_present": true,
+      "unit": "行标签单位：（元）",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "2025年",
+              "2024年",
+              "本年比上年增减",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "归属于上市公司股东的净利润（元）",
+              "1,620,252,203.02",
+              "1,828,456,618.27",
+              "-11.39%",
+              "1,653,653,244.98"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "行标签单位：（元）",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 8,
+            "local_pdf": "/pdf/snibe-2025#page=8"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "2025年",
+                "2024年",
+                "本年比上年增减",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "归属于上市公司股东的净利润（元）",
+                "1,620,252,203.02",
+                "1,828,456,618.27",
+                "-11.39%",
+                "1,653,653,244.98"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "行标签单位：（元）",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 8,
+              "local_pdf": "/pdf/snibe-2025#page=8"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/snibe-2025#page=8",
+      "preview": "/preview/snibe-2025/8.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=8",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "snibe-2025-p88-recovered-t0-r9",
+      "report_id": "snibe-2025",
+      "company": "新产业",
+      "report_period": "2025",
+      "pdf_page": 88,
+      "section": "原PDF页面复查",
+      "scope": "合并报表",
+      "kind": "recovered_table_row",
+      "text": "5、合并现金流量表\n单位：元\n项目 | 2025年度 | 2024年度\n经营活动产生的现金流量净额 | 1,522,397,398.33 | 1,356,439,053.53",
+      "row_label": "经营活动产生的现金流量净额",
+      "table_header": "项目 | 2025年度 | 2024年度",
+      "table_id": 0,
+      "row_index": 9,
+      "row_indices": [
+        9
+      ],
+      "header_present": true,
+      "unit": "单位：元",
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "项目",
+              "2025年度",
+              "2024年度"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "经营活动产生的现金流量净额",
+              "1,522,397,398.33",
+              "1,356,439,053.53"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "单位：元",
+        "title": "5、合并现金流量表",
+        "context_sources": [
+          {
+            "pdf_page": 87,
+            "local_pdf": "/pdf/snibe-2025#page=87"
+          },
+          {
+            "pdf_page": 88,
+            "local_pdf": "/pdf/snibe-2025#page=88"
+          }
+        ]
+      },
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "项目",
+                "2025年度",
+                "2024年度"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "经营活动产生的现金流量净额",
+                "1,522,397,398.33",
+                "1,356,439,053.53"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "单位：元",
+          "title": "5、合并现金流量表",
+          "context_sources": [
+            {
+              "pdf_page": 87,
+              "local_pdf": "/pdf/snibe-2025#page=87"
+            },
+            {
+              "pdf_page": 88,
+              "local_pdf": "/pdf/snibe-2025#page=88"
+            }
+          ]
+        }
+      ],
+      "local_pdf": "/pdf/snibe-2025#page=88",
+      "preview": "/preview/snibe-2025/88.png",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=88",
+      "verification": "按原PDF几何结构自动复查，仍需核对原页",
+      "recovery_method": "PDF单元格边界：排除大面积填充背景，保留细线及真实边框",
+      "bm25_rank": null,
+      "vector_rank": null,
+      "score": 0,
+      "related_fragments": []
+    },
+    {
+      "id": "snibe-2025-p9-v2-09855",
+      "report_id": "snibe-2025",
+      "company": "新产业",
+      "report_period": "2025",
+      "pdf_page": 9,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n| 经营活动产生的现金流量净额 |  | 18,542,685.84 | 442,913,803.27 | 602,754,166.36 | 458,186,742.86",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=9",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 0,
+      "row_index": 4,
+      "row_indices": [
+        4
+      ],
+      "row_label": "",
+      "table_header": "续表或无明确表头（列含义需查看原页）",
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "header_present": false,
+      "score": 0.02967032967032967,
+      "bm25_rank": 10,
+      "vector_rank": 5,
+      "local_pdf": "/pdf/snibe-2025#page=9",
+      "evidence_tier": 0,
+      "focus_terms": [
+        "归母净利润",
+        "经营活动产生的现金流量净额"
+      ],
+      "preview": "/preview/snibe-2025/9.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "经营活动产生的现金流量净额",
+                "",
+                "18,542,685.84",
+                "442,913,803.27",
+                "602,754,166.36",
+                "458,186,742.86"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "益的净利润",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "经营活动产生的现金流量净额",
+              "",
+              "18,542,685.84",
+              "442,913,803.27",
+              "602,754,166.36",
+              "458,186,742.86"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "益的净利润",
+        "context_sources": []
+      },
+      "related_fragments": [
+        {
+          "id": "snibe-2025-p9-v2-09854",
+          "report_id": "snibe-2025",
+          "company": "新产业",
+          "report_period": "2025",
+          "pdf_page": 9,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n|  |  | 第一季度 | 第二季度 | 第三季度 | 第四季度\n| 归属于上市公司股东的净利润 |  | 437,511,949.25 | 333,560,585.94 | 433,730,087.18 | 415,449,580.65\n| 归属于上市公司股东的扣除非经常性损 |  | 416,658,655.65 | 309,150,940.16 | 409,788,818.09 | 428,018,295.54\n| 益的净利润 |  |  |  |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=9",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 0,
+          "row_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "row_label": " |  |  | ",
+          "table_header": "续表或无明确表头（列含义需查看原页）",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": false,
+          "local_pdf": "/pdf/snibe-2025#page=9",
+          "bm25_rank": 3,
+          "vector_rank": 36,
+          "focus_terms": [
+            "归母净利润",
+            "经营活动产生的现金流量净额"
+          ],
+          "preview": "/preview/snibe-2025/9.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "",
+                    "",
+                    "第一季度",
+                    "第二季度",
+                    "第三季度",
+                    "第四季度"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "归属于上市公司股东的净利润",
+                    "",
+                    "437,511,949.25",
+                    "333,560,585.94",
+                    "433,730,087.18",
+                    "415,449,580.65"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "归属于上市公司股东的扣除非经常性损",
+                    "",
+                    "416,658,655.65",
+                    "309,150,940.16",
+                    "409,788,818.09",
+                    "428,018,295.54"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "",
+                  "",
+                  "第一季度",
+                  "第二季度",
+                  "第三季度",
+                  "第四季度"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "归属于上市公司股东的净利润",
+                  "",
+                  "437,511,949.25",
+                  "333,560,585.94",
+                  "433,730,087.18",
+                  "415,449,580.65"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "归属于上市公司股东的扣除非经常性损",
+                  "",
+                  "416,658,655.65",
+                  "309,150,940.16",
+                  "409,788,818.09",
+                  "428,018,295.54"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "",
+            "context_sources": []
+          }
+        },
+        {
+          "id": "snibe-2025-p9-v2-09852",
+          "report_id": "snibe-2025",
+          "company": "新产业",
+          "report_period": "2025",
+          "pdf_page": 9,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "paragraph",
+          "text": "上述财务指标或其加总数是否与公司已披露季度报告、半年度报告相关财务指标存在重大差异□是 否\n七、境内外会计准则下会计数据差异\n1、同时按照国际会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况\n□适用 不适用公司报告期不存在按照国际会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况。\n2、同时按照境外会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况\n□适用 不适用公司报告期不存在按照境外会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况。\n八、非经常性损益项目及金额",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=9",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/snibe-2025#page=9",
+          "bm25_rank": 21,
+          "vector_rank": 148,
+          "focus_terms": [
+            "归母净利润",
+            "经营活动产生的现金流量净额"
+          ],
+          "preview": "/preview/snibe-2025/9.png"
+        }
+      ]
+    },
+    {
+      "id": "snibe-2025-p26-v2-09982",
+      "report_id": "snibe-2025",
+      "company": "新产业",
+      "report_period": "2025",
+      "pdf_page": 26,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "kind": "source_table_image",
+      "text": " | 项目 |  |  | 2025年 |  |  | 2024年 |  |  | 同比增减 | ；单位：元\n| 经营活动现金流入小计 |  | 4,770,907,939.92 |  |  | 4,347,982,121.39 |  |  | 9.73% |  |\n| 经营活动现金流出小计 |  | 3,248,510,541.59 |  |  | 2,991,543,067.86 |  |  | 8.59% |  |\n| 经营活动产生的现金流量净额 |  | 1,522,397,398.33 |  |  | 1,356,439,053.53 |  |  | 12.23% |  |",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=26",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 2,
+      "row_index": 1,
+      "row_indices": [
+        1,
+        2,
+        3
+      ],
+      "row_label": " |  | ",
+      "table_header": " | 项目 |  |  | 2025年 |  |  | 2024年 |  |  | 同比增减 | ",
+      "unit": "单位：元",
+      "header_present": true,
+      "score": 0.029513888888888888,
+      "bm25_rank": 12,
+      "vector_rank": 4,
+      "local_pdf": "/pdf/snibe-2025#page=26",
+      "evidence_tier": 0,
+      "focus_terms": [
+        "归母净利润",
+        "经营活动产生的现金流量净额"
+      ],
+      "preview": "/preview/snibe-2025/26.png",
+      "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+      "display_tables": [],
+      "display_table": null,
+      "related_fragments": [
+        {
+          "id": "snibe-2025-p26-v2-09983",
+          "report_id": "snibe-2025",
+          "company": "新产业",
+          "report_period": "2025",
+          "pdf_page": 26,
+          "section": "第三节 管理层讨论与分析",
+          "scope": "未指定口径",
+          "kind": "source_table_image",
+          "text": " | 项目 |  |  | 2025年 |  |  | 2024年 |  |  | 同比增减 | ；单位：元\n| 投资活动现金流入小计 |  | 2,558,603,914.32 |  |  | 6,571,608,792.64 |  |  | -61.07% |  |\n| 投资活动现金流出小计 |  | 2,972,003,805.01 |  |  | 7,276,761,444.05 |  |  | -59.16% |  |\n| 投资活动产生的现金流量净额 |  | -413,399,890.69 |  |  | -705,152,651.41 |  |  | -41.37% |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=26",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 2,
+          "row_index": 4,
+          "row_indices": [
+            4,
+            5,
+            6
+          ],
+          "row_label": " |  | ",
+          "table_header": " | 项目 |  |  | 2025年 |  |  | 2024年 |  |  | 同比增减 | ",
+          "unit": "单位：元",
+          "header_present": true,
+          "local_pdf": "/pdf/snibe-2025#page=26",
+          "bm25_rank": 715,
+          "vector_rank": 8,
+          "focus_terms": [
+            "归母净利润",
+            "经营活动产生的现金流量净额"
+          ],
+          "preview": "/preview/snibe-2025/26.png",
+          "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+          "display_tables": [],
+          "display_table": null
+        },
+        {
+          "id": "snibe-2025-p26-v2-09984",
+          "report_id": "snibe-2025",
+          "company": "新产业",
+          "report_period": "2025",
+          "pdf_page": 26,
+          "section": "第三节 管理层讨论与分析",
+          "scope": "未指定口径",
+          "kind": "source_table_image",
+          "text": " | 项目 |  |  | 2025年 |  |  | 2024年 |  |  | 同比增减 | ；单位：元\n| 筹资活动现金流入小计 |  | 1,000,000.00 |  |  | 1,000,000.00 |  |  |  |  |\n| 筹资活动现金流出小计 |  | 1,027,435,575.97 |  |  | 791,202,496.06 |  |  | 29.86% |  |\n| 筹资活动产生的现金流量净额 |  | -1,026,435,575.97 |  |  | -790,202,496.06 |  |  | 29.90% |  |",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=26",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 2,
+          "row_index": 7,
+          "row_indices": [
+            7,
+            8,
+            9
+          ],
+          "row_label": " |  | ",
+          "table_header": " | 项目 |  |  | 2025年 |  |  | 2024年 |  |  | 同比增减 | ",
+          "unit": "单位：元",
+          "header_present": true,
+          "local_pdf": "/pdf/snibe-2025#page=26",
+          "bm25_rank": 677,
+          "vector_rank": 10,
+          "focus_terms": [
+            "归母净利润",
+            "经营活动产生的现金流量净额"
+          ],
+          "preview": "/preview/snibe-2025/26.png",
+          "structure_warning": "表格列边界识别不稳定，请对照原页，未展示可能错位的数字列",
+          "display_tables": [],
+          "display_table": null
+        }
+      ]
+    },
+    {
+      "id": "snibe-2025-p169-table0-row18-v3",
+      "report_id": "snibe-2025",
+      "company": "新产业",
+      "report_period": "2025",
+      "pdf_page": 169,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "其他\n续表表头未确认\n本页表格上方未识别到单位，请核对原页\n | 经营活动产生的现金流量净额 | 1,522,397,398.33 |  | 1,356,439,053.53 |  | ",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=169",
+      "verification": "自动关联原文表头，待核对原PDF",
+      "table_id": 0,
+      "row_index": 18,
+      "row_indices": [
+        18
+      ],
+      "row_label": "",
+      "table_header": "续表表头未确认",
+      "header_present": false,
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "context_pages": [
+        169
+      ],
+      "score": 0.029418126757516764,
+      "bm25_rank": 9,
+      "vector_rank": 7,
+      "local_pdf": "/pdf/snibe-2025#page=169",
+      "evidence_tier": 0,
+      "focus_terms": [
+        "归母净利润",
+        "经营活动产生的现金流量净额"
+      ],
+      "preview": "/preview/snibe-2025/169.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "经营活动产生的现金流量净额",
+                "1,522,397,398.33",
+                "",
+                "1,356,439,053.53",
+                "",
+                ""
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "其他",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "经营活动产生的现金流量净额",
+              "1,522,397,398.33",
+              "",
+              "1,356,439,053.53",
+              "",
+              ""
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "其他",
+        "context_sources": []
+      },
+      "related_fragments": [
+        {
+          "id": "snibe-2025-p169-table0-row1-v3",
+          "report_id": "snibe-2025",
+          "company": "新产业",
+          "report_period": "2025",
+          "pdf_page": 169,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": " | 补充资料 | 本期金额 |  |  | 上期金额 | \n本页表格上方未识别到单位，请核对原页\n | 净利润 | 1,620,252,203.02 |  | 1,828,456,618.27 |  | ",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=169",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 0,
+          "row_index": 1,
+          "row_indices": [
+            1
+          ],
+          "row_label": "",
+          "table_header": " | 补充资料 | 本期金额 |  |  | 上期金额 | ",
+          "header_present": true,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "context_pages": [
+            169
+          ],
+          "local_pdf": "/pdf/snibe-2025#page=169",
+          "bm25_rank": 18,
+          "vector_rank": 26,
+          "focus_terms": [
+            "归母净利润",
+            "经营活动产生的现金流量净额"
+          ],
+          "preview": "/preview/snibe-2025/169.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "补充资料",
+                    "本期金额",
+                    "",
+                    "",
+                    "上期金额",
+                    ""
+                  ],
+                  "matched": false,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "",
+                    "净利润",
+                    "1,620,252,203.02",
+                    "",
+                    "1,828,456,618.27",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": true,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "",
+              "context_sources": [
+                {
+                  "pdf_page": 169,
+                  "local_pdf": "/pdf/snibe-2025#page=169"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "补充资料",
+                  "本期金额",
+                  "",
+                  "",
+                  "上期金额",
+                  ""
+                ],
+                "matched": false,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "",
+                  "净利润",
+                  "1,620,252,203.02",
+                  "",
+                  "1,828,456,618.27",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": true,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "",
+            "context_sources": [
+              {
+                "pdf_page": 169,
+                "local_pdf": "/pdf/snibe-2025#page=169"
+              }
+            ]
+          }
+        },
+        {
+          "id": "snibe-2025-p169-table0-row24-v3",
+          "report_id": "snibe-2025",
+          "company": "新产业",
+          "report_period": "2025",
+          "pdf_page": 169,
+          "section": "第八节 财务报告",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "3．现金及现金等价物净变动情况：\n续表表头未确认\n本页表格上方未识别到单位，请核对原页\n | 现金的期末余额 | 996,027,892.50 |  | 919,531,675.84 |  | ",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=169",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 0,
+          "row_index": 24,
+          "row_indices": [
+            24
+          ],
+          "row_label": "",
+          "table_header": "续表表头未确认",
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "context_pages": [
+            169
+          ],
+          "local_pdf": "/pdf/snibe-2025#page=169",
+          "bm25_rank": 1421,
+          "vector_rank": 29,
+          "focus_terms": [
+            "归母净利润",
+            "经营活动产生的现金流量净额"
+          ],
+          "preview": "/preview/snibe-2025/169.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "现金的期末余额",
+                    "996,027,892.50",
+                    "",
+                    "919,531,675.84",
+                    "",
+                    ""
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "3．现金及现金等价物净变动情况：",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "现金的期末余额",
+                  "996,027,892.50",
+                  "",
+                  "919,531,675.84",
+                  "",
+                  ""
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "3．现金及现金等价物净变动情况：",
+            "context_sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "snibe-2025-p163-v2-10933",
+      "report_id": "snibe-2025",
+      "company": "新产业",
+      "report_period": "2025",
+      "pdf_page": 163,
+      "section": "第八节 财务报告",
+      "scope": "未指定口径",
+      "kind": "paragraph",
+      "text": "38、营业收入和营业成本\n单位：元公司报告期内经审计利润总额、净利润、扣除非经常性损益后的净利润三者孰低为负值□是 否营业收入、营业成本的分解信息：\n单位：元\n39、税金及附加\n单位：元\n40、管理费用\n单位：元",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=163",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.026153846153846153,
+      "bm25_rank": 15,
+      "vector_rank": 18,
+      "local_pdf": "/pdf/snibe-2025#page=163",
+      "evidence_tier": 0,
+      "focus_terms": [
+        "归母净利润",
+        "经营活动产生的现金流量净额"
+      ],
+      "preview": "/preview/snibe-2025/163.png",
+      "related_fragments": []
+    }
+  ],
+  "retrieval_audit": {
+    "strategy": "按公司、指标与报表口径分别召回，再复查原PDF表格",
+    "searches": [
+      {
+        "company": "新产业",
+        "metric": "归母净利润",
+        "scope": "unspecified",
+        "query": "新产业 2025  归母净利润 金额是多少",
+        "candidate_pages": [
+          17,
+          8,
+          85,
+          9,
+          162,
+          42
+        ],
+        "selected_chunk_ids": [
+          "snibe-2025-p8-recovered-t1-r2"
+        ]
+      },
+      {
+        "company": "新产业",
+        "metric": "经营活动产生的现金流量净额",
+        "scope": "unspecified",
+        "query": "新产业 2025  经营活动产生的现金流量净额 金额是多少",
+        "candidate_pages": [
+          88,
+          26,
+          169,
+          9,
+          8,
+          89
+        ],
+        "selected_chunk_ids": [
+          "snibe-2025-p88-recovered-t0-r9"
+        ]
+      }
+    ],
+    "missing_evidence": [],
+    "original_primary_pages": [
+      {
+        "report_id": "snibe-2025",
+        "pdf_page": 8
+      },
+      {
+        "report_id": "snibe-2025",
+        "pdf_page": 88
+      },
+      {
+        "report_id": "snibe-2025",
+        "pdf_page": 9
+      },
+      {
+        "report_id": "snibe-2025",
+        "pdf_page": 26
+      },
+      {
+        "report_id": "snibe-2025",
+        "pdf_page": 169
+      },
+      {
+        "report_id": "snibe-2025",
+        "pdf_page": 163
+      }
+    ]
+  },
+  "answer": {
+    "status": "answered",
+    "claims": [
+      {
+        "text": "新产业2025年经营活动产生的现金流量净额为1,522,397,398.33元，出处为2025年年报第88页《合并现金流量表》。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S2",
+            "quote": "5、合并现金流量表\n单位：元\n项目 | 2025年度 | 2024年度\n经营活动产生的现金流量净额 | 1,522,397,398.33 | 1,356,439,053.53"
+          }
+        ]
+      },
+      {
+        "text": "新产业2025年归属于上市公司股东的净利润为1,620,252,203.02元，出处为2025年年报第8页。",
+        "kind": "reported",
+        "support": [
+          {
+            "source_id": "S1",
+            "quote": " | 2025年 | 2024年 | 本年比上年增减 | 2023年\n归属于上市公司股东的净利润（元） | 1,620,252,203.02 | 1,828,456,618.27 | -11.39% | 1,653,653,244.98"
+          }
+        ]
+      },
+      {
+        "text": "经营活动产生的现金流量净额 ÷ 归属于上市公司股东的净利润 = 1,522,397,398.33元 ÷ 1,620,252,203.02元 ≈ 0.94（无单位，保留两位小数）。",
+        "kind": "calculation",
+        "support": [
+          {
+            "source_id": "S2",
+            "quote": "单位：元\n项目 | 2025年度 | 2024年度\n经营活动产生的现金流量净额 | 1,522,397,398.33 | 1,356,439,053.53"
+          },
+          {
+            "source_id": "S1",
+            "quote": " | 2025年 | 2024年 | 本年比上年增减 | 2023年\n归属于上市公司股东的净利润（元） | 1,620,252,203.02 | 1,828,456,618.27 | -11.39% | 1,653,653,244.98"
+          }
+        ]
+      }
+    ],
+    "gaps": [],
+    "sources": [
+      {
+        "id": "snibe-2025-p8-recovered-t1-r2",
+        "report_id": "snibe-2025",
+        "company": "新产业",
+        "report_period": "2025",
+        "pdf_page": 8,
+        "section": "原PDF页面复查",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/snibe-2025#page=8",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=8",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S1",
+        "content": "行标签单位：（元）\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n归属于上市公司股东的净利润（元） | 1,620,252,203.02 | 1,828,456,618.27 | -11.39% | 1,653,653,244.98",
+        "context_pages": [
+          8
+        ]
+      },
+      {
+        "id": "snibe-2025-p88-recovered-t0-r9",
+        "report_id": "snibe-2025",
+        "company": "新产业",
+        "report_period": "2025",
+        "pdf_page": 88,
+        "section": "原PDF页面复查",
+        "scope": "合并报表",
+        "local_pdf": "/pdf/snibe-2025#page=88",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=88",
+        "verification": "按原PDF几何结构自动复查，仍需核对原页",
+        "source_id": "S2",
+        "content": "5、合并现金流量表\n单位：元\n项目 | 2025年度 | 2024年度\n经营活动产生的现金流量净额 | 1,522,397,398.33 | 1,356,439,053.53",
+        "context_pages": [
+          87,
+          88
+        ]
+      },
+      {
+        "id": "snibe-2025-p163-v2-10933",
+        "report_id": "snibe-2025",
+        "company": "新产业",
+        "report_period": "2025",
+        "pdf_page": 163,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/snibe-2025#page=163",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=163",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S3",
+        "content": "38、营业收入和营业成本\n单位：元公司报告期内经审计利润总额、净利润、扣除非经常性损益后的净利润三者孰低为负值□是 否营业收入、营业成本的分解信息：\n单位：元\n39、税金及附加\n单位：元\n40、管理费用\n单位：元",
+        "context_pages": []
+      },
+      {
+        "id": "snibe-2025-p9-v2-09852",
+        "report_id": "snibe-2025",
+        "company": "新产业",
+        "report_period": "2025",
+        "pdf_page": 9,
+        "section": "第二节 公司简介和主要财务指标",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/snibe-2025#page=9",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=9",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S4",
+        "content": "上述财务指标或其加总数是否与公司已披露季度报告、半年度报告相关财务指标存在重大差异□是 否\n七、境内外会计准则下会计数据差异\n1、同时按照国际会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况\n□适用 不适用公司报告期不存在按照国际会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况。\n2、同时按照境外会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况\n□适用 不适用公司报告期不存在按照境外会计准则与按照中国会计准则披露的财务报告中净利润和净资产差异情况。\n八、非经常性损益项目及金额",
+        "context_pages": []
+      },
+      {
+        "id": "snibe-2025-p169-table0-row1-v3",
+        "report_id": "snibe-2025",
+        "company": "新产业",
+        "report_period": "2025",
+        "pdf_page": 169,
+        "section": "第八节 财务报告",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/snibe-2025#page=169",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208420.PDF#page=169",
+        "verification": "自动关联原文表头，待核对原PDF",
+        "source_id": "S5",
+        "content": "本页表格上方未识别到单位，请核对原页\n | 补充资料 | 本期金额 |  |  | 上期金额 | \n | 净利润 | 1,620,252,203.02 |  | 1,828,456,618.27 |  |",
+        "context_pages": [
+          169
+        ]
+      }
+    ],
+    "coverage": {
+      "requested": [
+        "新产业"
+      ],
+      "included": [
+        "新产业"
+      ],
+      "missing": []
+    },
+    "excluded_count": 7,
+    "run_id": "20261204T152619Z-b1bec7db",
+    "model": "gpt-6.2-sol",
+    "usage": {
+      "input_tokens": 2238,
+      "input_tokens_details": {
+        "cache_write_tokens": 2235,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2235
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 575,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2813
+    },
+    "api_called": true,
+    "notice": "已检查引用编号和引文能否回到原文；尚未人工核验答案的含义、数字及计算。"
+  }
+}

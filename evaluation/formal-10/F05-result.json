@@ -1,0 +1,1225 @@
+{
+  "query": "迈瑞医疗2025年合并口径和母公司口径的经营活动产生的现金流量净额分别是多少元？合并口径比母公司口径高多少亿元（保留两位小数）？请注明各自出处，不要混用报表口径。",
+  "mode": "hybrid",
+  "company_filter": "迈瑞医疗",
+  "company_coverage": {
+    "requested": [
+      "迈瑞医疗"
+    ],
+    "returned": [
+      "迈瑞医疗"
+    ],
+    "balanced": false
+  },
+  "query_plan": {
+    "keywords": [
+      "合并",
+      "口径",
+      "母公司",
+      "经营活动产生的现金流量净额",
+      "分别",
+      "元",
+      "高",
+      "亿元",
+      "保留",
+      "两位",
+      "小数",
+      "注明",
+      "各自",
+      "出处",
+      "不要",
+      "混用",
+      "报表"
+    ],
+    "financial_terms": [
+      "经营活动产生的现金流量净额"
+    ],
+    "explanations": [],
+    "intent": "amount",
+    "requested_scope": "both",
+    "unknown_scope_retained": false
+  },
+  "notice": "这是相关原文，不是生成答案。分数不是正确概率；资料不相关时请勿据此作答。",
+  "results": [
+    {
+      "id": "mindray-2025-p20-02664",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 20,
+      "section": "第二节 公司简介和主要财务指标 / 主要会计数据",
+      "kind": "verified_table_row",
+      "text": "经营活动产生的现金流量净额（元）；金额单位：人民币元；2025年：10,144,968,535.00；2024年：12,432,041,281.00；本年比上年增减：-18.40%；2023年：11,062,025,295.00",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+      "verification": "该表格行、年份、单位已对照原PDF核验",
+      "table_id": 2,
+      "row_index": 4,
+      "row_indices": [
+        4
+      ],
+      "row_label": "经营活动产生的现金流量净额（元）",
+      "header_present": true,
+      "unit": "人民币元",
+      "scope": "主要财务指标",
+      "score": 0.032018442622950824,
+      "bm25_rank": 4,
+      "vector_rank": 1,
+      "local_pdf": "/pdf/mindray-2025#page=20",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [
+        {
+          "id": "mindray-2025-p20-v2-01853",
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 20,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": " | 2025年 | 2024年 | 本年比上年增减 | 2023年；本页表格上方未识别到单位，请核对原页\n经营活动产生的现金流量净额（元） | 10,144,968,535.00 | 12,432,041,281.00 | -18.40% | 11,062,025,295.00\n基本每股收益（元/ | 6.7147 | 9.6356 | -30.31% | 9.5586",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 2,
+          "row_index": 4,
+          "row_indices": [
+            4,
+            5
+          ],
+          "row_label": "经营活动产生的现金流量净额（元） | 基本每股收益（元/",
+          "table_header": " | 2025年 | 2024年 | 本年比上年增减 | 2023年",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": true,
+          "local_pdf": "/pdf/mindray-2025#page=20",
+          "bm25_rank": 5,
+          "vector_rank": 4,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/mindray-2025/20.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "2025年",
+                    "2024年",
+                    "本年比上年增减",
+                    "2023年"
+                  ],
+                  "matched": false,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "经营活动产生的现金流量净额（元）",
+                    "10,144,968,535.00",
+                    "12,432,041,281.00",
+                    "-18.40%",
+                    "11,062,025,295.00"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": true,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "",
+              "context_sources": [
+                {
+                  "pdf_page": 20,
+                  "local_pdf": "/pdf/mindray-2025#page=20"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "2025年",
+                  "2024年",
+                  "本年比上年增减",
+                  "2023年"
+                ],
+                "matched": false,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "经营活动产生的现金流量净额（元）",
+                  "10,144,968,535.00",
+                  "12,432,041,281.00",
+                  "-18.40%",
+                  "11,062,025,295.00"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": true,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "",
+            "context_sources": [
+              {
+                "pdf_page": 20,
+                "local_pdf": "/pdf/mindray-2025#page=20"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mindray-2025-p20-02662",
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 20,
+          "section": "第二节 公司简介和主要财务指标 / 主要会计数据",
+          "kind": "verified_table_row",
+          "text": "归属于上市公司股东的净利润（元）；金额单位：人民币元；2025年：8,135,775,409.00；2024年：11,668,487,164.00；本年比上年增减：-30.28%；2023年：11,582,226,085.00",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+          "verification": "该表格行、年份、单位已对照原PDF核验",
+          "table_id": 2,
+          "row_index": 2,
+          "row_indices": [
+            2
+          ],
+          "row_label": "归属于上市公司股东的净利润（元）",
+          "header_present": true,
+          "unit": "人民币元",
+          "scope": "主要财务指标",
+          "local_pdf": "/pdf/mindray-2025#page=20",
+          "bm25_rank": 240,
+          "vector_rank": 22,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/mindray-2025/20.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "2025年",
+                    "2024年",
+                    "本年比上年增减",
+                    "2023年"
+                  ],
+                  "matched": false,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "归属于上市公司股东的净利润（元）",
+                    "8,135,775,409.00",
+                    "11,668,487,164.00",
+                    "-30.28%",
+                    "11,582,226,085.00"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": true,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "",
+              "context_sources": [
+                {
+                  "pdf_page": 20,
+                  "local_pdf": "/pdf/mindray-2025#page=20"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "2025年",
+                  "2024年",
+                  "本年比上年增减",
+                  "2023年"
+                ],
+                "matched": false,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "归属于上市公司股东的净利润（元）",
+                  "8,135,775,409.00",
+                  "11,668,487,164.00",
+                  "-30.28%",
+                  "11,582,226,085.00"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": true,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "",
+            "context_sources": [
+              {
+                "pdf_page": 20,
+                "local_pdf": "/pdf/mindray-2025#page=20"
+              }
+            ]
+          }
+        }
+      ],
+      "preview": "/preview/mindray-2025/20.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "",
+                "2025年",
+                "2024年",
+                "本年比上年增减",
+                "2023年"
+              ],
+              "matched": false,
+              "gap_before": false
+            },
+            {
+              "cells": [
+                "经营活动产生的现金流量净额（元）",
+                "10,144,968,535.00",
+                "12,432,041,281.00",
+                "-18.40%",
+                "11,062,025,295.00"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": true,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 20,
+              "local_pdf": "/pdf/mindray-2025#page=20"
+            }
+          ]
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "",
+              "2025年",
+              "2024年",
+              "本年比上年增减",
+              "2023年"
+            ],
+            "matched": false,
+            "gap_before": false
+          },
+          {
+            "cells": [
+              "经营活动产生的现金流量净额（元）",
+              "10,144,968,535.00",
+              "12,432,041,281.00",
+              "-18.40%",
+              "11,062,025,295.00"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": true,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 20,
+            "local_pdf": "/pdf/mindray-2025#page=20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mindray-2025-p113-v2-02307",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 113,
+      "section": "第三节 管理层讨论与分析",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n经营活动现金流入小计 | 38,829,326,170.00 | 41,948,842,164.00 | -7.44%\n经营活动现金流出小计 | 28,684,357,635.00 | 29,516,800,883.00 | -2.82%\n经营活动产生的现金流量净额 | 10,144,968,535.00 | 12,432,041,281.00 | -18.40%\n投资活动现金流入小计 | 4,285,136,243.00 | 1,501,543,288.00 | 185.38%",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=113",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 0,
+      "row_index": 0,
+      "row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "row_label": "经营活动现金流入小计 | 经营活动现金流出小计 | 经营活动产生的现金流量净额 | 投资活动现金流入小计",
+      "table_header": "续表或无明确表头（列含义需查看原页）",
+      "unit": "本页表格上方未识别到单位，请核对原页",
+      "header_present": false,
+      "score": 0.028381642512077296,
+      "bm25_rank": 9,
+      "vector_rank": 12,
+      "local_pdf": "/pdf/mindray-2025#page=113",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [
+        {
+          "id": "mindray-2025-p113-v2-02309",
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 113,
+          "section": "第三节 管理层讨论与分析",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n筹资活动产生的现金流量净额 | -6,723,683,207.00 | -8,881,713,399.00 | 24.30%\n现金及现金等价物净增加额 | 2,717,178,460.00 | -3,760,693,471.00 | 172.25%",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=113",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 8,
+          "row_indices": [
+            8,
+            9
+          ],
+          "row_label": "筹资活动产生的现金流量净额 | 现金及现金等价物净增加额",
+          "table_header": "续表或无明确表头（列含义需查看原页）",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": false,
+          "local_pdf": "/pdf/mindray-2025#page=113",
+          "bm25_rank": 776,
+          "vector_rank": 11,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/mindray-2025/113.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "筹资活动产生的现金流量净额",
+                    "-6,723,683,207.00",
+                    "-8,881,713,399.00",
+                    "24.30%"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "现金及现金等价物净增加额",
+                    "2,717,178,460.00",
+                    "-3,760,693,471.00",
+                    "172.25%"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "筹资活动产生的现金流量净额",
+                  "-6,723,683,207.00",
+                  "-8,881,713,399.00",
+                  "24.30%"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "现金及现金等价物净增加额",
+                  "2,717,178,460.00",
+                  "-3,760,693,471.00",
+                  "172.25%"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "",
+            "context_sources": []
+          }
+        },
+        {
+          "id": "mindray-2025-p113-v2-02308",
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 113,
+          "section": "第三节 管理层讨论与分析",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "续表或无明确表头（列含义需查看原页）；本页表格上方未识别到单位，请核对原页\n投资活动现金流出小计 | 4,794,531,618.00 | 8,884,754,087.00 | -46.04%\n投资活动产生的现金流量净额 | -509,395,375.00 | -7,383,210,799.00 | 93.10%\n筹资活动现金流入小计 | 135,827,785.00 | 131,722,809.00 | 3.12%\n筹资活动现金流出小计 | 6,859,510,992.00 | 9,013,436,208.00 | -23.90%",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=113",
+          "verification": "自动解析，待核对原PDF",
+          "table_id": 0,
+          "row_index": 4,
+          "row_indices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "row_label": "投资活动现金流出小计 | 投资活动产生的现金流量净额 | 筹资活动现金流入小计 | 筹资活动现金流出小计",
+          "table_header": "续表或无明确表头（列含义需查看原页）",
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "header_present": false,
+          "local_pdf": "/pdf/mindray-2025#page=113",
+          "bm25_rank": 775,
+          "vector_rank": 17,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/mindray-2025/113.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "投资活动现金流出小计",
+                    "4,794,531,618.00",
+                    "8,884,754,087.00",
+                    "-46.04%"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "投资活动产生的现金流量净额",
+                    "-509,395,375.00",
+                    "-7,383,210,799.00",
+                    "93.10%"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "筹资活动现金流入小计",
+                    "135,827,785.00",
+                    "131,722,809.00",
+                    "3.12%"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "筹资活动现金流出小计",
+                    "6,859,510,992.00",
+                    "9,013,436,208.00",
+                    "-23.90%"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "投资活动现金流出小计",
+                  "4,794,531,618.00",
+                  "8,884,754,087.00",
+                  "-46.04%"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "投资活动产生的现金流量净额",
+                  "-509,395,375.00",
+                  "-7,383,210,799.00",
+                  "93.10%"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "筹资活动现金流入小计",
+                  "135,827,785.00",
+                  "131,722,809.00",
+                  "3.12%"
+                ],
+                "matched": true,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "筹资活动现金流出小计",
+                  "6,859,510,992.00",
+                  "9,013,436,208.00",
+                  "-23.90%"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "",
+            "context_sources": []
+          }
+        }
+      ],
+      "preview": "/preview/mindray-2025/113.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "经营活动产生的现金流量净额",
+                "10,144,968,535.00",
+                "12,432,041,281.00",
+                "-18.40%"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "title": "",
+          "context_sources": []
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "经营活动产生的现金流量净额",
+              "10,144,968,535.00",
+              "12,432,041,281.00",
+              "-18.40%"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "本页表格上方未识别到单位，请核对原页",
+        "title": "",
+        "context_sources": []
+      }
+    },
+    {
+      "id": "mindray-2025-p21-v2-01858",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 21,
+      "section": "第二节 公司简介和主要财务指标",
+      "scope": "未指定口径",
+      "kind": "table_row",
+      "text": "续表或无明确表头（列含义需查看原页）；单位：元\n归属于上市公司股东的扣除非经常性损益的净利润 | 2,530,581,109.00 | 2,418,741,994.00 | 2,513,358,438.00 | 605,869,267.00\n经营活动产生的现金流量净额 | 1,494,408,057.00 | 2,427,684,144.00 | 3,350,768,094.00 | 2,872,108,240.00",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=21",
+      "verification": "自动解析，待核对原PDF",
+      "table_id": 1,
+      "row_index": 3,
+      "row_indices": [
+        3,
+        4
+      ],
+      "row_label": "归属于上市公司股东的扣除非经常性损益的净利润 | 经营活动产生的现金流量净额",
+      "table_header": "续表或无明确表头（列含义需查看原页）",
+      "unit": "单位：元",
+      "header_present": false,
+      "score": 0.027526395173453996,
+      "bm25_rank": 8,
+      "vector_rank": 18,
+      "local_pdf": "/pdf/mindray-2025#page=21",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [
+        {
+          "id": "mindray-2025-p21-table0-row2-v3",
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 21,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "股）\n续表表头未确认\n本页表格上方未识别到单位，请核对原页\n加权平均净资产收益率 | 21.58% | 32.58% | 减少11个百分点 | 33.64%",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=21",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 0,
+          "row_index": 2,
+          "row_indices": [
+            2
+          ],
+          "row_label": "加权平均净资产收益率",
+          "table_header": "续表表头未确认",
+          "header_present": false,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "context_pages": [
+            21
+          ],
+          "local_pdf": "/pdf/mindray-2025#page=21",
+          "bm25_rank": 1464,
+          "vector_rank": 35,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/mindray-2025/21.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "加权平均净资产收益率",
+                    "21.58%",
+                    "32.58%",
+                    "减少11个百分点",
+                    "33.64%"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": false,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "股）",
+              "context_sources": []
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "加权平均净资产收益率",
+                  "21.58%",
+                  "32.58%",
+                  "减少11个百分点",
+                  "33.64%"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": false,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "股）",
+            "context_sources": []
+          }
+        },
+        {
+          "id": "mindray-2025-p21-table0-row5-v3",
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 21,
+          "section": "第二节 公司简介和主要财务指标",
+          "scope": "未指定口径",
+          "kind": "table_row",
+          "text": "股）\n | 2025年末 | 2024年末 | 本年末比上年末增减 | 2023年末\n本页表格上方未识别到单位，请核对原页\n归属于上市公司股东的净资产（元） | 38,093,330,471.00 | 35,856,358,850.00 | 6.24% | 33,085,389,686.00",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=21",
+          "verification": "自动关联原文表头，待核对原PDF",
+          "table_id": 0,
+          "row_index": 5,
+          "row_indices": [
+            5
+          ],
+          "row_label": "归属于上市公司股东的净资产（元）",
+          "table_header": " | 2025年末 | 2024年末 | 本年末比上年末增减 | 2023年末",
+          "header_present": true,
+          "unit": "本页表格上方未识别到单位，请核对原页",
+          "context_pages": [
+            21
+          ],
+          "local_pdf": "/pdf/mindray-2025#page=21",
+          "bm25_rank": 290,
+          "vector_rank": 52,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/mindray-2025/21.png",
+          "display_tables": [
+            {
+              "rows": [
+                {
+                  "cells": [
+                    "",
+                    "2025年末",
+                    "2024年末",
+                    "本年末比上年末增减",
+                    "2023年末"
+                  ],
+                  "matched": false,
+                  "gap_before": false
+                },
+                {
+                  "cells": [
+                    "归属于上市公司股东的净资产（元）",
+                    "38,093,330,471.00",
+                    "35,856,358,850.00",
+                    "6.24%",
+                    "33,085,389,686.00"
+                  ],
+                  "matched": true,
+                  "gap_before": false
+                }
+              ],
+              "header_present": true,
+              "unit": "本页表格上方未识别到单位，请核对原页",
+              "title": "股）",
+              "context_sources": [
+                {
+                  "pdf_page": 21,
+                  "local_pdf": "/pdf/mindray-2025#page=21"
+                }
+              ]
+            }
+          ],
+          "display_table": {
+            "rows": [
+              {
+                "cells": [
+                  "",
+                  "2025年末",
+                  "2024年末",
+                  "本年末比上年末增减",
+                  "2023年末"
+                ],
+                "matched": false,
+                "gap_before": false
+              },
+              {
+                "cells": [
+                  "归属于上市公司股东的净资产（元）",
+                  "38,093,330,471.00",
+                  "35,856,358,850.00",
+                  "6.24%",
+                  "33,085,389,686.00"
+                ],
+                "matched": true,
+                "gap_before": false
+              }
+            ],
+            "header_present": true,
+            "unit": "本页表格上方未识别到单位，请核对原页",
+            "title": "股）",
+            "context_sources": [
+              {
+                "pdf_page": 21,
+                "local_pdf": "/pdf/mindray-2025#page=21"
+              }
+            ]
+          }
+        }
+      ],
+      "preview": "/preview/mindray-2025/21.png",
+      "display_tables": [
+        {
+          "rows": [
+            {
+              "cells": [
+                "经营活动产生的现金流量净额",
+                "1,494,408,057.00",
+                "2,427,684,144.00",
+                "3,350,768,094.00",
+                "2,872,108,240.00"
+              ],
+              "matched": true,
+              "gap_before": false
+            }
+          ],
+          "header_present": false,
+          "unit": "单位：元",
+          "title": "",
+          "context_sources": [
+            {
+              "pdf_page": 21,
+              "local_pdf": "/pdf/mindray-2025#page=21"
+            }
+          ]
+        }
+      ],
+      "display_table": {
+        "rows": [
+          {
+            "cells": [
+              "经营活动产生的现金流量净额",
+              "1,494,408,057.00",
+              "2,427,684,144.00",
+              "3,350,768,094.00",
+              "2,872,108,240.00"
+            ],
+            "matched": true,
+            "gap_before": false
+          }
+        ],
+        "header_present": false,
+        "unit": "单位：元",
+        "title": "",
+        "context_sources": [
+          {
+            "pdf_page": 21,
+            "local_pdf": "/pdf/mindray-2025#page=21"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mindray-2025-p222-v2-02750",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 222,
+      "section": "第八节 财务报告",
+      "scope": "单体报表（标题未含合并）",
+      "kind": "source_table_image",
+      "text": "支付给职工以及为职工支付的现金 2,923,502,106 3,001,994,330\n支付的各项税费 1,095,394,314 2,163,094,099\n支付其他与经营活动有关的现金 2,798,440,530 3,303,882,307\n经营活动现金流出小计 21,532,342,998 24,572,587,348\n经营活动产生的现金流量净额 7,088,746,491 6,480,540,231\n二、 投资活动产生的现金流量：\n收回投资收到的现金 - 350,000,000\n取得投资收益收到的现金 5,052,430,000 4,180,232,643",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=222",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.024007908487501763,
+      "bm25_rank": 13,
+      "vector_rank": 37,
+      "local_pdf": "/pdf/mindray-2025#page=222",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [
+        {
+          "id": "mindray-2025-p222-v2-02752",
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 222,
+          "section": "第八节 财务报告",
+          "scope": "单体报表（标题未含合并）",
+          "kind": "paragraph",
+          "text": "投资活动产生的现金流量净额 2,887,351,667 (3,119,223,743)\n后附财务报表附注为本财务报表的组成部分",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=222",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/mindray-2025#page=222",
+          "bm25_rank": 1024,
+          "vector_rank": 7,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/mindray-2025/222.png"
+        },
+        {
+          "id": "mindray-2025-p222-v2-02749",
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 222,
+          "section": "第八节 财务报告",
+          "scope": "单体报表（标题未含合并）",
+          "kind": "source_table_image",
+          "text": "深圳迈瑞生物医疗电子股份有限公司现金流量表2025年度 人民币元\n2025年 2024年\n一、 经营活动产生的现金流量：\n销售商品、提供劳务收到的现金 25,574,794,233 29,865,680,680\n收到的税费返还 445,229,689 540,479,077\n收到其他与经营活动有关的现金 2,601,065,567 646,967,822\n经营活动现金流入小计 28,621,089,489 31,053,127,579\n购买商品、接受劳务支付的现金 14,715,006,048 16,103,616,612",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=222",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/mindray-2025#page=222",
+          "bm25_rank": 328,
+          "vector_rank": 10,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/mindray-2025/222.png"
+        }
+      ],
+      "preview": "/preview/mindray-2025/222.png"
+    },
+    {
+      "id": "mindray-2025-p215-v2-02730",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 215,
+      "section": "第八节 财务报告",
+      "scope": "合并报表／附注",
+      "kind": "source_table_image",
+      "text": "支付给职工以及为职工支付的现金 8,809,386,828 8,118,905,890\n支付的各项税费 3,326,332,481 4,298,552,147\n支付其他与经营活动有关的现金 61 2,820,521,853 2,413,808,971\n经营活动现金流出小计 28,684,357,635 29,516,800,883\n经营活动产生的现金流量净额 62 10,144,968,535 12,432,041,281\n二、 投资活动产生的现金流量：\n收回投资收到的现金 2,565,028,766 1,323,911,149\n取得投资收益收到的现金 7,734,020 5,360,901",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=215",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.02268782544011902,
+      "bm25_rank": 14,
+      "vector_rank": 49,
+      "local_pdf": "/pdf/mindray-2025#page=215",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [
+        {
+          "id": "mindray-2025-p215-v2-02729",
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 215,
+          "section": "第八节 财务报告",
+          "scope": "合并报表／附注",
+          "kind": "source_table_image",
+          "text": "深圳迈瑞生物医疗电子股份有限公司合并现金流量表2025年度 人民币元\n附注五 2025年 2024年\n一、 经营活动产生的现金流量：\n销售商品、提供劳务收到的现金 36,889,267,207 40,142,581,629\n收到的税费返还 939,758,037 1,005,531,131\n收到其他与经营活动有关的现金 61 1,000,300,926 800,729,404\n经营活动现金流入小计 38,829,326,170 41,948,842,164\n购买商品、接受劳务支付的现金 13,728,116,473 14,685,533,875",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=215",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/mindray-2025#page=215",
+          "bm25_rank": 102,
+          "vector_rank": 5,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/mindray-2025/215.png"
+        },
+        {
+          "id": "mindray-2025-p215-v2-02732",
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 215,
+          "section": "第八节 财务报告",
+          "scope": "合并报表／附注",
+          "kind": "paragraph",
+          "text": "投资活动现金流出小计 4,794,531,618 8,884,754,087\n投资活动产生的现金流量净额 (509,395,375) (7,383,210,799)\n后附财务报表附注为本财务报表的组成部分",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=215",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/mindray-2025#page=215",
+          "bm25_rank": 1012,
+          "vector_rank": 13,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/mindray-2025/215.png"
+        }
+      ],
+      "preview": "/preview/mindray-2025/215.png"
+    },
+    {
+      "id": "mindray-2025-p302-v2-03013",
+      "report_id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "report_period": "2025",
+      "pdf_page": 302,
+      "section": "第八节 财务报告",
+      "scope": "合并报表／附注",
+      "kind": "source_table_image",
+      "text": "递延所得税负债减少 (108,240,989) (66,564,226)\n存货的增加 (677,854,855) (782,046,572)\n经营性应收项目的增加 (345,550,084) (347,146,870)\n经营性应付项目的增加 583,905,506 402,206,123\n其他 (177,467,909) (78,852,509)\n经营活动产生的现金流量净额 10,144,968,535 12,432,041,281",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=302",
+      "verification": "自动解析，待核对原PDF",
+      "score": 0.014285714285714285,
+      "bm25_rank": 10,
+      "vector_rank": 202,
+      "local_pdf": "/pdf/mindray-2025#page=302",
+      "evidence_tier": 3,
+      "focus_terms": [
+        "经营活动产生的现金流量净额"
+      ],
+      "related_fragments": [
+        {
+          "id": "mindray-2025-p302-v2-03011",
+          "report_id": "mindray-2025",
+          "company": "迈瑞医疗",
+          "report_period": "2025",
+          "pdf_page": 302,
+          "section": "第八节 财务报告",
+          "scope": "合并报表／附注",
+          "kind": "source_table_image",
+          "text": "深圳迈瑞生物医疗电子股份有限公司财务报表附注（续）2025年度 人民币元\n五、 合并财务报表主要项目注释（续）\n62. 现金流量表补充资料\n（1） 现金流量表补充资料\n将净利润调节为经营活动现金流量：\n2025年 2024年\n净利润 8,451,471,405 11,739,966,642\n加：信用减值损失 196,027,800 299,628,516\n资产减值损失 335,842,079 237,841,474\n固定资产折旧 721,366,312 624,042,336\n使用权资产折旧 146,120,108 129,937,091",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=302",
+          "verification": "自动解析，待核对原PDF",
+          "local_pdf": "/pdf/mindray-2025#page=302",
+          "bm25_rank": 95,
+          "vector_rank": 6,
+          "focus_terms": [
+            "经营活动产生的现金流量净额"
+          ],
+          "related_fragments": [],
+          "preview": "/preview/mindray-2025/302.png"
+        }
+      ],
+      "preview": "/preview/mindray-2025/302.png"
+    }
+  ],
+  "answer": {
+    "status": "insufficient",
+    "claims": [],
+    "gaps": [
+      "合并口径：S1、S2 的主要财务指标表列出了迈瑞医疗2025年经营活动产生的现金流量净额，但未明确标注为合并口径；S6 的合并报表片段仅列示投资活动现金流量，不能据此确认合并口径的经营活动现金流量净额。",
+      "母公司口径：S5 的单体报表片段仅列示投资活动产生的现金流量净额，未提供母公司2025年经营活动产生的现金流量净额。",
+      "两种口径的金额均无法确认，因此不能计算合并口径比母公司口径高多少亿元。"
+    ],
+    "sources": [
+      {
+        "id": "mindray-2025-p20-02664",
+        "report_id": "mindray-2025",
+        "company": "迈瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 20,
+        "section": "第二节 公司简介和主要财务指标 / 主要会计数据",
+        "scope": "主要财务指标",
+        "local_pdf": "/pdf/mindray-2025#page=20",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+        "verification": "该表格行、年份、单位已对照原PDF核验",
+        "source_id": "S1",
+        "content": "本页表格上方未识别到单位，请核对原页\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n经营活动产生的现金流量净额（元） | 10,144,968,535.00 | 12,432,041,281.00 | -18.40% | 11,062,025,295.00",
+        "context_pages": [
+          20
+        ]
+      },
+      {
+        "id": "mindray-2025-p20-v2-01853",
+        "report_id": "mindray-2025",
+        "company": "迈瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 20,
+        "section": "第二节 公司简介和主要财务指标",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/mindray-2025#page=20",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S2",
+        "content": "本页表格上方未识别到单位，请核对原页\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n经营活动产生的现金流量净额（元） | 10,144,968,535.00 | 12,432,041,281.00 | -18.40% | 11,062,025,295.00",
+        "context_pages": [
+          20
+        ]
+      },
+      {
+        "id": "mindray-2025-p20-02662",
+        "report_id": "mindray-2025",
+        "company": "迈瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 20,
+        "section": "第二节 公司简介和主要财务指标 / 主要会计数据",
+        "scope": "主要财务指标",
+        "local_pdf": "/pdf/mindray-2025#page=20",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=20",
+        "verification": "该表格行、年份、单位已对照原PDF核验",
+        "source_id": "S3",
+        "content": "本页表格上方未识别到单位，请核对原页\n | 2025年 | 2024年 | 本年比上年增减 | 2023年\n归属于上市公司股东的净利润（元） | 8,135,775,409.00 | 11,668,487,164.00 | -30.28% | 11,582,226,085.00",
+        "context_pages": [
+          20
+        ]
+      },
+      {
+        "id": "mindray-2025-p21-table0-row5-v3",
+        "report_id": "mindray-2025",
+        "company": "迈瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 21,
+        "section": "第二节 公司简介和主要财务指标",
+        "scope": "未指定口径",
+        "local_pdf": "/pdf/mindray-2025#page=21",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=21",
+        "verification": "自动关联原文表头，待核对原PDF",
+        "source_id": "S4",
+        "content": "股）\n本页表格上方未识别到单位，请核对原页\n | 2025年末 | 2024年末 | 本年末比上年末增减 | 2023年末\n归属于上市公司股东的净资产（元） | 38,093,330,471.00 | 35,856,358,850.00 | 6.24% | 33,085,389,686.00",
+        "context_pages": [
+          21
+        ]
+      },
+      {
+        "id": "mindray-2025-p222-v2-02752",
+        "report_id": "mindray-2025",
+        "company": "迈瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 222,
+        "section": "第八节 财务报告",
+        "scope": "单体报表（标题未含合并）",
+        "local_pdf": "/pdf/mindray-2025#page=222",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=222",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S5",
+        "content": "投资活动产生的现金流量净额 2,887,351,667 (3,119,223,743)\n后附财务报表附注为本财务报表的组成部分",
+        "context_pages": []
+      },
+      {
+        "id": "mindray-2025-p215-v2-02732",
+        "report_id": "mindray-2025",
+        "company": "迈瑞医疗",
+        "report_period": "2025",
+        "pdf_page": 215,
+        "section": "第八节 财务报告",
+        "scope": "合并报表／附注",
+        "local_pdf": "/pdf/mindray-2025#page=215",
+        "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF#page=215",
+        "verification": "自动解析，待核对原PDF",
+        "source_id": "S6",
+        "content": "投资活动现金流出小计 4,794,531,618 8,884,754,087\n投资活动产生的现金流量净额 (509,395,375) (7,383,210,799)\n后附财务报表附注为本财务报表的组成部分",
+        "context_pages": []
+      }
+    ],
+    "coverage": {
+      "requested": [
+        "迈瑞医疗"
+      ],
+      "included": [
+        "迈瑞医疗"
+      ],
+      "missing": []
+    },
+    "excluded_count": 11,
+    "run_id": "20261204T145041Z-d7f0d885",
+    "model": "gpt-6.2-sol",
+    "usage": {
+      "input_tokens": 2634,
+      "input_tokens_details": {
+        "cache_write_tokens": 2631,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2631
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 186,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2820
+    },
+    "api_called": true,
+    "notice": "已检查引用编号和引文能否回到原文；尚未人工核验答案的含义、数字及计算。"
+  }
+}

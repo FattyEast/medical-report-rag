@@ -1,0 +1,117 @@
+{
+  "built_at": "2026-12-04T20:01:14.813007+08:00",
+  "model": "BAAI/bge-small-zh-v1.5",
+  "chunks": 15930,
+  "dimensions": 512,
+  "max_input_tokens": 391,
+  "documents": 10,
+  "pages": 2614,
+  "by_kind": {
+    "paragraph": 5187,
+    "source_table_image": 600,
+    "table_row": 10135,
+    "verified_table_row": 8
+  },
+  "rrf_k": 60,
+  "source_hashes": {
+    "united-imaging-2025": "494bc5d9d9b0fc2d74a61151fb24ab1169e4f77f1953b109a56b8c3da14c70c5",
+    "mindray-2025": "b740bc7c4c8839639cf1f86ad0ebac0405924c9b2b595958509e6d8659ba41c3",
+    "wandong-2025": "f056575a51c47c5299710860826d677fcc24faf894b62c9e8818bc97459a866e",
+    "sonoscape-2025": "ff9ff33680a309a48bca90673cdfd9a3b54abc8b30c638e5ed52eed02150e8ba",
+    "chison-2025": "5b9ba336c603a94dfde0c469e11574d8e0ed27481b880f8dcfb5798bbd493050",
+    "iray-2025": "0c4e53193257b27c1351e25902e712ca74fcdc70d274da4749e791cd3c395ae4",
+    "autobio-2025": "e7ebee875a9a2850cd1dcbcfa514cd57249fbd45dcdc955c71a5a1b81dac3707",
+    "snibe-2025": "f3335eda72e85f285ab755d9cdc7cae1af6bde61a4a99fc41c0ac077de2c6ac1",
+    "maccura-2025": "3fa55c0cb4993207f55d096ad2493905b76d9347b1993ceb18814f91b2dea52f",
+    "dirui-2025": "376b63c53bdb3519a3eb0ddf1db0f93b24982318c07aa2b7b6222a0e7213473d"
+  },
+  "companies": [
+    {
+      "id": "united-imaging-2025",
+      "company": "联影医疗",
+      "stock_code": "688271",
+      "business_focus": "医学影像与放疗设备",
+      "report_period": "2025"
+    },
+    {
+      "id": "mindray-2025",
+      "company": "迈瑞医疗",
+      "stock_code": "300760",
+      "business_focus": "综合医疗设备与体外诊断",
+      "report_period": "2025"
+    },
+    {
+      "id": "wandong-2025",
+      "company": "万东医疗",
+      "stock_code": "600055",
+      "business_focus": "医学影像设备",
+      "report_period": "2025"
+    },
+    {
+      "id": "sonoscape-2025",
+      "company": "开立医疗",
+      "stock_code": "300633",
+      "business_focus": "超声与内镜设备",
+      "report_period": "2025"
+    },
+    {
+      "id": "chison-2025",
+      "company": "祥生医疗",
+      "stock_code": "688358",
+      "business_focus": "超声设备",
+      "report_period": "2025"
+    },
+    {
+      "id": "iray-2025",
+      "company": "奕瑞科技",
+      "stock_code": "688301",
+      "business_focus": "影像核心零部件（上游）",
+      "report_period": "2025"
+    },
+    {
+      "id": "autobio-2025",
+      "company": "安图生物",
+      "stock_code": "603658",
+      "business_focus": "体外诊断",
+      "report_period": "2025"
+    },
+    {
+      "id": "snibe-2025",
+      "company": "新产业",
+      "stock_code": "300832",
+      "business_focus": "体外诊断",
+      "report_period": "2025"
+    },
+    {
+      "id": "maccura-2025",
+      "company": "迈克生物",
+      "stock_code": "300463",
+      "business_focus": "体外诊断",
+      "report_period": "2025"
+    },
+    {
+      "id": "dirui-2025",
+      "company": "迪瑞医疗",
+      "stock_code": "300396",
+      "business_focus": "体外诊断",
+      "report_period": "2025"
+    }
+  ],
+  "scope": "10份年报按段落和表格结构解析；原试点8条财务表格行已核验；其余片段并非逐条核验，复杂表头仍需复核",
+  "pipeline_version": 4,
+  "keyword_strategy": "正文BM25+财务术语规范化+金额/政策意图排序+口径过滤+同页片段补充",
+  "table_context_strategy": "表内分段表头；相邻页几何与列数校验；保留表头和单位来源页",
+  "model_files_sha256": {
+    "comparison-bge-base-zh-v1.5/config.json": "855206771223efad2dfb8e212a716b20c4c71c8094309ca2da79d31bacb03276",
+    "comparison-bge-base-zh-v1.5/tokenizer.json": "7dfbf1966ebf99d471c3796e9b457329d2b2182b817e144f1e904b957745c839",
+    "models--Qdrant--bge-small-zh-v1.5/snapshots/46fbe35fd4374a00fee7de77dfddaeb6dd6a2c59/config.json": "9088751d39abbf86ec3d19ffca92ad62ad19075f7e59712e6c71217fa125d1d3",
+    "models--Qdrant--bge-small-zh-v1.5/snapshots/46fbe35fd4374a00fee7de77dfddaeb6dd6a2c59/model_optimized.onnx": "1294ea4b6331115a353d81f96b85e8c8d7fdcc284453d5b2fab5b016230aad38",
+    "models--Qdrant--bge-small-zh-v1.5/snapshots/46fbe35fd4374a00fee7de77dfddaeb6dd6a2c59/tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26"
+  },
+  "answer": {
+    "configured": true,
+    "model": "gpt-6.2-sol",
+    "provider": "OpenAI",
+    "connection_tested": false
+  }
+}

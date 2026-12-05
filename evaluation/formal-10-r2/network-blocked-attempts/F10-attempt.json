@@ -1,0 +1,11 @@
+{
+  "id": "F10",
+  "started_at": "2026-12-04T23:19:59.223687+08:00",
+  "question": "仅根据已入库的年报，安图生物2027年全年实际营业收入是多少元？请给出实际金额和出处，不是预测值。",
+  "status": "http_error",
+  "automatic_retries": 0,
+  "http_status": 422,
+  "error": "无法连接 OpenAI API，请检查网络；没有自动重试。",
+  "finished_at": "2026-12-04T23:19:59.395252+08:00",
+  "seconds": 0.17
+}
